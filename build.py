@@ -53,6 +53,8 @@ def clean(book, a, b, drop_headers=()):
                     continue
                 if re.fullmatch(r'(pg\.?\s*)?\d{1,3}', t, re.I):
                     continue
+                if re.fullmatch(r'(chapter|lecture|part)\s*[\\(]?\s*\d+\s*\\)?', t, re.I):
+                    continue
                 if any(t.lower().startswith(h.lower()) and len(t) < len(h) + 25 for h in drop_headers):
                     continue
                 paras.append(t)
