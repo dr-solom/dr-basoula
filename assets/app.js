@@ -128,7 +128,15 @@ export async function loadBook(id) {
 }
 
 /* ---------- shared chrome ---------- */
+export function applyLangParam() {
+  try {
+    const q = new URLSearchParams(location.search).get('lang');
+    if (q === 'en' || q === 'ar') { const d = Store.load(); d.settings.lang = q; Store.save(); }
+  } catch (e) { /* ignore */ }
+}
+
 export function mountTop(opts = {}) {
+  applyLangParam();
   const el = document.createElement('div');
   el.className = 'top';
   el.innerHTML = '<div class="top-in">' +

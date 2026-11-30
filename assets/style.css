@@ -473,3 +473,17 @@ a{color:var(--teal)}
 .review .rv.bad{background:transparent;border:1.5px solid var(--bad-bd)}
 .opt.ok{box-shadow:inset 3px 0 0 var(--ok-bd)}
 .opt.bad{box-shadow:inset 3px 0 0 var(--bad-bd)}
+
+
+/* ===== English reading mode (EN button) ===== */
+body.lang-en .en-only,body.lang-en .en-body{direction:ltr;text-align:left}
+body.lang-en .en-body p{font-family:var(--font-en);font-size:15.5px;line-height:1.72;margin:0 0 9px;text-align:left}
+body.lang-en .en-only h3{font-family:var(--font-en);font-weight:700;font-size:18px;line-height:1.35;text-align:left}
+body.lang-en .en-only h4{font-family:var(--font-en);text-align:left}
+body.lang-en .en-only ul{padding-inline-start:20px;text-align:left}
+body.lang-en .en-only li{font-family:var(--font-en);text-align:left}
+.en{unicode-bidi:isolate}
+
+.i18n{display:none}
+body.lang-en .i18n{display:inline;direction:ltr;unicode-bidi:isolate}
+body.lang-en .chip,body.lang-en .toc a{direction:ltr}

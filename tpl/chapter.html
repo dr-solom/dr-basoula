@@ -70,39 +70,52 @@ const examN = Math.min(25, bank);
 
 $('#app').innerHTML = `
 <div class="ch-head">
-  <div class="kicker">${meta.title_ar} · الجزء ${idx + 1} من ${meta.chapters.length}</div>
-  <h1>${ch.title_ar}</h1>
-  <div class="en">${ch.title_en}</div>
+  <div class="kicker"><span class="ar-only">${meta.title_ar} · الجزء ${idx + 1} من ${meta.chapters.length}</span><span class="i18n">${meta.title_en || meta.title_ar} · Part ${idx + 1} of ${meta.chapters.length}</span></div>
+  <h1><span class="ar-only">${ch.title_ar}</span><span class="i18n">${ch.title_en || ch.title_ar}</span></h1>
+  <div class="en ar-only">${ch.title_en}</div>
   <div class="bc-meta" style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap">
-    <span class="chip">${ch.sections.length} أقسام</span>
-    <span class="chip">صفحات <span dir="ltr">${ch.pages}</span></span>
-    ${bank ? `<span class="chip">${bank} سؤال في البنك</span>` : ''}
+    <span class="chip"><span class="ar-only">${ch.sections.length} أقسام</span><span class="i18n">${ch.sections.length} sections</span></span>
+    <span class="chip"><span class="ar-only">صفحات <span dir="ltr">${ch.pages}</span></span><span class="i18n">pp. <span dir="ltr">${ch.pages}</span></span></span>
+    ${bank ? `<span class="chip"><span class="ar-only">${bank} سؤال في البنك</span><span class="i18n">${bank} questions in the bank</span></span>` : ''}
   </div>
 </div>
 
 <div class="toc" id="toc"></div>
 <div id="sections"></div>
 
-${bank ? `<div class="sec-h"><h2>امتحان الجزء</h2><span class="rule"></span></div>
+${bank ? `<div class="sec-h"><h2><span class="ar-only">امتحان الجزء</span><span class="i18n">Section exam</span></h2><span class="rule"></span></div>
 <p class="mini-note" style="text-align:right;margin:0 0 8px">امتحان واحد فيه ${examN} سؤال حقيقي من القسم. تعيده زي ما تحب — كل محاولة الأسئلة والخيارات بترتيب مختلف، وفي الآخر بتشوف درجتك والأسئلة الغلط.</p>
-<a class="btn primary" href="exam.html?c=${ch.id}" style="display:block;text-align:center">${recE ? 'أعد الامتحان · أفضل نتيجة ' + recE.best + '%' : 'ابدأ امتحان القسم'} ←</a>
-<a class="btn yellow" href="exam.html?final=1" style="margin-top:10px;display:block;text-align:center">الامتحان الشامل على الكتاب كله ←</a>` : ''}
+<a class="btn primary" href="exam.html?c=${ch.id}" style="display:block;text-align:center">${recE ? '<span class="ar-only">أعد الامتحان · أفضل نتيجة ' + recE.best + '%</span><span class="i18n">Retake exam · best ' + recE.best + '%</span>' : '<span class="ar-only">ابدأ امتحان القسم</span><span class="i18n">Start the section exam</span>'} ←</a>
+<a class="btn yellow" href="exam.html?final=1" style="margin-top:10px;display:block;text-align:center"><span class="ar-only">الامتحان الشامل على الكتاب كله</span><span class="i18n">Full book exam</span> ←</a>` : ''}
 
 <div class="secnav">
-  ${idx > 0 ? `<a class="btn sm" href="chapter.html?c=${meta.chapters[idx - 1].id}">→ السابق</a>` : ''}
+  ${idx > 0 ? `<a class="btn sm" href="chapter.html?c=${meta.chapters[idx - 1].id}">→ <span class="ar-only">السابق</span><span class="i18n">Previous</span></a>` : ''}
   <span style="flex:1"></span>
-  ${idx < meta.chapters.length - 1 ? `<a class="btn yellow" href="chapter.html?c=${meta.chapters[idx + 1].id}">الجزء اللي بعده ←</a>` : ''}
+  ${idx < meta.chapters.length - 1 ? `<a class="btn yellow" href="chapter.html?c=${meta.chapters[idx + 1].id}"><span class="ar-only">الجزء اللي بعده</span><span class="i18n">Next part</span> ←</a>` : ''}
 </div>
 <p class="mini-note">${meta.source_note || ''}</p>
 `;
 
-$('#toc').innerHTML = ch.sections.map((s, i) => `<a href="#s${i}">${i + 1}. ${s.h_ar}</a>`).join('');
+$('#toc').innerHTML = ch.sections.map((s, i) => `<a href="#s${i}"><span class="ar-only">${i + 1}. ${s.h_ar}</span><span class="i18n">${i + 1}. ${s.h_en || s.h_ar}</span></a>`).join('');
 
 $('#sections').innerHTML = ch.sections.map((s, i) => {
   const done = rec.s.includes(i);
   const figs = (s.figs || []).map(f => `<figure class="fig">
       <img src="../${f.src}" alt="${(f.cap_ar || '').replace(/"/g, '')}" loading="lazy">
       <figcaption>${f.cap_ar || ''}${f.page ? ` <span class="pg">(الكتاب ص ${f.page})</span>` : ''}</figcaption>
+    </figure>`).join('');
+  const enBlocks = (s.en_blocks && s.en_blocks.length)
+    ? s.en_blocks.map(b => b.ul ? '<ul>' + b.ul.map(x => '<li>' + x + '</li>').join('') + '</ul>' : '<p>' + b.p + '</p>').join('')
+    : (s.en || []).map(p => '<p>' + p + '</p>').join('');
+  const firstIsP = !!(s.en_blocks && s.en_blocks[0] && s.en_blocks[0].p);
+  const enLead = s.lead_en || (firstIsP ? s.en_blocks[0].p : '');
+  const restBlocks = (s.en_blocks || []).slice((s.lead_en || firstIsP) ? 1 : 0);
+  const enRest = restBlocks.length
+    ? restBlocks.map(b => b.ul ? '<ul>' + b.ul.map(x => '<li>' + x + '</li>').join('') + '</ul>' : '<p>' + b.p + '</p>').join('')
+    : (s.lead_en ? enBlocks : '');
+  const enFigs = (s.figs || []).map(f => `<figure class="fig">
+      <img src="../${f.src}" alt="${(f.cap_en || '').replace(/"/g, '')}" loading="lazy">
+      <figcaption>${f.cap_en || 'Figure from the book'}${f.page ? ` <span class="pg">(book p. ${f.page})</span>` : ''}</figcaption>
     </figure>`).join('');
   return `<article class="card sect ${done ? 'done' : ''}" id="s${i}">
     <span class="num">${i + 1} / ${ch.sections.length}</span>
@@ -116,9 +129,15 @@ $('#sections').innerHTML = ch.sections.map((s, i) => {
       ${s.tip_ar ? basoulaBubble(s.tip_ar) : ''}
       <div class="speak"><button class="speak-btn" data-say="${i}">🔊 اسمع الشرح</button></div>
     </div>
-    <div class="en-only en-body">${(s.en || []).map(p => '<p>' + p + '</p>').join('') || '<p>' + (s.h_en || '') + '</p>'}</div>
+    <div class="en-only en-body">
+      ${enLead ? `<div class="lead">${enLead}</div>` : ''}
+      ${enRest ? `<details class="more"><summary>Detailed explanation</summary><div class="more-body">${enRest}</div></details>` : ''}
+      ${s.key_en ? `<div class="key">${s.key_en}</div>` : ''}
+      ${enFigs}
+      ${s.tip_en ? basoulaBubble(s.tip_en) : ''}
+    </div>
     <div class="done-row">
-      <span class="lbl">${done ? 'خلصت الجزء ده ✓' : 'علّم لما تخلص الجزء ده'}</span>
+      <span class="lbl"><span class="ar-only">${done ? 'خلصت الجزء ده ✓' : 'علّم لما تخلص الجزء ده'}</span><span class="i18n">${done ? 'Done with this section ✓' : 'Mark as done when you finish'}</span></span>
       <label class="switch"><input type="checkbox" data-done="${i}" ${done ? 'checked' : ''}><i></i></label>
     </div>
   </article>`;
@@ -129,7 +148,7 @@ $$('[data-done]').forEach(inp => inp.addEventListener('change', e => {
   Store.markSection(BOOK, c, i, e.target.checked);
   const card = e.target.closest('.card');
   card.classList.toggle('done', e.target.checked);
-  card.querySelector('.lbl').textContent = e.target.checked ? 'خلصت الجزء ده ✓' : 'علّم لما تخلص الجزء ده';
+  card.querySelector('.lbl').innerHTML = '<span class="ar-only">' + (e.target.checked ? 'خلصت الجزء ده ✓' : 'علّم لما تخلص الجزء ده') + '</span><span class="i18n">' + (e.target.checked ? 'Done with this section ✓' : 'Mark as done when you finish') + '</span>';
   if (e.target.checked) toast('تمام! اتسجل في تقدمك');
 }));
 

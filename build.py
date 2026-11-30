@@ -44,6 +44,9 @@ def clean(book, a, b, drop_headers=()):
             if y1 < H * 0.055 or y0 > H * 0.945:
                 continue
             txt = re.sub(r'(\w)-\s*\n\s*(\w)', r'\1\2', txt)
+            txt = txt.replace('\u27a2', '\u2022').replace('\u25aa', '\u2022').replace('\u2756', '\u2022')
+            txt = txt.replace(' \u00e0 ', ' \u2192 ')
+            txt = re.sub(r'[\ue000-\uf8ff]', '\u2022', txt)
             for part in re.split(r'(?=➢)|(?=[•▪❖])|(?=\b\d{1,2}-\s)', txt):
                 t = ' '.join(part.split())
                 if len(t) < 2:
@@ -71,6 +74,19 @@ def build(book):
         for si, sec in enumerate(ch['sections'], 1):
             a, b = sec.get('pages', [ch['pages'][0], ch['pages'][1]])
             en = clean(book, a, b, m.HEADERS)
+            en_blocks = []
+            for _p in en:
+                _t = _p.strip()
+                if not _t:
+                    continue
+                _li = re.match(r'^(?:\d{1,2}\s*[-.)]\s*|[\u2022\-\u2013]\s*)(.+)$', _t)
+                if _li:
+                    if en_blocks and en_blocks[-1].get('ul') is not None:
+                        en_blocks[-1]['ul'].append(_li.group(1).strip())
+                    else:
+                        en_blocks.append({'ul': [_li.group(1).strip()]})
+                else:
+                    en_blocks.append({'p': _t})
             figs = []
             caps = sec.get('figcaps', {})
             for p in range(a, b + 1):
@@ -84,6 +100,7 @@ def build(book):
                 'lead_ar': sec.get('lead_ar', ''),
                 'ar': sec.get('ar', []),
                 'en': en,
+                'en_blocks': en_blocks,
                 'figs': figs,
                 'tip_ar': sec.get('tip_ar', ''),
                 'key_ar': sec.get('key_ar', ''),
