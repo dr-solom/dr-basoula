@@ -37,7 +37,7 @@
 <body>
 <main class="wrap" id="app"><p class="mini-note">لحظة…</p></main>
 <script type="module">
-import { $, $$, qp, Store, mountTop, mountNav, toast, zoomable, speak, initSpeech } from '../assets/app.js?v=__V__';
+import { $, $$, qp, Store, mountTop, mountNav, toast, zoomable, speak, initSpeech, hasAudio, mountPlayer } from '../assets/app.js?v=__V__';
 import { basoulaBubble } from '../assets/basoula.js?v=__V__';
 
 const BOOK = '__BOOK__', TITLE = '__TITLE__';
@@ -153,8 +153,21 @@ $$('[data-done]').forEach(inp => inp.addEventListener('change', e => {
   if (e.target.checked) toast('تمام! اتسجل في تقدمك');
 }));
 
-$$('[data-say]').forEach(btn => btn.addEventListener('click', () => {
-  const s = ch.sections[+btn.dataset.say];
+$$('[data-say]').forEach(btn => btn.addEventListener('click', async () => {
+  const si = +btn.dataset.say;
+  const s = ch.sections[si];
+  const langNow = Store.lang() === 'en' ? 'en' : 'ar';
+  const host = btn.closest('.speak') || btn.parentElement;
+  if (!btn.dataset.mode) {
+    btn.dataset.mode = (await hasAudio(BOOK, idx + 1, si + 1, langNow)) ? 'mp3' : 'tts';
+  }
+  if (btn.dataset.mode === 'mp3') {
+    if (!host.querySelector('.apl')) {
+      mountPlayer(host, { book: BOOK, ci: idx + 1, si: si + 1, lang: langNow });
+    }
+    host.querySelector('.apl-btn').click();
+    return;
+  }
   if (Store.lang() === 'en') {
     const txt = [s.lead_en || '', ...((s.en_blocks || []).map(b => b.ul ? b.ul.join('. ') : b.p))].filter(Boolean).join('. ');
     speak(txt || (s.h_en || ''), 'en-US');

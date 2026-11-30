@@ -153,7 +153,7 @@ def build(book):
     import shutil
     shutil.copy(path, f'{sitedir}/data.json')
     subs = {'__BOOK__': book, '__TITLE__': out['title_ar'],
-            '__COLOR__': info.get('color', '#1f6b4f'), '__EN__': out['title_en'], '__V__': '7'}
+            '__COLOR__': info.get('color', '#1f6b4f'), '__EN__': out['title_en'], '__V__': '8'}
     for tpl in ('index', 'chapter', 'exam', 'mistakes'):
         html = open(f'{ROOT}/tpl/{tpl}.html', encoding='utf-8').read()
         for k, v in subs.items():

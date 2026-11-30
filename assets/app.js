@@ -271,6 +271,81 @@ export function speak(text, lang = 'ar-EG') {
   next();
 }
 
+
+/* ---------- pre-generated section audio (mp3 in audio/<lang>/) ---------- */
+export function audioUrl(book, ci, si, lang, part) {
+  return 'audio/' + (lang === 'en' ? 'en' : 'ar') + '/' + book + '_c' + ci + '_s' + si + '_p' + part + '.mp3';
+}
+
+export async function hasAudio(book, ci, si, lang) {
+  try {
+    const r = await fetch(audioUrl(book, ci, si, lang, 1), { method: 'HEAD', cache: 'no-cache' });
+    return r.ok;
+  } catch (e) { return false; }
+}
+
+export function mountPlayer(host, opts) {
+  const { book, ci, si, lang } = opts;
+  let part = 1, playing = false, raf = 0;
+  const audio = new Audio();
+  audio.preload = 'metadata';
+  const el = document.createElement('div');
+  el.className = 'apl';
+  el.innerHTML =
+    '<button class="apl-btn" type="button" aria-label="play">▶</button>' +
+    '<div class="apl-track" role="slider" tabindex="0" aria-label="progress"><i></i></div>' +
+    '<span class="apl-time">0:00</span>' +
+    '<select class="apl-rate" aria-label="speed">' +
+      '<option value="0.75">0.75x</option><option value="1" selected>1x</option>' +
+      '<option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>';
+  host.innerHTML = '';
+  host.appendChild(el);
+  const btn = el.querySelector('.apl-btn'), track = el.querySelector('.apl-track'),
+        fill = el.querySelector('.apl-track i'), time = el.querySelector('.apl-time'),
+        rate = el.querySelector('.apl-rate');
+
+  const fmt = t => {
+    if (!isFinite(t)) return '0:00';
+    const m = Math.floor(t / 60), sec = Math.floor(t % 60);
+    return m + ':' + (sec < 10 ? '0' : '') + sec;
+  };
+  const paint = () => {
+    const d = audio.duration || 0;
+    fill.style.width = d ? (audio.currentTime / d * 100) + '%' : '0%';
+    time.textContent = fmt(audio.currentTime) + (d ? ' / ' + fmt(d) : '');
+  };
+  const tick = () => { paint(); if (playing) raf = requestAnimationFrame(tick); };
+
+  const load = (p) => { part = p; audio.src = audioUrl(book, ci, si, lang, p); };
+
+  audio.addEventListener('play', () => { playing = true; btn.textContent = '❚❚'; tick(); });
+  audio.addEventListener('pause', () => { playing = false; btn.textContent = '▶'; cancelAnimationFrame(raf); paint(); });
+  audio.addEventListener('timeupdate', paint);
+  audio.addEventListener('ended', async () => {
+    const next = audioUrl(book, ci, si, lang, part + 1);
+    try {
+      const r = await fetch(next, { method: 'HEAD', cache: 'no-cache' });
+      if (r.ok) { load(part + 1); audio.play(); return; }
+    } catch (e) { /* fall through */ }
+    playing = false; btn.textContent = '▶'; fill.style.width = '0%';
+    time.textContent = '0:00'; audio.currentTime = 0;
+  });
+  audio.addEventListener('error', () => { playing = false; btn.textContent = '▶'; });
+
+  btn.onclick = () => {
+    if (!audio.src) load(1);
+    if (audio.paused) audio.play(); else audio.pause();
+  };
+  track.onclick = (ev) => {
+    const r = track.getBoundingClientRect();
+    if (audio.duration) audio.currentTime = ((ev.clientX - r.left) / r.width) * audio.duration;
+  };
+  rate.onchange = () => { audio.playbackRate = +rate.value; };
+  load(1);
+  paint();
+  return { audio, el };
+}
+
 export function pctRing(pct, size = 52, color = 'var(--green)') {
   const r = (size - 8) / 2, c = 2 * Math.PI * r;
   return '<div class="ring"><svg width="' + size + '" height="' + size + '">' +
