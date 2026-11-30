@@ -164,7 +164,7 @@ CHAPTER = {
    'exp_ar': 'الفيروسات صغيرة جداً وبتحتاج مجهر إلكتروني، فمش بتُرى بالضوء.',
    'wrong_ar': ['الفطريات بتُرى.', 'أغلب الطفيليات بتُرى.', 'البكتيريا بتُرى.', '', 'الخمائر فطريات وبتُرى.'],
    'exp_en': 'Viruses require electron microscopy.'},
-  {'q': 'Oil immersion is necessary for optimal resolution at:', 'a': 2,
+  {'q': 'Oil immersion is necessary for optimal resolution at:', 'a': 1,
    'opts': ['40x magnification', '100x magnification', '400x magnification', '10x magnification', '4x magnification'],
    'q_ar': 'الغمر بالزيت ضروري لأفضل تمييز عند تكبير:',
    'exp_ar': 'عدسة 100× هي عدسة الغمر بالزيت.',
