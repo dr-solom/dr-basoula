@@ -1,0 +1,66 @@
+# -*- coding: utf-8 -*-
+_Q = [
+ ("Lipids are defined as substances that are:",["Insoluble in water and soluble in fat solvents","Soluble in water","Proteins with lipid groups","Only steroids","Only fatty acids"],0,"الدهون مواد:","غير ذائبة في الماء وذائبة في مذيبات الدهون.",["","غير صحيحة.","البروتينات الدهنية ليست تعريف الدهون.","الستيرويدات نوع واحد منها.","الأحماض الدهنية جزء منها."]),
+ ("Triglycerides consist of:",["Glycerol esterified with three fatty acids","Glycerol with one fatty acid","Cholesterol with fatty acids","Two fatty acids and phosphate","Sphingosine with a fatty acid"],0,"الدهون الثلاثية:","جليسرول مؤستر بثلاثة أحماض دهنية.",["","هذا monoglyceride.","هذا كوليسترول أستير.","هذا فوسفوليبيد.","هذا sphingolipid."]),
+ ("Triglycerides are stored mainly in:",["Lipid droplets within adipocytes","Nuclei","Mitochondria","Plasma","Erythrocytes"],0,"الدهون الثلاثية تخزن أساسا في:","قطرات دهنية داخل الخلايا الدهنية.",["","ليست النواة.","ليست الميتوكوندريا.","ليست البلازما.","كريات الدم لا تخزنها."]),
+ ("The number of ester bonds in a triglyceride is:",["3","1","2","4","0"],0,"عدد روابط الاستر في الدهن الثلاثي:","3.",["","هذا monoglyceride.","هذا diglyceride.","أكثر من الصحيح.","الدهن الثلاثي فيه استرات."]),
+ ("The overall reaction of TAG formation is:",["Glycerol + 3 fatty acids -> TAG + 3 H2O","Glycerol + 3 fatty acids -> TAG","TAG -> glycerol + fatty acids","Glycerol + 2 fatty acids -> TAG","TAG + 3 H2O -> glycerol"],0,"التفاعل الكلي:","جليسرول + 3 أحماض دهنية ← TAG + 3 ماء.",["","ناقص الماء.","هذا التحلل.","ناقص حمضا.","مقلوب."]),
+ ("Dietary triglycerides are digested in the small intestine by:",["Pancreatic lipase","Lipoprotein lipase","Hormone-sensitive lipase","Gastric lipase only","Lysosomal lipase"],0,"دهون الغذاء تهضم في الأمعاء الدقيقة بـ:","lipase البنكرياس إلى أحماض دهنية حرة و2-monoglycerides.",["","تعمل في الدم.","تعمل في الدهن المخزن.","دور محدود.","داخل الخلية."]),
+ ("Triglycerides in chylomicrons and VLDL are hydrolyzed by:",["Lipoprotein lipase","Pancreatic lipase","HSL only","Glycerol kinase","Thiophorase"],0,"الدهون في chylomicrons وVLDL تتحلل بـ:","lipoprotein lipase في شُعيرات الدهن والعضلة.",["","إنزيم هضمي.","ده للدهن المخزن.","للفسفرة.","للكيتونات."]),
+ ("During fasting, stored triglycerides are broken down by:",["Hormone-sensitive lipase","Lipoprotein lipase","Pancreatic lipase","Glycerol kinase","ACC"],0,"في الصيام الدهن المخزن يتحلل بـ:","hormone-sensitive lipase فيحرر أحماضا دهنية وجليسرول.",["","تعمل على البروتينات الدهنية.","إنزيم هضمي.","للفسفرة.","للتخليق."]),
+ ("Chylomicrons transport:",["Dietary (exogenous) triglycerides from intestine","Endogenous triglycerides from liver","Cholesterol from tissues to liver","Only phospholipids","Only free fatty acids"],0,"الـ chylomicrons تنقل:","الدهون الغذائية من الأمعاء للدهن والعضلة.",["","هذا VLDL.","هذا HDL.","ليست وظيفتها.","الأحماض الحرة ترتبط بالألبومين."]),
+ ("VLDL transports:",["Endogenous triglycerides from the liver","Dietary triglycerides","Cholesterol from tissues to liver","Bile acids","Ketone bodies"],0,"الـ VLDL تنقل:","الدهون الثلاثية المصنعة في الكبد للأنسجة الطرفية.",["","هذا chylomicrons.","هذا HDL.","ليست ناقلة أحماض صفراوية.","الكيتونات ذائبة في الماء."]),
+ ("Normal fasting triglycerides are:",["Less than 150 mg/dL","150-199 mg/dL","200-499 mg/dL","500 mg/dL or more","Less than 50 mg/dL"],0,"الدهون الثلاثية الطبيعية:","أقل من 150 mg/dL.",["","حدية عالية.","مرتفعة.","مرتفعة جدا.","منخفضة أكثر من اللازم."]),
+ ("Very high triglycerides (500 mg/dL or more) increase the risk of:",["Acute pancreatitis","Liver cancer","Renal stones","Anemia","Scurvy"],0,"الدهون المرتفعة جدا تزيد خطر:","التهاب البنكرياس الحاد.",["","ليس الرابط المعروف.","ليس الرابط.","ليس الرابط.","ليس الرابط."]),
+ ("A secondary cause of high triglycerides is:",["Uncontrolled diabetes mellitus","Scurvy","Iron deficiency","Vitamin C excess","Hyperthyroidism"],0,"سبب ثانوي لارتفاع الدهون الثلاثية:","السكر غير المضبوط، وكذلك السمنة وقصور الغدة الدرقية ومرض الكلى المزمن.",["","ليس سببا.","ليس سببا.","ليس سببا.","ده يخفضها."]),
+ ("Low triglycerides may be caused by:",["Hyperthyroidism","Obesity","Alcohol","Hypothyroidism","Metabolic syndrome"],0,"انخفاض الدهون الثلاثية قد ينتج عن:","فرط نشاط الغدة الدرقية، وكذلك سوء التغذية وسوء الامتصاص ومرض الكبد المزمن.",["","ترفعها.","يرفعها.","يرفعها.","يرفعها."]),
+ ("In the enzymatic colorimetric assay, triglycerides are first hydrolyzed to:",["Glycerol and fatty acids","Glucose and fatty acids","Glycerol and glycerol","Acetyl CoA","Ketones"],0,"في الطريقة الإنزيمية اللونية تتحلل الدهون أولا إلى:","جليسرول وأحماض دهنية بـ lipase.",["","لا ينتج جلوكوز.","غير صحيح.","ده مسار آخر.","ده مسار الكيتونات."]),
+ ("Glycerol is phosphorylated by:",["Glycerol kinase","Hexokinase","ACC","Lipase","GPO"],0,"الجليسرول يتفسفر بـ:","glycerol kinase.",["","لفسفرة الجلوكوز.","لتخليق الأحماض الدهنية.","للتحلل.","للأكسدة."]),
+ ("Glycerol-3-phosphate is oxidized by GPO to:",["DHAP and H2O2","Pyruvate","Glycerol","Acetyl CoA","Lactate"],0,"أكسدة glycerol-3-phosphate بـ GPO تنتج:","DHAP مع H2O2.",["","ليس ناتجا.","ده عكس التفاعل.","ليس ناتجا.","ليس ناتجا."]),
+ ("The final colored product in the triglyceride assay is:",["Quinoneimine dye","NADH","Bilirubin","Quinone","Glucose oxidase"],0,"الناتج الملون النهائي:","صبغة quinoneimine من H2O2 مع 4-aminoantipyrine والكروموجين بوجود peroxidase.",["","يقاس في طرق أخرى.","ليس هنا.","مركب مختلف.","إنزيم لا صبغة."]),
+ ("Absorbance in the triglyceride assay is read at about:",["500-550 nm","340 nm","620 nm","280 nm","750 nm"],0,"الامتصاص في مقايسة الدهون الثلاثية يقاس عند:","حوالي 500-550 نانومتر حسب نظام الكاشف.",["","لـ NADH.","للأحمر.","للبروتين.","قريب تحت الأحمر."]),
+ ("Triglyceride concentration with a 200 mg/dL calibrator equals:",["(A sample / A standard) x 200","A sample x 200","A standard / A sample x 200","A sample + 200","200 / A sample"],0,"حساب التركيز بمعيار 200 mg/dL:","(A العينة / A المعيار) × 200.",["","غير صحيح.","مقلوب.","جمع غير صحيح.","مقلوب."]),
+ ("Which pre-analytical factor raises triglycerides?",["Recent high-fat meal or alcohol","Prolonged fasting only","Cold storage of sample","Using serum","Avoiding exercise"],0,"عامل قبل التحليل يرفع الدهون:","وجبة دهنية حديثة أو كحول، وكذلك المرض الحاد.",["","الصيام الطويل لا يرفعها.","التخزين البارد ليس رفعا.","ليس السبب.","الامتناع عن المجهود ليس رافعا."]),
+ ("Triglycerides should be interpreted together with:",["Total cholesterol, HDL-C, LDL-C and glucose/HbA1c","Only HDL","Only glucose","Only body weight","Only blood pressure"],0,"تفسير الدهون الثلاثية بيكون مع:","الكوليسترول الكلي وHDL وLDL والجلوكوز/HbA1c وعوامل الخطر.",["","ناقص.","ناقص.","ناقص.","ناقص."]),
+]
+def _mk(t):
+    q,opts,a,qa,ea,rs=t
+    w=list(rs); w[a]=''
+    return {'q':q,'opts':opts,'a':a,'q_ar':qa,'exp_ar':ea,'wrong_ar':w,'exp_en':ea}
+
+CHAPTER = {
+ 'id':'c17','title_ar':'الدهون الثلاثية: التركيب والتقدير المعملي','title_en':'Triglycerides: structure and laboratory estimation',
+ 'pages':[226,234],
+ 'figcaps':{
+  '226':'تركيب الدهن الثلاثي: جليسرول + 3 أحماض دهنية بروابط استر وإطلاق 3 جزيئات ماء.',
+  '227':'مخطط الدهن الثلاثي: جليسرول مربوط بثلاثة أحماض دهنية R1 وR2 وR3.',
+  '233':'صورة نشرة الكاشف التجاري لتحليل الدهون الثلاثية (تفاصيل الشركة المصنعة).',
+ },
+ 'sections':[
+  {'h_ar':'تعريف الدهون الثلاثية وتكوينها','h_en':'Triglycerides: definition and formation','pages':[226,228],
+   'lead_ar':'جليسرول + 3 أحماض دهنية.',
+   'ar':['الدهون مواد عضوية غير ذائبة في الماء وذائبة في مذيبات الدهون. الدهون الثلاثية (TAG) هي الشكل الرئيسي لتخزين الدهون في الجسم: جليسرول مؤستر بثلاثة أحماض دهنية، شديدة الكراهية للماء، وتخزن في قطرات دهنية داخل الخلايا الدهنية. موجودة في الغذاء وتصنع داخليا خاصة في الكبد والنسيج الدهني.',
+    'الجليسرول فيه 3 مجموعات هيدروكسيل، وكل واحدة تكوّن رابطة استر مع مجموعة الكربوكسيل لحمض دهني، فينتج 3 روابط استر و3 سلاسل. التفاعل: جليسرول + 3 أحماض دهنية ← TAG + 3 H2O.',
+    'خطوات التكوين: (1) تنشيط الجليسرول إلى glycerol-3-phosphate. (2) تنشيط 3 أحماض دهنية إلى acyl CoA. (3) ربط المجموعات الثلاثة تباعا بـ glycerol-3-phosphate. التخليق أساسا في الكبد والنسيج الدهني.',
+    'التحلل في ثلاثة أماكن: الأمعاء الدقيقة (lipase البنكرياس لدهون الغذاء)، الدم والأنسجة (lipoprotein lipase على chylomicrons وVLDL في شُعيرات الدهن والعضلة)، والنسيج الدهني (hormone-sensitive lipase في الصيام).'],
+   'tip_ar':'الاستر هو الرابطة، والجليسرول هو الهيكل.'},
+  {'h_ar':'وظائف الدهون الثلاثية والبروتينات الدهنية','h_en':'Functions and lipoproteins','pages':[228,230],
+   'lead_ar':'مخزن طاقة وعزل وحماية.',
+   'ar':['الوظائف: تخزين الطاقة طويل المدى في النسيج الدهني، مصدر طاقة بأكسدة الأحماض الدهنية خاصة في الصيام والمجهود الطويل، عزل حراري، حماية وقاية للأعضاء الداخلية، مصدر أحماض دهنية لعمليات أيضية، ونقل دهون الغذاء في الدم.',
+    'البروتينات الدهنية الغنية بالدهون الثلاثية: chylomicrons (دهون غذائية من الأمعاء للدهن والعضلة) وVLDL (دهون مصنعة في الكبد للأنسجة الطرفية). HDL أساسا لنقل الكوليسترول وفيه دهون ثلاثية قليلة.',
+    'المستويات للبالغين صائما: طبيعي أقل من 150، حدي 150-199، مرتفع 200-499، مرتفع جدا 500 أو أكثر mg/dL.',
+    'أسباب الارتفاع: أولية وراثية (فرط دهون عائلي)، ثانوية (سمنة وسكر غير مضبوط وقصور درقية ومرض كلى مزمن ومتلازمة أيضية)، غذائية (كحول وسعرات وكربوهيدرات عالية وقلة حركة)، وأدوية (كورتيكوستيرويدات وإستروجينات وثيازيدات وحاصرات بيتا ومضادات ذهان غير نمطية). الارتفاع الشديد يزيد خطر التهاب البنكرياس الحاد.',
+    'أسباب الانخفاض: حمية قليلة الدهون أو سعرات غير كافية، سوء امتصاص الدهون (مرض سيلياك)، فرط نشاط الغدة الدرقية، مرض كبد مزمن، سوء تغذية أو صيام مطول، أدوية خافضة للدهون، وبعض الاضطرابات الوراثية.'],
+   'tip_ar':'chylomicrons للغذاء، VLDL للكبد.'},
+  {'h_ar':'التقدير المعملي للدهون الثلاثية','h_en':'Laboratory measurement','pages':[230,234],
+   'lead_ar':'طريقة إنزيمية لونية على المطياف.',
+   'ar':['العينة مصل أو بلازما حسب تعليمات الشركة. عوامل قبل التحليل مهمة: الأكل الحديث والكحول والمرض الحاد ورباط الضغط المطول تؤثر على النتائج.',
+    'الطريقة إنزيمية لونية تقيسها بالمطياف، وشدة اللون تتناسب مع التركيز. التفاعل: (1) الدهون + ماء ← جليسرول + أحماض دهنية بـ lipase. (2) جليسرول + ATP ← glycerol-3-phosphate + ADP بـ glycerol kinase. (3) glycerol-3-phosphate + O2 ← DHAP + H2O2 بـ GPO. (4) H2O2 + 4-aminoantipyrine + كروموجين ← صبغة quinoneimine ملونة + ماء بـ peroxidase. كل ما الدهون أكتر كل ما H2O2 أكتر واللون أغمق والامتصاص أعلى.',
+    'سير العمل: ضبط حرارة الكواشف والعينات، وسم الأنابيب (blank وstandard وsample)، وإضافة الكاشف العامل والحجم المحدد، والخلط والحضانة، وقياس الامتصاص مقابل blank عند الطول الموجي المحدد، والحساب من المعيار أو منحنى المعايرة. لا تستبدل هذه الخطوات بنشرة الشركة.',
+    'الحساب بنقطة معايرة واحدة: TG (mg/dL) = (A العينة / A المعيار) × تركيز المعيار (مثلا 200 mg/dL).',
+    'التفسير: الـ blank لازم امتصاصه منخفضا، والمعيار يعطي شدة معروفة، والعينة يزيد لونها بزيادة التركيز. ارتفاع الـ blank أو لون غير طبيعي قد يعني كاشفا تالفا أو تلوثا أو تداخلا. الأخطاء: عدم الصيام أو وجبة دهنية، الكحول، الانحلال الشديد أو الليبيميا أو اليرقان، خطأ في السحب أو الحضانة أو الكيوفيت أو الطول الموجي، وتخزين أو انتهاء صلاحية الكاشف.',
+    'التفسير السريري مع الكوليسترول الكلي وHDL وLDL والجلوكوز وHbA1c وعوامل الخطر، وقياس الصيام مفيد خاصة عند الارتفاع الشديد لخطر التهاب البنكرياس.'],
+   'tip_ar':'كل ما الدهون أكتر، H2O2 أكتر، اللون أغمق.'},
+ ],
+ 'quiz':[_mk(t) for t in _Q],
+}
