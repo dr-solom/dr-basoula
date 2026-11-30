@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f6f3ea">
 <title>تقدمي · الطب في الجيب مع د/بسوله</title>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="./assets/style.css">
 <style>
   .p-row{display:flex;align-items:center;gap:10px;margin:8px 0}
   .p-row .nm{flex:1;min-width:0}
@@ -28,12 +28,12 @@
 <body>
 <main class="wrap" id="app"><p class="mini-note">لحظة…</p></main>
 <script type="module">
-import { $, Store, mountTop, mountNav, toast, pctRing, esc } from 'assets/app.js';
+import { $, Store, mountTop, mountNav, toast, pctRing, esc } from './assets/app.js';
 
 mountTop({ title: 'تقدمي', sub: 'محفوظ على الجهاز ده' });
 mountNav('prog');
 
-const P = '';
+const P = './';
 const st = Store.load();
 
 const { books } = await (await fetch(P + 'data/books.json', { cache: 'no-cache' })).json();
