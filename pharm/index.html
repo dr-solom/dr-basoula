@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('basoula.theme')||'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ea">
+<title>علم الأدوية · الطب في الجيب مع د/بسوله</title>
+<link rel="stylesheet" href="../assets/style.css?v=9">
+<style>
+  .setrow{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:8px 12px 12px}
+  .setrow a{border:1.5px solid var(--line);border-radius:9px;background:var(--paper2);text-align:center;padding:6px 2px;font-size:12px;font-weight:700;color:var(--ink)}
+  .setrow a b{display:block;font-family:var(--font-en);font-size:13px}
+  .setrow a.done{background:var(--ok-bg);border-color:var(--ok-bd)}
+</style>
+</head>
+<body>
+<main class="wrap" id="app"><p class="mini-note">لحظة…</p></main>
+<script type="module">
+import { $, Store, mountTop, mountNav, toast, initSpeech, pctRing } from '../assets/app.js?v=9';
+import { Mistakes } from '../assets/mistakes.js';
+import { basoulaSVG } from '../assets/basoula.js?v=9';
+
+const BOOK = 'pharm', TITLE = 'علم الأدوية', COLOR = '#8a5f47', EN = 'Pharmacology';
+const T = (ar, en) => '<span class="ar-only">' + ar + '</span><span class="i18n">' + en + '</span>';
+mountTop({ title: TITLE, sub: T('الطب في الجيب', 'Medicine in your pocket') });
+mountNav('home');
+initSpeech();
+
+const meta = await (await fetch('./data.json', { cache: 'no-cache' })).json();
+document.title = TITLE + ' · ' + (document.body.classList.contains('lang-en') ? 'Medicine in your pocket' : 'الطب في الجيب');
+const pct = Store.bookPct(meta);
+const nSections = meta.chapters.reduce((a, c) => a + c.sections.length, 0);
+const nQ = meta.chapters.reduce((a, c) => a + (c.quiz ? c.quiz.length : 0), 0);
+const nFig = meta.chapters.reduce((a, c) => a + c.sections.reduce((x, s) => x + (s.figs ? s.figs.length : 0), 0), 0);
+const nMist = Mistakes.count(BOOK);
+
+$('#app').innerHTML = `
+<section class="hero">
+  <div class="hero-row">
+    <div class="bs-fig" style="flex:0 0 84px;width:84px">${basoulaSVG(84)}</div>
+    <div>
+      <div class="bc-sub" style="font-family:var(--font-en);font-size:12px;color:var(--ink2)">${EN}</div>
+      <h1 style="font-size:25px">${meta.title_ar}</h1>
+      <p>${T((meta.chapters.length === 1 ? 'جزء واحد' : meta.chapters.length + ' أجزاء') + ' · ' + nSections + ' قسم · ' + nQ + ' سؤال · ' + nFig + ' صورة من الكتاب', (meta.chapters.length === 1 ? '1 part' : meta.chapters.length + ' parts') + ' · ' + nSections + ' sections · ' + nQ + ' questions · ' + nFig + ' figures from the book')}</p>
+    </div>
+    ${pctRing(pct, 62, COLOR)}
+  </div>
+</section>
+
+<div class="sec-h"><h2>${T('الأجزاء', 'Parts')}</h2><span class="rule"></span></div>
+<div id="chaps"></div>
+
+<a class="book-card" href="mistakes.html" style="border-color:var(--red);margin-top:6px">
+  <span class="spine" style="background:var(--red)"></span>
+  <span class="bc-main"><h3>${T('خد بالك يا دكتور', 'Mistakes log')}</h3>
+    <span class="bc-sub">${T('كل سؤال غلطت فيه بيتسجل هنا مع الإجابة الصح والشرح', 'Every question you got wrong is saved here with the right answer and explanation')}</span>
+    <span class="bc-meta"><span class="chip">${T(nMist + ' سؤال', nMist + ' questions')}</span></span></span>
+  <span style="width:26px;height:26px;flex:0 0 26px;display:grid;place-items:center;border-radius:8px;background:#fdecea"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z" fill="none" stroke="#b42318" stroke-width="1.8" stroke-linejoin="round"/><path d="M3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#b42318" stroke-width="1.6" stroke-linejoin="round" opacity=".7"/></svg></span>
+</a>
+
+<div class="sec-h"><h2>${T('تقدّمك', 'Your progress')}</h2><span class="rule"></span></div>
+<section class="card">
+  <p style="font-size:14px;margin:0 0 8px">${T('تقدّمك محفوظ على الجهاز ده من غير حساب. لو غيّرت الموبايل، انسخ كود التقدم من', 'Your progress is saved on this device with no account. If you change phones, copy the progress code from')} <a href="../progress.html">${T('صفحة تقدمي', 'the progress page')}</a>.</p>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="btn sm" href="../progress.html">${T('تقدمي وكل الكتب', 'My progress and all books')}</a>
+    <a class="btn sm yellow" href="mistakes.html">${T('راجع أخطائي', 'Review my mistakes')}</a>
+  </div>
+</section>
+
+<p class="mini-note">${meta.source_note || ''}</p>`;
+
+$('#chaps').innerHTML = meta.chapters.map((c, i) => {
+  const p = Store.chapterPct(meta.id, c);
+  const done = p >= 100;
+  const bank = (c.quiz || []).length;
+  const rec = (Store.load().exams[BOOK] || {})['quiz-' + c.id];
+  const n = bank ? Math.min(25, bank) : 0;
+  const setLinks = bank ? `<a class="${rec ? 'done' : ''}" href="exam.html?c=${c.id}"><b>${T('امتحان', 'Exam')}</b>${rec ? rec.best + '%' : T(n + ' سؤال', n + ' q')}</a>` : '';
+  return `<div class="chap">
+    <div class="chap-top" onclick="location.href='chapter.html?c=${c.id}'">
+      <span class="chap-num" style="${done ? 'background:var(--green);color:#fff' : ''}">${done ? '✓' : i + 1}</span>
+      <span class="chap-t"><b>${c.title_ar}</b><small>${c.title_en}</small></span>
+      <span style="font-size:12px;color:var(--ink2);font-weight:700">${p}%</span>
+    </div>
+    <div class="bar"><i style="width:${p}%"></i></div>
+    <div class="chap-actions" style="padding-bottom:0">
+      <a class="btn primary sm" href="chapter.html?c=${c.id}">${p > 0 ? T('كمّل الشرح', 'Continue') : T('ابدأ الشرح', 'Start')}</a>
+      <span style="flex:1"></span>
+      <span style="font-size:11.5px;color:var(--ink2);align-self:center">${T(c.sections.length + ' قسم', c.sections.length + ' sections')} · ${T('ص ', 'p. ')}${c.pages}</span>
+    </div>
+    ${bank ? `<div class="setrow">${setLinks}</div>` : ''}
+  </div>`;
+}).join('');
+</script>
+</body>
+</html>

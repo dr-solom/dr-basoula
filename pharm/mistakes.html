@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('basoula.theme')||'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ea">
+<title>خد بالك يا دكتور · علم الأدوية</title>
+<link rel="stylesheet" href="../assets/style.css?v=9">
+<style>
+  .mist{border:2px solid var(--ink);border-radius:13px;background:var(--card);padding:11px 12px;margin-bottom:10px;box-shadow:0 2px 0 rgba(36,31,25,.16)}
+  .mist .q{font-family:var(--font-en);font-size:14px;direction:ltr;text-align:left;line-height:1.5;margin:0 0 7px}
+  .mist .ln{font-size:13px;margin:3px 0;display:flex;gap:6px;align-items:flex-start}
+  .mist .bad{color:var(--red)} .mist .good{color:var(--green2);font-weight:700}
+  .mist .ex{background:var(--med3);border:1px solid var(--line);border-radius:8px;padding:7px 9px;font-size:13px;margin-top:6px}
+  .mist .meta{display:flex;gap:8px;align-items:center;margin-top:7px;font-size:11px;color:var(--ink2)}
+  .empty-hero{text-align:center;padding:26px 10px}
+</style>
+</head>
+<body>
+<main class="wrap" id="app"></main>
+<script type="module">
+import { $, mountTop, mountNav, toast } from '../assets/app.js?v=9';
+import { Mistakes } from '../assets/mistakes.js';
+import { basoulaSVG } from '../assets/basoula.js?v=9';
+
+const BOOK = 'pharm', TITLE = 'علم الأدوية';
+const T = (ar, en) => '<span class="ar-only">' + ar + '</span><span class="i18n">' + en + '</span>';
+const L = (ar, en) => document.body.classList.contains('lang-en') ? en : ar;
+mountTop({ back: true, title: T('خد بالك يا دكتور', 'Mistakes log'), sub: TITLE });
+mountNav('home');
+
+const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
+const list = Mistakes.all(BOOK);
+
+function render() {
+  const items = Mistakes.all(BOOK);
+  $('#app').innerHTML = `
+  <section class="hero" style="border-color:var(--red)">
+    <div class="hero-row">
+      <div class="bs-fig" style="flex:0 0 72px;width:72px">${basoulaSVG(72, items.length ? 'oops' : 'happy')}</div>
+      <div><h1 style="font-size:23px">${T('خد بالك يا دكتور', 'Mistakes log')}</h1>
+      <p>${items.length ? T(items.length + ' سؤال غلطت فيهم. راجعهم هنا قبل الامتحان، وهما بيتشالوا لما تحلهم صح.', items.length + ' questions you got wrong. Review them here before the exam; each one is removed once you answer it right.') : T('مفيش أخطاء مسجلة. أول ما تغلط في سؤال، هيتسجل هنا مع الإجابة الصح والشرح.', 'No mistakes logged. The moment you miss a question it is saved here with the right answer and explanation.')}</p></div>
+    </div>
+  </section>
+  ${items.length ? `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">
+      <a class="btn primary" href="exam.html?m=1">${T('امتحن نفسك في الأخطاء', 'Test yourself on mistakes')} (${Math.min(items.length, 40)})</a>
+      <button class="btn ghost" id="clear">${T('مسح السجل', 'Clear the log')}</button></div>` : ''}
+  <div id="list">${items.map((x, i) => `
+    <div class="mist">
+      <p class="q">${i + 1}. ${x.q}</p>
+      ${x.opts ? `<div class="ln bad">✗ ${T('إجابتك:', 'Your answer:')} <b style="font-family:var(--font-en)">${letters[x.chosen]} — ${x.opts[x.chosen] || ''}</b></div>
+      <div class="ln good">✓ ${T('الصح:', 'Correct:')} <b style="font-family:var(--font-en)">${letters[x.a]} — ${x.opts[x.a] || ''}</b></div>` : ''}
+      ${x.exp ? `<div class="ex">${x.exp}</div>` : ''}
+      <div class="meta"><span>${x.page ? T('الكتاب ص ' + x.page, 'book p. ' + x.page) : ''}</span><span>·</span><span>${T('غلطت فيه ' + x.tries + ' مرة', 'missed ' + x.tries + ' times')}</span>
+        <span style="flex:1"></span><button class="btn sm ghost" data-rm="${x.sig}">${T('شيله', 'Remove')}</button></div>
+    </div>`).join('')}</div>`;
+  document.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { Mistakes.remove(b.dataset.rm); toast(L('اتشال', 'Removed')); render(); });
+  const cl = $('#clear');
+  if (cl) cl.onclick = () => { if (confirm(L('تمسح كل سجل الأخطاء في الكتاب ده؟', 'Clear the whole mistakes log for this book?'))) { Mistakes.clear(BOOK); render(); } };
+}
+render();
+</script>
+</body>
+</html>
