@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f6f3ea">
 <title>تقدمي · الطب في الجيب مع د/بسوله</title>
-<link rel="stylesheet" href="./assets/style.css?v=8">
+<link rel="stylesheet" href="./assets/style.css?v=9">
 <style>
   .p-row{display:flex;align-items:center;gap:10px;margin:8px 0;text-decoration:none}
   .p-row .nm{flex:1;min-width:0}
@@ -28,7 +28,7 @@
 <body>
 <main class="wrap" id="app"><p class="mini-note">لحظة…</p></main>
 <script type="module">
-import { $, Store, mountTop, mountNav, toast, pctRing, esc } from './assets/app.js?v=8';
+import { $, Store, mountTop, mountNav, toast, pctRing, esc } from './assets/app.js?v=9';
 
 const T = (ar, en) => '<span class="ar-only">' + ar + '</span><span class="i18n">' + en + '</span>';
 const L = (ar, en) => document.body.classList.contains('lang-en') ? en : ar;
@@ -99,7 +99,7 @@ $('#app').innerHTML = `
   </div>
 `;
 
-$('#heroFig').innerHTML = (await import(P + 'assets/basoula.js?v=8')).basoulaSVG(84);
+$('#heroFig').innerHTML = (await import(P + 'assets/basoula.js?v=9')).basoulaSVG(84);
 
 $('#rows').innerHTML = books.map(b => {
   const im = idx[b.id];

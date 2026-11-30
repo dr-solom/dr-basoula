@@ -274,7 +274,7 @@ export function speak(text, lang = 'ar-EG') {
 
 /* ---------- pre-generated section audio (mp3 in audio/<lang>/) ---------- */
 export function audioUrl(book, ci, si, lang, part) {
-  return 'audio/' + (lang === 'en' ? 'en' : 'ar') + '/' + book + '_c' + ci + '_s' + si + '_p' + part + '.mp3';
+  return '../audio/' + (lang === 'en' ? 'en' : 'ar') + '/' + book + '_c' + ci + '_s' + si + '_p' + part + '.mp3';
 }
 
 export async function hasAudio(book, ci, si, lang) {
