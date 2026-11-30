@@ -37,8 +37,8 @@
 <body>
 <main class="wrap" id="app"><p class="mini-note">لحظة…</p></main>
 <script type="module">
-import { $, $$, qp, Store, mountTop, mountNav, toast, zoomable, speak, initSpeech } from '../assets/app.js?v=4';
-import { basoulaBubble } from '../assets/basoula.js?v=4';
+import { $, $$, qp, Store, mountTop, mountNav, toast, zoomable, speak, initSpeech } from '../assets/app.js?v=5';
+import { basoulaBubble } from '../assets/basoula.js?v=5';
 
 const BOOK = 'anatomy', TITLE = 'التشريح العام';
 const c = qp('c');
@@ -107,8 +107,12 @@ $('#sections').innerHTML = ch.sections.map((s, i) => {
   const enBlocks = (s.en_blocks && s.en_blocks.length)
     ? s.en_blocks.map(b => b.ul ? '<ul>' + b.ul.map(x => '<li>' + x + '</li>').join('') + '</ul>' : '<p>' + b.p + '</p>').join('')
     : (s.en || []).map(p => '<p>' + p + '</p>').join('');
-  const enLead = s.lead_en || ((s.en_blocks && s.en_blocks[0] && s.en_blocks[0].p) ? s.en_blocks[0].p : '');
-  const enRest = s.lead_en ? enBlocks : ((s.en_blocks && s.en_blocks.length > 1) ? s.en_blocks.slice(1).map(b => b.ul ? '<ul>' + b.ul.map(x => '<li>' + x + '</li>').join('') + '</ul>' : '<p>' + b.p + '</p>').join('') : '');
+  const firstIsP = !!(s.en_blocks && s.en_blocks[0] && s.en_blocks[0].p);
+  const enLead = s.lead_en || (firstIsP ? s.en_blocks[0].p : '');
+  const restBlocks = (s.en_blocks || []).slice((s.lead_en || firstIsP) ? 1 : 0);
+  const enRest = restBlocks.length
+    ? restBlocks.map(b => b.ul ? '<ul>' + b.ul.map(x => '<li>' + x + '</li>').join('') + '</ul>' : '<p>' + b.p + '</p>').join('')
+    : (s.lead_en ? enBlocks : '');
   const enFigs = (s.figs || []).map(f => `<figure class="fig">
       <img src="../${f.src}" alt="${(f.cap_en || '').replace(/"/g, '')}" loading="lazy">
       <figcaption>${f.cap_en || 'Figure from the book'}${f.page ? ` <span class="pg">(book p. ${f.page})</span>` : ''}</figcaption>
