@@ -125,13 +125,15 @@ def build(book):
     import shutil
     shutil.copy(path, f'{sitedir}/data.json')
     subs = {'__BOOK__': book, '__TITLE__': out['title_ar'],
-            '__COLOR__': info.get('color', '#1f6b4f'), '__EN__': out['title_en']}
+            '__COLOR__': info.get('color', '#1f6b4f'), '__EN__': out['title_en'], '__V__': '4'}
     for tpl in ('index', 'chapter', 'exam', 'mistakes'):
         html = open(f'{ROOT}/tpl/{tpl}.html', encoding='utf-8').read()
         for k, v in subs.items():
             html = html.replace(k, v)
         open(f'{sitedir}/{tpl}.html', 'w', encoding='utf-8').write(html)
     prog = open(f'{ROOT}/tpl/progress.html', encoding='utf-8').read()
+    for k, v in subs.items():
+        prog = prog.replace(k, v)
     open(f'{ROOT}/progress.html', 'w', encoding='utf-8').write(prog.replace('__P__', './'))
     open(f'{sitedir}/progress.html', 'w', encoding='utf-8').write(prog.replace('__P__', '../'))
     nsec = sum(len(c['sections']) for c in chapters)

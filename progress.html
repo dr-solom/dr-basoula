@@ -28,7 +28,7 @@
 <body>
 <main class="wrap" id="app"><p class="mini-note">لحظة…</p></main>
 <script type="module">
-import { $, Store, mountTop, mountNav, toast, pctRing, esc } from './assets/app.js';
+import { $, Store, mountTop, mountNav, toast, pctRing, esc } from './assets/app.js?v=4';
 
 mountTop({ title: 'تقدمي', sub: 'محفوظ على الجهاز ده' });
 mountNav('prog');
@@ -97,7 +97,7 @@ $('#app').innerHTML = `
   </div>
 `;
 
-$('#heroFig').innerHTML = (await import(P + 'assets/basoula.js')).basoulaSVG(84);
+$('#heroFig').innerHTML = (await import(P + 'assets/basoula.js?v=4')).basoulaSVG(84);
 
 $('#rows').innerHTML = books.map(b => {
   const im = idx[b.id];
