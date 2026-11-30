@@ -30,7 +30,7 @@ Last push commit: see `git log --oneline -1` (anatomy ch8-9 + English tips for h
 | res | 11 | 37 | 160 | 15 | live |
 | anatomy | 9 | 40 | 155 | 135 | live (c1-c9 complete) |
 | pubh | 12 | 97 | 243 | 11 | live (complete) |
-| histol | 1 of 14 | 8 | 23 | 5 | live (c1 microtechniques) |
+| histol | 3 of 14 | 25 | 69 | 16 | live (c1 microtechniques, c2 staining, c3 karyotype/banding) |
 | micro, pharm, parasit, biochem | — | — | — | — | not started |
 
 Figure counts dropped after the dedupe change in build.py (same page image is no longer repeated in a later section of the same chapter).
@@ -49,7 +49,7 @@ Figure counts dropped after the dedupe change in build.py (same page image is no
 ## Next run — start here
 1. histol: c2 onwards. Module pattern is `src/histol.py` + `src/histol_cN.py` (auto-loads c1..c14).
    Chapter plan from the book's own lecture headings (PDF page starts):
-   c1 microtechniques 5-11 (done) · c2 histological staining 16-24 · c3 karyotype & banding 25-35 ·
+   c1 microtechniques 5-11 (done) · c2 histological staining 16-24 (done) · c3 karyotype & banding 25-35 (done) ·
    c4 musculoskeletal MCQs 36-40 · c5 cell cycle 42-51 · c6 keratogenesis/epidermis 52-61 ·
    c7 thermoregulation & sensation (skin) 62-72 · c8 protective membranes/epithelia 73-87 ·
    c9 mononuclear phagocyte system 88-91 · c10 mixed MCQ bank 92-98 · c11 cell membrane 100-113 ·
