@@ -30,7 +30,7 @@ Last push commit: see `git log --oneline -1` (anatomy ch8-9 + English tips for h
 | res | 11 | 37 | 160 | 15 | live |
 | anatomy | 9 | 40 | 155 | 135 | live (c1-c9 complete) |
 | pubh | 12 | 97 | 243 | 11 | live (complete) |
-| histol | 3 of 14 | 25 | 69 | 16 | live (c1 microtechniques, c2 staining, c3 karyotype/banding) |
+| histol | 4 chapters | 35 | 91 | 20 | live (c1 microtechniques, c2 staining, c3 karyotype/banding, c4 cell cycle) |
 | micro, pharm, parasit, biochem | — | — | — | — | not started |
 
 Figure counts dropped after the dedupe change in build.py (same page image is no longer repeated in a later section of the same chapter).
@@ -50,10 +50,10 @@ Figure counts dropped after the dedupe change in build.py (same page image is no
 1. histol: c2 onwards. Module pattern is `src/histol.py` + `src/histol_cN.py` (auto-loads c1..c14).
    Chapter plan from the book's own lecture headings (PDF page starts):
    c1 microtechniques 5-11 (done) · c2 histological staining 16-24 (done) · c3 karyotype & banding 25-35 (done) ·
-   c4 musculoskeletal MCQs 36-40 · c5 cell cycle 42-51 · c6 keratogenesis/epidermis 52-61 ·
-   c7 thermoregulation & sensation (skin) 62-72 · c8 protective membranes/epithelia 73-87 ·
-   c9 mononuclear phagocyte system 88-91 · c10 mixed MCQ bank 92-98 · c11 cell membrane 100-113 ·
-   c12 membranous organelles 115-130 · c13 non-membranous organelles 131-144 · c14 nucleus 145-158.
+   c4 cell cycle 42-47 (done) · c5 keratogenesis/epidermis 52-61 · c6 thermoregulation & sensation (skin) 62-72 ·
+   c7 protective membranes/epithelia 73-87 · c8 mononuclear phagocyte system 88-91 ·
+   c9 cell membrane 100-113 · c10 membranous organelles 115-130 · c11 non-membranous organelles 131-144 ·
+   c12 nucleus 145-158. Pages 36-40, 92-98 and 159-168 are pure MCQ/OSPE banks, not content chapters.
    Reference text: `work/histol.txt` (`===== pNN =====` markers = PDF pages). MCQ banks at 159-168 need no chapter.
 2. Then micro, pharm, parasit, biochem in that order (parent's order), pushing and verifying per chapter.
 3. build.py now dedupes repeated English paragraphs per chapter and duplicate page figures; keep it that way.
