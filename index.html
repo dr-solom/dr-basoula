@@ -45,7 +45,7 @@
 import { $, loadBooks, Store, pctRing, mountNav, mountTop, initSpeech } from './assets/app.js?v=7';
 import { basoulaSVG } from './assets/basoula.js?v=7';
 
-mountTop({ title: 'الطب في الجيب', sub: 'مع د/بسوله' });
+mountTop({ title: 'الطب في الجيب', sub: '<span class="ar-only">مع د/بسوله</span><span class="i18n">with Dr. Basoula</span>' });
 const T = (ar, en) => '<span class="ar-only">' + ar + '</span><span class="i18n">' + en + '</span>';
 mountNav('home');
 initSpeech();

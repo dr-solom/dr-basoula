@@ -35,13 +35,13 @@ import { basoulaSVG } from '../assets/basoula.js?v=7';
 
 const BOOK = 'res', TITLE = 'مقدمة في البحث العلمي';
 const c = qp('c'), s = +(qp('s') || 1), e = qp('e'), m = qp('m');
+const T = (ar, en) => '<span class="ar-only">' + ar + '</span><span class="i18n">' + en + '</span>';
 mountTop({ back: true, title: T('امتحان', 'Exam'), sub: TITLE });
 mountNav('home');
 initSpeech();
 
 const meta = await (await fetch('./data.json', { cache: 'no-cache' })).json();
 const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
-const T = (ar, en) => '<span class="ar-only">' + ar + '</span><span class="i18n">' + en + '</span>';
 const ICO_OK = '<svg viewBox="0 0 24 24" width="15" height="15" style="vertical-align:-2px" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const ICO_BAD = '<svg viewBox="0 0 24 24" width="15" height="15" style="vertical-align:-2px" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" fill="none" stroke="#b42318" stroke-width="3.2" stroke-linecap="round"/></svg>';
 let title = '', qs = [], key = '', backHref = 'index.html', chapterId = '';
@@ -59,7 +59,7 @@ function shuffle(arr, seed) {
 
 if (m) {
   const all = Mistakes.all(BOOK);
-  title = 'خد بالك يا دكتور — مراجعة الأخطاء';
+  title = T('خد بالك يا دكتور — مراجعة الأخطاء', 'Mistakes review');
   qs = all.slice(0, 40).map(x => ({ q: x.q, opts: x.opts, a: x.a, exp_ar: x.exp, page: x.page }));
   key = 'mistakes'; chapterId = 'mistakes'; backHref = 'mistakes.html';
 } else if (qp('final')) {
@@ -67,13 +67,13 @@ if (m) {
   for (const ch of meta.chapters) for (const q of (ch.quiz || [])) bank.push(Object.assign({ chapter: ch.id }, q));
   const L = Math.min(60, bank.length);
   qs = shuffle(bank, 7).slice(0, L);
-  title = 'الامتحان الشامل · ' + TITLE;
+  title = T('الامتحان الشامل · ' + TITLE, 'Full-book exam · ' + (meta.title_en || TITLE));
   key = 'final'; chapterId = 'final'; backHref = 'index.html';
   if (!bank.length) { $('#app').innerHTML = '<div class="empty">' + T('الامتحان الشامل بيتضاف قريب.', 'The full-book exam is coming soon.') + '</div>'; throw new Error('empty'); }
 } else if (e) {
   const ex = (meta.exams || []).find(x => x.id === e);
   if (!ex) { $('#app').innerHTML = '<div class="empty">' + T('الامتحان مش موجود.', 'That exam does not exist.') + '</div>'; throw new Error('x'); }
-  title = ex.title_ar; qs = ex.qs; key = ex.id; backHref = 'index.html';
+  title = T(ex.title_ar, ex.title_en || ex.title_ar); qs = ex.qs; key = ex.id; backHref = 'index.html';
 } else {
   const ch = meta.chapters.find(x => x.id === c);
   if (!ch) { $('#app').innerHTML = '<div class="empty">' + T('الجزء مش موجود.', 'That part does not exist.') + '</div>'; throw new Error('x'); }
@@ -81,7 +81,7 @@ if (m) {
   const bank = ch.quiz || [];
   // each set starts at a rotating offset; a set never repeats a question inside itself
   const L = Math.min(25, bank.length);
-  title = ch.title_ar + ' · امتحان القسم';
+  title = T(ch.title_ar + ' · امتحان القسم', (ch.title_en || ch.title_ar) + ' · Section exam');
   qs = bank.slice(0, L); key = 'quiz-' + ch.id;
   backHref = 'chapter.html?c=' + ch.id;
   if (!bank.length) { $('#app').innerHTML = '<div class="empty">' + T('الامتحانات بتتضاف قريب.', 'Exams are coming soon.') + '</div>'; throw new Error('empty'); }

@@ -140,7 +140,7 @@ export function mountTop(opts = {}) {
   const el = document.createElement('div');
   el.className = 'top';
   el.innerHTML = '<div class="top-in">' +
-    (opts.back ? '<button class="back-btn" id="backBtn">→ رجوع</button>' : '') +
+    (opts.back ? '<button class="back-btn" id="backBtn"><span class="ar-only">→ رجوع</span><span class="i18n">← Back</span></button>' : '') +
     '<a class="brand" href="index.html">' +
       '<span class="bs-avatar">' + basoulaSVG(38) + '</span>' +
       '<span class="brand-txt"><b>' + (opts.title || 'الطب في الجيب') + '</b><span>' + (opts.sub || 'مع د/بسوله') + '</span></span>' +

@@ -486,6 +486,7 @@ body.lang-en .en-only li{font-family:var(--font-en);text-align:left}
 
 .ar-only{display:inline}
 body.lang-en .ar-only{display:none}
+body.lang-en .nav-in{direction:ltr}
 .i18n{display:none}
 body.lang-en .i18n.blk{display:block}
 body.lang-en .i18n{display:inline;direction:ltr;unicode-bidi:isolate}
