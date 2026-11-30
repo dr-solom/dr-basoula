@@ -131,6 +131,9 @@ def build(book):
         for k, v in subs.items():
             html = html.replace(k, v)
         open(f'{sitedir}/{tpl}.html', 'w', encoding='utf-8').write(html)
+    prog = open(f'{ROOT}/tpl/progress.html', encoding='utf-8').read()
+    open(f'{ROOT}/progress.html', 'w', encoding='utf-8').write(prog.replace('__P__', ''))
+    open(f'{sitedir}/progress.html', 'w', encoding='utf-8').write(prog.replace('__P__', '../'))
     nsec = sum(len(c['sections']) for c in chapters)
     nq = sum(len(c['quiz']) for c in chapters) + sum(len(e['qs']) for e in out['exams'])
     nfig = sum(len(s['figs']) for c in chapters for s in c['sections'])
