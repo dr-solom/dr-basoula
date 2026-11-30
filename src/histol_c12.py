@@ -266,7 +266,7 @@ CHAPTER = {
    'exp_ar': 'الصبغة اللي بتتراكم في قلب كبار السن هي الليبوفيوسين مش الميلانين.',
    'wrong_ar': ['الجلد فيه ميلانين.', 'شبكية العين فيها ميلانين.', 'المادة السوداء فيها ميلانين.', '', 'بصيلات الشعر فيها ميلانين.'],
    'exp_en': 'Age-related cardiac pigment is lipofuscin, not melanin.'},
-  {'q': 'The perinuclear space of the nuclear envelope is:', 'a': 1,
+  {'q': 'The perinuclear space of the nuclear envelope is:', 'a': 0,
    'opts': ['40 to 70 nm wide', '5 to 10 nm wide', 'Continuous with the nucleolus', 'Filled with ribosomes', 'The site of rRNA synthesis'],
    'q_ar': 'الفراغ حول النواة بين الغشائين عرضه:',
    'exp_ar': 'الفراغ بين الغشائين عرضه 40–70 نانومتر.',
