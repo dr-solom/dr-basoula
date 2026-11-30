@@ -78,6 +78,8 @@ def build(book):
     chapters = []
     for ci, ch in enumerate(CH['chapters'], 1):
         secs = []
+        seen = set()
+        figs_shown = set()
         for si, sec in enumerate(ch['sections'], 1):
             a, b = sec.get('pages', [ch['pages'][0], ch['pages'][1]])
             en = clean(book, a, b, m.HEADERS)
@@ -86,6 +88,9 @@ def build(book):
                 _t = _p.strip()
                 if not _t:
                     continue
+                if _t in seen:
+                    continue
+                seen.add(_t)
                 _li = re.match(r'^(?:\d{1,2}\s*[-.)]\s*|[\u2022\-\u2013]\s*)(.+)$', _t)
                 if _li:
                     if en_blocks and en_blocks[-1].get('ul') is not None:
@@ -100,6 +105,9 @@ def build(book):
                 if str(p) in caps and not caps[str(p)]:
                     continue
                 for f in figs_by_page.get(p, []):
+                    if (p, f['file']) in figs_shown:
+                        continue
+                    figs_shown.add((p, f['file']))
                     figs.append({'src': f['file'], 'page': p,
                                  'cap_ar': caps.get(str(p)) or ch.get('figcaps', {}).get(str(p)) or f'رسمة من الكتاب (ص {p})'})
             _x = ENX.get(f"{ch.get('id', f'c{ci}')}:{si-1}", {})
