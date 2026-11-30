@@ -1,0 +1,102 @@
+{
+  "c1:0": {
+    "q_ar": "أي مما يلي يعكس نطاق الفسيولوجي بشكل أفضل، على عكس التشريح؟",
+    "exp_en": "Physiology studies function: measuring filtration rate under different pressures is a functional measurement, while the other options describe structure.",
+    "wrong_ar": ["تشريح الأوعية الدموية للكلية وصف تركيبي، مش وظيفي.", "", "طبقات جدار الأمعاء تركيب نسيجي، مش وظيفة.", "منشأ الأعصاب القحفية تشريح وصفي.", "تحديد مكان الغدد الصمّاء تشريح، مش دراسة وظيفة."]
+  },
+  "c1:1": {
+    "q_ar": "باحث بيختبر تأثير نقص الأكسجين على إنتاج ATP في الميتوكوندريا. أنهي مستوى تنظيم بيتدرس؟",
+    "exp_en": "The focus is the chemistry happening inside mitochondria, which is the molecular level.",
+    "wrong_ar": ["", "النسيج مجموعة خلايا متشابهة، مش كيمياء الميتوكوندريا.", "العضو تركيب أكبر من مستوى الجزيئات.", "الجهاز مجموعة أعضاء بتعمل وظيفة عامة.", "الكائن الكامل مستوى أعلى بكتير من السؤال."]
+  },
+  "c1:2": {
+    "q_ar": "فسيولوجي بيدرس إزاي مستقبلات الضغط بتعدّل معدل القلب عند الوقوف المفاجئ. ده يمثل أنهي مبدأ؟",
+    "exp_en": "The baroreflex is the classic negative feedback loop: the response opposes the change in blood pressure.",
+    "wrong_ar": ["التغذية الأمامية استجابة قبل حدوث التغيّر، والوقوف هنا غيّر الضغط فعلًا.", "التغذية الموجبة بتضخّم التغيّر، والقلب هنا بيعارضه.", "", "الاحتياط (redundancy) وجود أكتر من وسيلة لنفس الوظيفة، مش نوع التغذية الراجعة.", "التكيّف تغيّر على المدى الطويل، مش استجابة لحظية."]
+  },
+  "c1:3": {
+    "q_ar": "أي مما يلي نسيج ضام سائل؟",
+    "exp_en": "Blood is a connective tissue whose matrix is plasma, which makes it fluid.",
+    "wrong_ar": ["الظهارة نسيج تغطية وحماية، مش ضام.", "", "الغضروف نسيج ضام لكنه صلب، مش سائل.", "العضلات الهيكلية نسيج عضلي.", "النسيج العصبي نسيج عصبي متخصص."]
+  },
+  "c1:4": {
+    "q_ar": "أنهي وظيفة بيخدمها الغشاء المنفذ انتقائيًا في كل خلية بشكل مباشر؟",
+    "exp_en": "A selectively permeable membrane is the boundary that separates the intracellular fluid from the extracellular fluid.",
+    "wrong_ar": ["التكاثر وظيفة النواة والانقسام الخلوي.", "", "الهضم تكسير الغذاء في الجهاز الهضمي، مش وظيفة الغشاء.", "النمو زيادة الحجم أو عدد الخلايا.", "الإخراج إزالة الفضلات من الجسم."]
+  },
+  "c1:5": {
+    "q_ar": "انعكاس سحب الإيد بعد جرحها مثال على:",
+    "exp_en": "Responding to a painful stimulus is responsiveness (excitability), mediated by the nervous system.",
+    "wrong_ar": ["الانقباضية قدرة الخلية العضلية على التقصير.", "", "التمثيل الغذائي تفاعلات كيميائية داخل الخلايا.", "الإخراج إزالة الفضلات النيتروجينية.", "النمو زيادة في حجم أو عدد الخلايا."]
+  },
+  "c1:6": {
+    "q_ar": "أي مما يلي ليس من احتياجات البقاء للجسم؟",
+    "exp_en": "The five survival needs are nutrients, oxygen, water, normal temperature and atmospheric pressure.",
+    "wrong_ar": ["الغذاء واحد من احتياجات البقاء الخمسة.", "الأكسجين واحد من احتياجات البقاء الخمسة.", "الماء واحد من احتياجات البقاء الخمسة.", "الضغط الجوي واحد منها، ولازم لتبادل الغازات في الرئتين.", ""]
+  },
+  "c1:7": {
+    "q_ar": "تكسير المواد لوحدات أبسط اسمه:",
+    "exp_en": "Catabolism is the breaking-down half of metabolism; anabolism builds larger molecules.",
+    "wrong_ar": ["البناء (anabolism) تكوين مواد أعقد من أبسط.", "", "الإخراج إزالة الفضلات من الجسم.", "الهضم تكسير الغذاء في القناة الهضمية، لكن السؤال عن العملية الخلوية العامة.", "النمو زيادة في حجم الجسم."]
+  },
+  "c1:8": {
+    "q_ar": "أنهي مستوى تنظيمي هو مجموعة أعضاء بتعمل وظيفة عامة واحدة؟",
+    "exp_en": "An organ system is a group of organs that together perform one overall function, such as the urinary system.",
+    "wrong_ar": ["النسيج مجموعة خلايا متشابهة بتعمل وظيفة محددة.", "العضو تركيب من أكتر من نسيج.", "", "الكائن الكامل كل الأجهزة مع بعض.", "المستوى الخلوي أصغر بكتير من العضو."]
+  },
+  "c1:9": {
+    "q_ar": "جهاز الجلد بيحمي الجسم أساسًا عن طريق:",
+    "exp_en": "The integumentary system is the external boundary that keeps water in and blocks pathogens, heat, sun and chemicals.",
+    "wrong_ar": ["إنتاج الهرمونات وظيفة الغدد الصمّاء.", "", "فلترة البلازما وظيفة الكلية.", "إنتاج ATP وظيفة الميتوكوندريا.", "تخزين الجليكوجين في الكبد والعضلات."]
+  },
+  "c2:0": {
+    "q_ar": "التوازن الداخلي (homeostasis) أفضل تعريف له:",
+    "exp_en": "Homeostasis is dynamic constancy of the internal environment around a set point, not a frozen state.",
+    "wrong_ar": ["الثبات الجامد مش صحيح؛ القيم بتتذبذب حوالين نقطة الضبط.", "", "الغياب الكامل للتغيّر مستحيل بيولوجيًا.", "مجموع حركات الجسم مش تعريف للتوازن.", "القدرة على التكاثر وظيفة تانية خالص."]
+  },
+  "c2:1": {
+    "q_ar": "أشهر آلية للتوازن الداخلي في الجسم:",
+    "exp_en": "Negative feedback is the dominant homeostatic mechanism; positive feedback is rare.",
+    "wrong_ar": ["الموجبة نادرة (زي الولادة وتخثر الدم).", "", "التغذية الأمامية موجودة لكنها مش الأشهر.", "تثبيط أمامي تفصيلة فرعية مش النمط العام.", "التحكم المفتوح الحلقة مش النمط الأساسي في الجسم."]
+  },
+  "c2:2": {
+    "q_ar": "المستقبل في نظام التحكم:",
+    "exp_en": "The receptor senses the change and sends that information to the control center.",
+    "wrong_ar": ["تنفيذ الاستجابة وظيفة المستجيب (effector).", "", "مقارنة القيمة بنقطة الضبط وظيفة مركز التحكم.", "إنتاج الهرمونات وظيفة الغدد.", "تخزين الطاقة وظيفة الدهن والجليكوجين."]
+  },
+  "c2:3": {
+    "q_ar": "انقباضات الرحم أثناء الولادة مثال على:",
+    "exp_en": "Oxytocin increases contractions, which increase oxytocin release: a self-amplifying positive feedback loop.",
+    "wrong_ar": ["السالبة بتعارض التغيّر، وهنا التغيّر بيتضخّم.", "", "الأمامية استجابة قبل حدوث التغيّر.", "توازن الكتلة عن الداخل والخارج مش نوع تحكم.", "التدفق مع التدرّج عن فرق الضغط."]
+  },
+  "c2:4": {
+    "q_ar": "كسب (gain) نظام التحكم هو:",
+    "exp_en": "Gain is the ratio of the correction to the error.",
+    "wrong_ar": ["الخطأ عند الراحة مش تعريف الكسب.", "", "سرعة المستجيب مش الكسب.", "عدد المستقبلات مش الكسب.", "نقطة الضبط قيمة مرجعية مش كسب."]
+  },
+  "c2:5": {
+    "q_ar": "زيادة إفراز الإنسولين بمجرد رؤية وشمّ الأكل مثال على:",
+    "exp_en": "The response begins before blood glucose changes, which is feedforward control.",
+    "wrong_ar": ["الموجبة بتضخّم التغيّر.", "السالبة بتحصل بعد التغيّر، وهنا الاستجابة قبله.", "", "توازن الكتلة مش نوع تحكم.", "التأقلم تغيّر تدريجي بفعل البيئة."]
+  },
+  "c2:6": {
+    "q_ar": "أنهي عبارة عن توازن الكتلة صحيحة؟",
+    "exp_en": "In steady state input equals output, so total body mass stays constant.",
+    "wrong_ar": ["لو الداخل دايمًا أكبر، الكتلة هتزيد باستمرار.", "", "الخارج بيعتمد على الداخل.", "توازن الكتلة ينطبق على الماء والأملاح والطاقة وغيرها.", "مش محتاج تغذية موجبة."]
+  },
+  "c2:7": {
+    "q_ar": "التكيّف (adaptation) يختلف عن التأقلم في إنه:",
+    "exp_en": "Adaptation is genetic and develops over generations; acclimatization is a reversible physiological change within a lifetime.",
+    "wrong_ar": ["الأيام دي تأقلم مش تكيّف.", "التكيّف جيني وغالبًا مش قابل للرجوع في الفرد.", "", "التكيّف بيخص النوع مش الفرد.", "لازمه تغيّر فسيولوجي أو تركيبي."]
+  },
+  "c2:8": {
+    "q_ar": "تدفق الدم من منطقة ضغط أعلى لمنطقة ضغط أقل مثال على:",
+    "exp_en": "Flow down a pressure gradient is passive and needs no ATP.",
+    "wrong_ar": ["النقل النشط محتاج ATP ضد التدرّج.", "", "التغذية الموجبة مش نوع تدفق.", "البناء عملية أَيضية.", "التغذية الأمامية نوع تحكم مش تدفق."]
+  },
+  "c2:9": {
+    "q_ar": "الشكل المقعر لخلايا الدم الحمراء يوضّح:",
+    "exp_en": "The biconcave shape increases surface area for gas exchange: structure serves function.",
+    "wrong_ar": ["التوازن الداخلي مفهوم أوسع بكتير.", "", "التغذية الموجبة مالهاش علاقة بالشكل.", "توازن الكتلة مش شكل الخلية.", "التأقلم تغيّر فسيولوجي مع البيئة."]
+  }
+}

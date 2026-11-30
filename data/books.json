@@ -1,0 +1,110 @@
+{
+  "site": {
+    "title_ar": "الطب في الجيب",
+    "sub_ar": "مع د/بسوله",
+    "title_en": "Medicine in the Pocket",
+    "updated": "2026-11-30"
+  },
+  "books": [
+    {
+      "id": "phys",
+      "title_ar": "الفسيولوجي",
+      "title_en": "Human Physiology",
+      "author": "Prof. Mona A. Hussain",
+      "pages": 121,
+      "color": "#4a7a63",
+      "tag": "MED 101",
+      "note": "وظائف الجسم من الخلية للجهاز"
+    },
+    {
+      "id": "anatomy",
+      "title_ar": "التشريح العام",
+      "title_en": "General Anatomy",
+      "author": "Dr. Reham Atef El-Sherif",
+      "pages": 157,
+      "color": "#2f6b73",
+      "tag": "Anatomy",
+      "note": "تركيب جسم الإنسان"
+    },
+    {
+      "id": "histol",
+      "title_ar": "الهستولوجي",
+      "title_en": "Histology — Module 1",
+      "author": "1st year",
+      "pages": 168,
+      "color": "#3f6a8a",
+      "tag": "Histology",
+      "note": "الأنسجة وتقنيات التحضير"
+    },
+    {
+      "id": "histo",
+      "title_ar": "الباثولوجي الأساسي",
+      "title_en": "Basics of Histopathology",
+      "author": "Dr. Marwa Khashaba",
+      "pages": 56,
+      "color": "#6b5a86",
+      "tag": "Pathology",
+      "note": "إصابة الخلية والتراكمات"
+    },
+    {
+      "id": "biochem",
+      "title_ar": "الكيمياء الحيوية 1",
+      "title_en": "Medical Biochemistry 1",
+      "author": "Prof. Amany Elkazaz · Dr. Safinaz El Khoulany",
+      "pages": 359,
+      "color": "#8a6d3f",
+      "tag": "Biochem",
+      "note": "كيمياء الجسم والتمثيل الغذائي"
+    },
+    {
+      "id": "micro",
+      "title_ar": "الميكروبيولوجي والمناعة",
+      "title_en": "Medical Microbiology & Immunology",
+      "author": "Dr. Heba Ahmed",
+      "pages": 182,
+      "color": "#5a6b8c",
+      "tag": "Micro",
+      "note": "البكتيريا والفيروسات والمناعة"
+    },
+    {
+      "id": "pharm",
+      "title_ar": "الفارماكولوجي",
+      "title_en": "Pharmacology",
+      "author": "1st year",
+      "pages": 165,
+      "color": "#8a5f47",
+      "tag": "Pharma",
+      "note": "حركة الدواء وتأثيره"
+    },
+    {
+      "id": "parasit",
+      "title_ar": "الطفيليات",
+      "title_en": "Introduction to Parasitology",
+      "author": "Dr. Maha Alabbassy",
+      "pages": 176,
+      "color": "#5f7a4a",
+      "tag": "Parasitology",
+      "note": "الطفيليات اللي بتصيب الإنسان"
+    },
+    {
+      "id": "pubh",
+      "title_ar": "الصحة العامة وطب المجتمع",
+      "title_en": "Public Health & Community Medicine",
+      "author": "Blocks 1–3",
+      "pages": 149,
+      "color": "#2f7a72",
+      "tag": "Community",
+      "note": "الوقاية والبيئة والتغذية"
+    },
+    {
+      "id": "res",
+      "title_ar": "مقدمة في البحث العلمي",
+      "title_en": "Introduction to Research",
+      "author": "Research methodology",
+      "pages": 114,
+      "color": "#1d3a54",
+      "tag": "Research",
+      "note": "من الفكرة للبروتوكول والأخلاقيات"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+import { basoulaSVG, basoulaBubble } from './basoula.js';
+
+/* ---------- tiny helpers ---------- */
+export const $ = (s, r = document) => r.querySelector(s);
+export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+export const esc = (s = '') => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+export const qp = k => new URLSearchParams(location.search).get(k);
+
+let toastTimer;
+export function toast(msg) {
+  let t = $('.toast');
+  if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+  t.textContent = msg; t.classList.add('on');
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), 2200);
+}
+
+export function zoomable(root = document) {
+  let z = $('.zoom');
+  if (!z) {
+    z = document.createElement('div'); z.className = 'zoom';
+    z.innerHTML = '<img alt=""><button class="x">إغلاق</button>';
+    document.body.appendChild(z);
+    z.addEventListener('click', () => z.classList.remove('on'));
+  }
+  $$('.fig img', root).forEach(img => img.addEventListener('click', () => {
+    $('img', z).src = img.src; z.classList.add('on');
+  }));
+}
+
+/* ---------- progress store ---------- */
+const KEY = 'basoula.progress.v1';
+const blank = () => ({ v: 1, seen: {}, exams: {}, last: null, streak: { days: [], last: null }, settings: { lang: 'ar' }, created: Date.now() });
+
+export const Store = {
+  data: null,
+  load() {
+    if (this.data) return this.data;
+    try { this.data = JSON.parse(localStorage.getItem(KEY)) || blank(); }
+    catch (e) { this.data = blank(); }
+    this.data.seen ||= {}; this.data.exams ||= {}; this.data.streak ||= { days: [], last: null };
+    this.data.settings ||= { lang: 'ar' };
+    return this.data;
+  },
+  save() { try { localStorage.setItem(KEY, JSON.stringify(this.data)); } catch (e) { /* private mode */ } },
+  lang() { return this.load().settings.lang; },
+  setLang(l) { this.load().settings.lang = l; this.save(); document.body.classList.toggle('lang-en', l === 'en'); },
+  touchStreak() {
+    const d = this.load(), today = new Date().toISOString().slice(0, 10);
+    if (!d.streak.days.includes(today)) d.streak.days.push(today);
+    d.streak.last = today;
+    d.streak.days = d.streak.days.slice(-400);
+    this.save();
+  },
+  ch(book, ch) {
+    const d = this.load();
+    d.seen[book] ||= {}; d.seen[book][ch] ||= { s: [], q: 0, t: 0 };
+    return d.seen[book][ch];
+  },
+  markSection(book, ch, idx, on) {
+    const c = this.ch(book, ch);
+    const s = new Set(c.s);
+    on ? s.add(idx) : s.delete(idx);
+    c.s = [...s].sort((a, b) => a - b); c.t = Date.now();
+    this.touchStreak(); this.save();
+  },
+  setQuiz(book, ch, pct) {
+    const c = this.ch(book, ch);
+    c.q = Math.max(c.q || 0, Math.round(pct)); c.t = Date.now();
+    this.touchStreak(); this.save();
+  },
+  setExam(book, examId, pct, total) {
+    const d = this.load();
+    d.exams[book] ||= {};
+    const e = d.exams[book][examId] || { best: 0, attempts: 0, history: [] };
+    e.attempts++; e.best = Math.max(e.best, Math.round(pct)); e.total = total; e.t = Date.now();
+    e.history.push({ t: Date.now(), pct: Math.round(pct) }); e.history = e.history.slice(-12);
+    d.exams[book][examId] = e;
+    this.touchStreak(); this.save();
+  },
+  theme() { try { return localStorage.getItem('basoula.theme') || 'light'; } catch (e) { return 'light'; } },
+  setTheme(t) { try { localStorage.setItem('basoula.theme', t); } catch (e) {} document.documentElement.dataset.theme = t; },
+  setLast(book, ch) { this.load().last = { book, ch, t: Date.now() }; this.save(); },
+  chapterPct(book, chapter) {
+    const c = this.ch(book, chapter.id);
+    const n = chapter.sections.length || 1;
+    const read = Math.min(c.s.length / n, 1);
+    const quiz = chapter.quiz && chapter.quiz.length ? (c.q || 0) / 100 : 1;
+    return Math.round((read * 0.85 + quiz * 0.15) * 100);
+  },
+  bookPct(book) {
+    if (!book.chapters.length) return 0;
+    const sum = book.chapters.reduce((a, c) => a + this.chapterPct(book.id, c), 0);
+    return Math.round(sum / book.chapters.length);
+  },
+  exportCode() {
+    const raw = JSON.stringify(this.load());
+    return 'BSL1-' + btoa(unescape(encodeURIComponent(raw))).replace(/=+$/, '');
+  },
+  importCode(code) {
+    try {
+      const raw = decodeURIComponent(escape(atob(code.replace(/^BSL1-/, '').replace(/\s/g, ''))));
+      const obj = JSON.parse(raw);
+      if (!obj || typeof obj !== 'object') throw 0;
+      this.data = obj; this.save(); return true;
+    } catch (e) { return false; }
+  },
+  reset() { this.data = blank(); this.save(); }
+};
+
+/* ---------- data ---------- */
+export async function loadBooks() {
+  const r = await fetch('data/books.json', { cache: 'no-cache' });
+  return r.json();
+}
+export async function loadBook(id) {
+  const r = await fetch('data/' + id + '.json', { cache: 'no-cache' });
+  return r.json();
+}
+
+/* ---------- shared chrome ---------- */
+export function mountTop(opts = {}) {
+  const el = document.createElement('div');
+  el.className = 'top';
+  el.innerHTML = '<div class="top-in">' +
+    (opts.back ? '<button class="back-btn" id="backBtn">→ رجوع</button>' : '') +
+    '<a class="brand" href="index.html">' +
+      '<span class="bs-avatar">' + basoulaSVG(38) + '</span>' +
+      '<span class="brand-txt"><b>' + (opts.title || 'الطب في الجيب') + '</b><span>' + (opts.sub || 'مع د/بسوله') + '</span></span>' +
+    '</a>' +
+    '<span class="top-sp"></span>' + (opts.extra || '') +
+    '<button class="icon-btn" id="themeBtn" title="فاتح / غامق">' + (Store.theme() === 'dark' ? '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>' : '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>') + '</button>' +
+    '<button class="icon-btn" id="langBtn" title="عربي / English">' + (Store.lang() === 'en' ? 'ع' : 'EN') + '</button>' +
+  '</div>';
+  document.body.prepend(el);
+  const bb = $('#backBtn');
+  if (bb) bb.onclick = () => { if (history.length > 1) history.back(); else location.href = 'index.html'; };
+  $('#themeBtn').onclick = () => {
+    const next = Store.theme() === 'dark' ? 'light' : 'dark';
+    Store.setTheme(next);
+    $('#themeBtn').innerHTML = next === 'dark' ? '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>' : '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>';
+  };
+  $('#langBtn').onclick = () => {
+    const next = Store.lang() === 'ar' ? 'en' : 'ar';
+    Store.setLang(next);
+    $('#langBtn').textContent = next === 'en' ? 'ع' : 'EN';
+    toast(next === 'ar' ? 'الشرح بالعربي' : 'Explanation in English');
+    document.dispatchEvent(new CustomEvent('langchange'));
+  };
+  document.body.classList.toggle('lang-en', Store.lang() === 'en');
+}
+
+export function mountNav(active) {
+  const n = document.createElement('nav');
+  n.className = 'nav';
+  n.innerHTML = '<div class="nav-in">' +
+    '<a href="index.html" class="' + (active === 'home' ? 'on' : '') + '"><span class="ic">🏠</span>الرئيسية</a>' +
+    '<a href="progress.html" class="' + (active === 'prog' ? 'on' : '') + '"><span class="ic">📈</span>تقدمي</a>' +
+  '</div>';
+  document.body.appendChild(n);
+}
+
+/* ---------- speech (device TTS) ---------- */
+let voices = [];
+export function initSpeech() {
+  if (!('speechSynthesis' in window)) return;
+  const pick = () => { voices = speechSynthesis.getVoices(); };
+  pick(); speechSynthesis.onvoiceschanged = pick;
+}
+export function speak(text, lang = 'ar-EG') {
+  if (!('speechSynthesis' in window)) { toast('المتصفح ده مش بيدعم القراءة الصوتية'); return; }
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text.replace(/<[^>]+>/g, ' ').slice(0, 700));
+  const v = voices.find(v => v.lang && v.lang.toLowerCase().startsWith(lang.slice(0, 2)));
+  if (v) u.voice = v;
+  u.lang = lang; u.rate = .95;
+  speechSynthesis.speak(u);
+}
+
+export function pctRing(pct, size = 52, color = 'var(--green)') {
+  const r = (size - 8) / 2, c = 2 * Math.PI * r;
+  return '<div class="ring"><svg width="' + size + '" height="' + size + '">' +
+    '<circle cx="' + size / 2 + '" cy="' + size / 2 + '" r="' + r + '" fill="none" stroke="var(--paper2)" stroke-width="6"/>' +
+    '<circle cx="' + size / 2 + '" cy="' + size / 2 + '" r="' + r + '" fill="none" stroke="' + color + '" stroke-width="6" stroke-linecap="round" stroke-dasharray="' + c + '" stroke-dashoffset="' + (c * (1 - pct / 100)) + '"/>' +
+    '</svg><span>' + pct + '%</span></div>';
+}

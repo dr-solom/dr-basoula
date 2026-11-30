@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('basoula.theme')||'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ea">
+<title>الشرح · الهستوباثولوجي</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  .sect{margin-bottom:16px}
+  details.more{margin:6px 0 8px}
+  details.more summary{cursor:pointer;font-weight:800;font-size:13.5px;color:var(--green2);background:#eef6f1;border:1.5px dashed var(--green);border-radius:10px;padding:8px 11px;list-style:none}
+  details.more summary::-webkit-details-marker{display:none}
+  details.more summary:before{content:"▸ "}
+  details.more[open] summary:before{content:"▾ "}
+  details.more[open] summary{border-bottom-left-radius:0;border-bottom-right-radius:0;border-bottom-style:solid}
+  .more-body{padding:10px 12px;border:1.5px solid var(--green);border-top:0;border-radius:0 0 10px 10px;background:#fbfdfb}
+  .more-body h4{font-family:var(--font-head);font-size:16px;margin:10px 0 4px;color:var(--green2)}
+  .more-body p{margin:0 0 9px;font-size:15.5px}
+  .more-body ul{margin:0 0 10px;padding-inline-start:20px}
+  .more-body li{margin-bottom:4px;font-size:15.5px}
+  .lead{font-size:16px;line-height:1.8}
+  .en-only{display:none}
+  body.lang-en .ar-only{display:none}
+  body.lang-en .en-only{display:block}
+  .secnav{display:flex;gap:8px;align-items:center;margin:18px 0 6px;flex-wrap:wrap}
+  .toc{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+  .toc a{font-size:12px;border:1.5px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--ink2);background:var(--card)}
+  .speak{display:flex;gap:6px;align-items:center;margin:2px 0 8px}
+  .setgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:10px 0}
+  .setgrid a{border:1.5px solid var(--line);border-radius:9px;background:var(--paper2);text-align:center;padding:7px 2px;font-size:11.5px;font-weight:700;color:var(--ink)}
+  .setgrid a b{display:block;font-family:var(--font-en);font-size:13px}
+  .setgrid a.done{background:var(--ok-bg);border-color:var(--ok-bd)}
+</style>
+</head>
+<body>
+<main class="wrap" id="app"><p class="mini-note">لحظة…</p></main>
+<script type="module">
+import { $, $$, qp, Store, mountTop, mountNav, toast, zoomable, speak, initSpeech } from '../assets/app.js';
+import { basoulaBubble } from '../assets/basoula.js';
+
+const BOOK = 'histo', TITLE = 'الهستوباثولوجي';
+const c = qp('c');
+mountTop({ back: true, title: 'الشرح', sub: TITLE });
+mountNav('home');
+initSpeech();
+
+const meta = await (await fetch('./data.json', { cache: 'no-cache' })).json();
+const idx = meta.chapters.findIndex(x => x.id === c);
+const ch = meta.chapters[idx];
+if (!ch) { $('#app').innerHTML = '<div class="empty">الجزء مش موجود. <a href="index.html">رجوع</a></div>'; throw new Error('x'); }
+document.title = ch.title_ar + ' · ' + TITLE;
+Store.setLast(BOOK, c);
+const rec = Store.ch(BOOK, c);
+const bank = (ch.quiz || []).length;
+
+function blocks(arr) {
+  return (arr || []).map(x => {
+    if (typeof x === 'string') return '<p>' + x + '</p>';
+    if (x.ul) return '<ul>' + x.ul.map(i => '<li>' + i + '</li>').join('') + '</ul>';
+    if (x.h) return '<h4>' + x.h + '</h4>';
+    if (x.key) return '<div class="key">' + x.key + '</div>';
+    return '';
+  }).join('');
+}
+
+const recE = (Store.load().exams[BOOK] || {})['quiz-' + ch.id];
+const examN = Math.min(25, bank);
+
+$('#app').innerHTML = `
+<div class="ch-head">
+  <div class="kicker">${meta.title_ar} · الجزء ${idx + 1} من ${meta.chapters.length}</div>
+  <h1>${ch.title_ar}</h1>
+  <div class="en">${ch.title_en}</div>
+  <div class="bc-meta" style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap">
+    <span class="chip">${ch.sections.length} أقسام</span>
+    <span class="chip">صفحات <span dir="ltr">${ch.pages}</span></span>
+    ${bank ? `<span class="chip">${bank} سؤال في البنك</span>` : ''}
+  </div>
+</div>
+
+<div class="toc" id="toc"></div>
+<div id="sections"></div>
+
+${bank ? `<div class="sec-h"><h2>امتحان الجزء</h2><span class="rule"></span></div>
+<p class="mini-note" style="text-align:right;margin:0 0 8px">امتحان واحد فيه ${examN} سؤال حقيقي من القسم. تعيده زي ما تحب — كل محاولة الأسئلة والخيارات بترتيب مختلف، وفي الآخر بتشوف درجتك والأسئلة الغلط.</p>
+<a class="btn primary" href="exam.html?c=${ch.id}" style="display:block;text-align:center">${recE ? 'أعد الامتحان · أفضل نتيجة ' + recE.best + '%' : 'ابدأ امتحان القسم'} ←</a>
+<a class="btn yellow" href="exam.html?final=1" style="margin-top:10px;display:block;text-align:center">الامتحان الشامل على الكتاب كله ←</a>` : ''}
+
+<div class="secnav">
+  ${idx > 0 ? `<a class="btn sm" href="chapter.html?c=${meta.chapters[idx - 1].id}">→ السابق</a>` : ''}
+  <span style="flex:1"></span>
+  ${idx < meta.chapters.length - 1 ? `<a class="btn yellow" href="chapter.html?c=${meta.chapters[idx + 1].id}">الجزء اللي بعده ←</a>` : ''}
+</div>
+<p class="mini-note">${meta.source_note || ''}</p>
+`;
+
+$('#toc').innerHTML = ch.sections.map((s, i) => `<a href="#s${i}">${i + 1}. ${s.h_ar}</a>`).join('');
+
+$('#sections').innerHTML = ch.sections.map((s, i) => {
+  const done = rec.s.includes(i);
+  const figs = (s.figs || []).map(f => `<figure class="fig">
+      <img src="../${f.src}" alt="${(f.cap_ar || '').replace(/"/g, '')}" loading="lazy">
+      <figcaption>${f.cap_ar || ''}${f.page ? ` <span class="pg">(الكتاب ص ${f.page})</span>` : ''}</figcaption>
+    </figure>`).join('');
+  return `<article class="card sect ${done ? 'done' : ''}" id="s${i}">
+    <span class="num">${i + 1} / ${ch.sections.length}</span>
+    <h3 class="ar-only">${s.h_ar}<span class="en">${s.h_en || ''}</span></h3>
+    <h3 class="en-only">${s.h_en || s.h_ar}</h3>
+    <div class="ar-only">
+      <div class="lead">${s.lead_ar || ''}</div>
+      ${s.ar && s.ar.length ? `<details class="more"><summary>الشرح المفصّل</summary><div class="more-body">${blocks(s.ar)}</div></details>` : ''}
+      ${s.key_ar ? `<div class="key">${s.key_ar}</div>` : ''}
+      ${figs}
+      ${s.tip_ar ? basoulaBubble(s.tip_ar) : ''}
+      <div class="speak"><button class="speak-btn" data-say="${i}">🔊 اسمع الشرح</button></div>
+    </div>
+    <div class="en-only en-body">${(s.en || []).map(p => '<p>' + p + '</p>').join('') || '<p>' + (s.h_en || '') + '</p>'}</div>
+    <div class="done-row">
+      <span class="lbl">${done ? 'خلصت الجزء ده ✓' : 'علّم لما تخلص الجزء ده'}</span>
+      <label class="switch"><input type="checkbox" data-done="${i}" ${done ? 'checked' : ''}><i></i></label>
+    </div>
+  </article>`;
+}).join('');
+
+$$('[data-done]').forEach(inp => inp.addEventListener('change', e => {
+  const i = +e.target.dataset.done;
+  Store.markSection(BOOK, c, i, e.target.checked);
+  const card = e.target.closest('.card');
+  card.classList.toggle('done', e.target.checked);
+  card.querySelector('.lbl').textContent = e.target.checked ? 'خلصت الجزء ده ✓' : 'علّم لما تخلص الجزء ده';
+  if (e.target.checked) toast('تمام! اتسجل في تقدمك');
+}));
+
+$$('[data-say]').forEach(btn => btn.addEventListener('click', () => {
+  const s = ch.sections[+btn.dataset.say];
+  const txt = s.lead_ar + ' ' + (s.ar || []).map(x => typeof x === 'string' ? x : (x.ul ? x.ul.join('. ') : (x.h || x.key || ''))).join(' ');
+  speak(txt, 'ar-EG');
+  toast('بيقرا الشرح… (لو مفيش صوت عربي على الجهاز مش هيشتغل)');
+}));
+
+zoomable();
+</script>
+</body>
+</html>

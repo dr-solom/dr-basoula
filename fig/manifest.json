@@ -1,0 +1,5476 @@
+{
+ "phys": [
+  {
+   "page": 1,
+   "file": "fig/phys/p001.jpg",
+   "w": 1018,
+   "h": 771
+  },
+  {
+   "page": 4,
+   "file": "fig/phys/p004.jpg",
+   "w": 901,
+   "h": 768
+  },
+  {
+   "page": 5,
+   "file": "fig/phys/p005.jpg",
+   "w": 953,
+   "h": 442
+  },
+  {
+   "page": 6,
+   "file": "fig/phys/p006.jpg",
+   "w": 954,
+   "h": 524
+  },
+  {
+   "page": 13,
+   "file": "fig/phys/p013.jpg",
+   "w": 828,
+   "h": 307
+  },
+  {
+   "page": 14,
+   "file": "fig/phys/p014.jpg",
+   "w": 956,
+   "h": 462
+  },
+  {
+   "page": 16,
+   "file": "fig/phys/p016.jpg",
+   "w": 956,
+   "h": 722
+  },
+  {
+   "page": 17,
+   "file": "fig/phys/p017.jpg",
+   "w": 956,
+   "h": 473
+  },
+  {
+   "page": 20,
+   "file": "fig/phys/p020.jpg",
+   "w": 969,
+   "h": 312
+  },
+  {
+   "page": 21,
+   "file": "fig/phys/p021.jpg",
+   "w": 1019,
+   "h": 1075
+  },
+  {
+   "page": 22,
+   "file": "fig/phys/p022.jpg",
+   "w": 813,
+   "h": 529
+  },
+  {
+   "page": 24,
+   "file": "fig/phys/p024.jpg",
+   "w": 838,
+   "h": 324
+  },
+  {
+   "page": 25,
+   "file": "fig/phys/p025.jpg",
+   "w": 956,
+   "h": 546
+  },
+  {
+   "page": 27,
+   "file": "fig/phys/p027.jpg",
+   "w": 956,
+   "h": 537
+  },
+  {
+   "page": 29,
+   "file": "fig/phys/p029.jpg",
+   "w": 687,
+   "h": 489
+  },
+  {
+   "page": 31,
+   "file": "fig/phys/p031.jpg",
+   "w": 956,
+   "h": 726
+  },
+  {
+   "page": 32,
+   "file": "fig/phys/p032.jpg",
+   "w": 716,
+   "h": 523
+  },
+  {
+   "page": 33,
+   "file": "fig/phys/p033.jpg",
+   "w": 961,
+   "h": 988
+  },
+  {
+   "page": 34,
+   "file": "fig/phys/p034.jpg",
+   "w": 955,
+   "h": 575
+  },
+  {
+   "page": 35,
+   "file": "fig/phys/p035.jpg",
+   "w": 956,
+   "h": 1220
+  },
+  {
+   "page": 36,
+   "file": "fig/phys/p036.jpg",
+   "w": 1031,
+   "h": 960
+  },
+  {
+   "page": 37,
+   "file": "fig/phys/p037.jpg",
+   "w": 956,
+   "h": 790
+  },
+  {
+   "page": 38,
+   "file": "fig/phys/p038.jpg",
+   "w": 953,
+   "h": 292
+  },
+  {
+   "page": 39,
+   "file": "fig/phys/p039.jpg",
+   "w": 954,
+   "h": 598
+  },
+  {
+   "page": 40,
+   "file": "fig/phys/p040.jpg",
+   "w": 957,
+   "h": 675
+  },
+  {
+   "page": 41,
+   "file": "fig/phys/p041.jpg",
+   "w": 636,
+   "h": 443
+  },
+  {
+   "page": 42,
+   "file": "fig/phys/p042.jpg",
+   "w": 654,
+   "h": 1224
+  },
+  {
+   "page": 43,
+   "file": "fig/phys/p043.jpg",
+   "w": 957,
+   "h": 353
+  },
+  {
+   "page": 44,
+   "file": "fig/phys/p044.jpg",
+   "w": 763,
+   "h": 633
+  },
+  {
+   "page": 45,
+   "file": "fig/phys/p045.jpg",
+   "w": 825,
+   "h": 443
+  },
+  {
+   "page": 46,
+   "file": "fig/phys/p046.jpg",
+   "w": 953,
+   "h": 1140
+  },
+  {
+   "page": 47,
+   "file": "fig/phys/p047.jpg",
+   "w": 1039,
+   "h": 847
+  },
+  {
+   "page": 48,
+   "file": "fig/phys/p048.jpg",
+   "w": 887,
+   "h": 802
+  },
+  {
+   "page": 51,
+   "file": "fig/phys/p051.jpg",
+   "w": 1050,
+   "h": 1119
+  },
+  {
+   "page": 52,
+   "file": "fig/phys/p052.jpg",
+   "w": 955,
+   "h": 690
+  },
+  {
+   "page": 54,
+   "file": "fig/phys/p054.jpg",
+   "w": 1061,
+   "h": 477
+  },
+  {
+   "page": 56,
+   "file": "fig/phys/p056.jpg",
+   "w": 1042,
+   "h": 183
+  },
+  {
+   "page": 60,
+   "file": "fig/phys/p060.jpg",
+   "w": 1062,
+   "h": 1243
+  },
+  {
+   "page": 61,
+   "file": "fig/phys/p061.jpg",
+   "w": 956,
+   "h": 842
+  },
+  {
+   "page": 65,
+   "file": "fig/phys/p065.jpg",
+   "w": 953,
+   "h": 352
+  },
+  {
+   "page": 66,
+   "file": "fig/phys/p066.jpg",
+   "w": 823,
+   "h": 498
+  },
+  {
+   "page": 69,
+   "file": "fig/phys/p069.jpg",
+   "w": 1073,
+   "h": 1110
+  },
+  {
+   "page": 70,
+   "file": "fig/phys/p070.jpg",
+   "w": 955,
+   "h": 1081
+  },
+  {
+   "page": 71,
+   "file": "fig/phys/p071.jpg",
+   "w": 929,
+   "h": 422
+  },
+  {
+   "page": 73,
+   "file": "fig/phys/p073.jpg",
+   "w": 847,
+   "h": 503
+  },
+  {
+   "page": 74,
+   "file": "fig/phys/p074.jpg",
+   "w": 665,
+   "h": 370
+  },
+  {
+   "page": 75,
+   "file": "fig/phys/p075.jpg",
+   "w": 1040,
+   "h": 505
+  },
+  {
+   "page": 77,
+   "file": "fig/phys/p077.jpg",
+   "w": 1035,
+   "h": 1098
+  },
+  {
+   "page": 78,
+   "file": "fig/phys/p078.jpg",
+   "w": 883,
+   "h": 1257
+  }
+ ],
+ "histo": [
+  {
+   "page": 1,
+   "file": "fig/histo/p001.jpg",
+   "w": 1141,
+   "h": 442
+  },
+  {
+   "page": 4,
+   "file": "fig/histo/p004.jpg",
+   "w": 1035,
+   "h": 864
+  },
+  {
+   "page": 8,
+   "file": "fig/histo/p008.jpg",
+   "w": 1021,
+   "h": 881
+  },
+  {
+   "page": 10,
+   "file": "fig/histo/p010.jpg",
+   "w": 431,
+   "h": 390
+  },
+  {
+   "page": 11,
+   "file": "fig/histo/p011.jpg",
+   "w": 807,
+   "h": 771
+  },
+  {
+   "page": 12,
+   "file": "fig/histo/p012.jpg",
+   "w": 1032,
+   "h": 1016
+  },
+  {
+   "page": 14,
+   "file": "fig/histo/p014.jpg",
+   "w": 1023,
+   "h": 901
+  },
+  {
+   "page": 15,
+   "file": "fig/histo/p015.jpg",
+   "w": 928,
+   "h": 504
+  },
+  {
+   "page": 16,
+   "file": "fig/histo/p016.jpg",
+   "w": 1027,
+   "h": 590
+  },
+  {
+   "page": 17,
+   "file": "fig/histo/p017.jpg",
+   "w": 1003,
+   "h": 376
+  },
+  {
+   "page": 19,
+   "file": "fig/histo/p019.jpg",
+   "w": 914,
+   "h": 1240
+  },
+  {
+   "page": 20,
+   "file": "fig/histo/p020.jpg",
+   "w": 754,
+   "h": 1180
+  },
+  {
+   "page": 21,
+   "file": "fig/histo/p021.jpg",
+   "w": 1027,
+   "h": 618
+  },
+  {
+   "page": 22,
+   "file": "fig/histo/p022.jpg",
+   "w": 1064,
+   "h": 1343
+  },
+  {
+   "page": 23,
+   "file": "fig/histo/p023.jpg",
+   "w": 691,
+   "h": 411
+  },
+  {
+   "page": 24,
+   "file": "fig/histo/p024.jpg",
+   "w": 971,
+   "h": 280
+  },
+  {
+   "page": 25,
+   "file": "fig/histo/p025.jpg",
+   "w": 772,
+   "h": 591
+  },
+  {
+   "page": 26,
+   "file": "fig/histo/p026.jpg",
+   "w": 683,
+   "h": 239
+  },
+  {
+   "page": 28,
+   "file": "fig/histo/p028.jpg",
+   "w": 1030,
+   "h": 1286
+  },
+  {
+   "page": 30,
+   "file": "fig/histo/p030.jpg",
+   "w": 955,
+   "h": 311
+  },
+  {
+   "page": 31,
+   "file": "fig/histo/p031.jpg",
+   "w": 479,
+   "h": 251
+  },
+  {
+   "page": 32,
+   "file": "fig/histo/p032.jpg",
+   "w": 1015,
+   "h": 380
+  },
+  {
+   "page": 33,
+   "file": "fig/histo/p033.jpg",
+   "w": 1019,
+   "h": 397
+  },
+  {
+   "page": 34,
+   "file": "fig/histo/p034.jpg",
+   "w": 950,
+   "h": 484
+  },
+  {
+   "page": 35,
+   "file": "fig/histo/p035.jpg",
+   "w": 986,
+   "h": 925
+  },
+  {
+   "page": 36,
+   "file": "fig/histo/p036.jpg",
+   "w": 946,
+   "h": 322
+  },
+  {
+   "page": 39,
+   "file": "fig/histo/p039.jpg",
+   "w": 1001,
+   "h": 831
+  },
+  {
+   "page": 40,
+   "file": "fig/histo/p040.jpg",
+   "w": 1045,
+   "h": 1089
+  },
+  {
+   "page": 41,
+   "file": "fig/histo/p041.jpg",
+   "w": 1035,
+   "h": 911
+  },
+  {
+   "page": 42,
+   "file": "fig/histo/p042.jpg",
+   "w": 1035,
+   "h": 479
+  },
+  {
+   "page": 44,
+   "file": "fig/histo/p044.jpg",
+   "w": 1045,
+   "h": 292
+  }
+ ],
+ "pubh": [
+  {
+   "page": 1,
+   "file": "fig/pubh/p001.jpg",
+   "w": 952,
+   "h": 1418
+  },
+  {
+   "page": 3,
+   "file": "fig/pubh/p003.jpg",
+   "w": 936,
+   "h": 1366
+  },
+  {
+   "page": 8,
+   "file": "fig/pubh/p008.jpg",
+   "w": 881,
+   "h": 481
+  },
+  {
+   "page": 9,
+   "file": "fig/pubh/p009.jpg",
+   "w": 942,
+   "h": 378
+  },
+  {
+   "page": 11,
+   "file": "fig/pubh/p011.jpg",
+   "w": 1028,
+   "h": 917
+  },
+  {
+   "page": 13,
+   "file": "fig/pubh/p013.jpg",
+   "w": 1028,
+   "h": 693
+  },
+  {
+   "page": 19,
+   "file": "fig/pubh/p019.jpg",
+   "w": 852,
+   "h": 1317
+  },
+  {
+   "page": 28,
+   "file": "fig/pubh/p028.jpg",
+   "w": 1028,
+   "h": 693
+  },
+  {
+   "page": 44,
+   "file": "fig/pubh/p044.jpg",
+   "w": 1028,
+   "h": 717
+  },
+  {
+   "page": 46,
+   "file": "fig/pubh/p046.jpg",
+   "w": 1028,
+   "h": 693
+  },
+  {
+   "page": 68,
+   "file": "fig/pubh/p068.jpg",
+   "w": 1004,
+   "h": 1309
+  },
+  {
+   "page": 71,
+   "file": "fig/pubh/p071.jpg",
+   "w": 1028,
+   "h": 860
+  },
+  {
+   "page": 76,
+   "file": "fig/pubh/p076.jpg",
+   "w": 897,
+   "h": 586
+  },
+  {
+   "page": 79,
+   "file": "fig/pubh/p079.jpg",
+   "w": 1028,
+   "h": 631
+  },
+  {
+   "page": 92,
+   "file": "fig/pubh/p092.jpg",
+   "w": 1028,
+   "h": 1094
+  }
+ ],
+ "res": [
+  {
+   "page": 1,
+   "file": "fig/res/p001.jpg",
+   "w": 851,
+   "h": 1450
+  },
+  {
+   "page": 4,
+   "file": "fig/res/p004.jpg",
+   "w": 851,
+   "h": 1266
+  },
+  {
+   "page": 10,
+   "file": "fig/res/p010.jpg",
+   "w": 881,
+   "h": 597
+  },
+  {
+   "page": 21,
+   "file": "fig/res/p021.jpg",
+   "w": 1000,
+   "h": 838
+  },
+  {
+   "page": 22,
+   "file": "fig/res/p022.jpg",
+   "w": 884,
+   "h": 550
+  },
+  {
+   "page": 23,
+   "file": "fig/res/p023.jpg",
+   "w": 851,
+   "h": 601
+  },
+  {
+   "page": 25,
+   "file": "fig/res/p025.jpg",
+   "w": 851,
+   "h": 749
+  },
+  {
+   "page": 26,
+   "file": "fig/res/p026.jpg",
+   "w": 827,
+   "h": 650
+  },
+  {
+   "page": 28,
+   "file": "fig/res/p028.jpg",
+   "w": 851,
+   "h": 643
+  },
+  {
+   "page": 29,
+   "file": "fig/res/p029.jpg",
+   "w": 892,
+   "h": 578
+  },
+  {
+   "page": 31,
+   "file": "fig/res/p031.jpg",
+   "w": 851,
+   "h": 748
+  },
+  {
+   "page": 32,
+   "file": "fig/res/p032.jpg",
+   "w": 851,
+   "h": 758
+  },
+  {
+   "page": 36,
+   "file": "fig/res/p036.jpg",
+   "w": 851,
+   "h": 1252
+  },
+  {
+   "page": 39,
+   "file": "fig/res/p039.jpg",
+   "w": 860,
+   "h": 498
+  },
+  {
+   "page": 40,
+   "file": "fig/res/p040.jpg",
+   "w": 851,
+   "h": 573
+  },
+  {
+   "page": 41,
+   "file": "fig/res/p041.jpg",
+   "w": 851,
+   "h": 1277
+  },
+  {
+   "page": 42,
+   "file": "fig/res/p042.jpg",
+   "w": 851,
+   "h": 720
+  },
+  {
+   "page": 43,
+   "file": "fig/res/p043.jpg",
+   "w": 821,
+   "h": 941
+  },
+  {
+   "page": 45,
+   "file": "fig/res/p045.jpg",
+   "w": 851,
+   "h": 420
+  },
+  {
+   "page": 47,
+   "file": "fig/res/p047.jpg",
+   "w": 757,
+   "h": 605
+  },
+  {
+   "page": 48,
+   "file": "fig/res/p048.jpg",
+   "w": 851,
+   "h": 643
+  }
+ ],
+ "pharm": [
+  {
+   "page": 1,
+   "file": "fig/pharm/p001.jpg",
+   "w": 1024,
+   "h": 1231
+  },
+  {
+   "page": 5,
+   "file": "fig/pharm/p005.jpg",
+   "w": 854,
+   "h": 592
+  },
+  {
+   "page": 7,
+   "file": "fig/pharm/p007.jpg",
+   "w": 1022,
+   "h": 508
+  },
+  {
+   "page": 8,
+   "file": "fig/pharm/p008.jpg",
+   "w": 717,
+   "h": 842
+  },
+  {
+   "page": 12,
+   "file": "fig/pharm/p012.jpg",
+   "w": 959,
+   "h": 362
+  },
+  {
+   "page": 14,
+   "file": "fig/pharm/p014.jpg",
+   "w": 946,
+   "h": 448
+  },
+  {
+   "page": 15,
+   "file": "fig/pharm/p015.jpg",
+   "w": 567,
+   "h": 365
+  },
+  {
+   "page": 17,
+   "file": "fig/pharm/p017.jpg",
+   "w": 854,
+   "h": 592
+  },
+  {
+   "page": 18,
+   "file": "fig/pharm/p018.jpg",
+   "w": 1087,
+   "h": 1119
+  },
+  {
+   "page": 20,
+   "file": "fig/pharm/p020.jpg",
+   "w": 298,
+   "h": 460
+  },
+  {
+   "page": 21,
+   "file": "fig/pharm/p021.jpg",
+   "w": 1051,
+   "h": 636
+  },
+  {
+   "page": 24,
+   "file": "fig/pharm/p024.jpg",
+   "w": 992,
+   "h": 435
+  },
+  {
+   "page": 25,
+   "file": "fig/pharm/p025.jpg",
+   "w": 1024,
+   "h": 504
+  },
+  {
+   "page": 26,
+   "file": "fig/pharm/p026.jpg",
+   "w": 1088,
+   "h": 426
+  },
+  {
+   "page": 27,
+   "file": "fig/pharm/p027.jpg",
+   "w": 1022,
+   "h": 177
+  },
+  {
+   "page": 28,
+   "file": "fig/pharm/p028.jpg",
+   "w": 1051,
+   "h": 222
+  },
+  {
+   "page": 31,
+   "file": "fig/pharm/p031.jpg",
+   "w": 1093,
+   "h": 535
+  },
+  {
+   "page": 32,
+   "file": "fig/pharm/p032.jpg",
+   "w": 1046,
+   "h": 1141
+  },
+  {
+   "page": 33,
+   "file": "fig/pharm/p033.jpg",
+   "w": 1063,
+   "h": 843
+  },
+  {
+   "page": 36,
+   "file": "fig/pharm/p036.jpg",
+   "w": 1052,
+   "h": 561
+  },
+  {
+   "page": 37,
+   "file": "fig/pharm/p037.jpg",
+   "w": 1079,
+   "h": 1056
+  },
+  {
+   "page": 39,
+   "file": "fig/pharm/p039.jpg",
+   "w": 1009,
+   "h": 997
+  },
+  {
+   "page": 40,
+   "file": "fig/pharm/p040.jpg",
+   "w": 1061,
+   "h": 653
+  },
+  {
+   "page": 41,
+   "file": "fig/pharm/p041.jpg",
+   "w": 1051,
+   "h": 433
+  },
+  {
+   "page": 42,
+   "file": "fig/pharm/p042.jpg",
+   "w": 1083,
+   "h": 304
+  },
+  {
+   "page": 45,
+   "file": "fig/pharm/p045.jpg",
+   "w": 638,
+   "h": 174
+  },
+  {
+   "page": 50,
+   "file": "fig/pharm/p050.jpg",
+   "w": 1041,
+   "h": 727
+  },
+  {
+   "page": 51,
+   "file": "fig/pharm/p051.jpg",
+   "w": 1091,
+   "h": 547
+  },
+  {
+   "page": 52,
+   "file": "fig/pharm/p052.jpg",
+   "w": 1075,
+   "h": 1436
+  },
+  {
+   "page": 53,
+   "file": "fig/pharm/p053.jpg",
+   "w": 1109,
+   "h": 1053
+  },
+  {
+   "page": 54,
+   "file": "fig/pharm/p054.jpg",
+   "w": 1057,
+   "h": 600
+  },
+  {
+   "page": 55,
+   "file": "fig/pharm/p055.jpg",
+   "w": 987,
+   "h": 856
+  },
+  {
+   "page": 56,
+   "file": "fig/pharm/p056.jpg",
+   "w": 941,
+   "h": 699
+  },
+  {
+   "page": 57,
+   "file": "fig/pharm/p057.jpg",
+   "w": 1012,
+   "h": 685
+  },
+  {
+   "page": 58,
+   "file": "fig/pharm/p058.jpg",
+   "w": 1108,
+   "h": 971
+  },
+  {
+   "page": 59,
+   "file": "fig/pharm/p059.jpg",
+   "w": 1022,
+   "h": 1289
+  },
+  {
+   "page": 60,
+   "file": "fig/pharm/p060.jpg",
+   "w": 969,
+   "h": 149
+  },
+  {
+   "page": 61,
+   "file": "fig/pharm/p061.jpg",
+   "w": 999,
+   "h": 1419
+  },
+  {
+   "page": 62,
+   "file": "fig/pharm/p062.jpg",
+   "w": 1067,
+   "h": 473
+  },
+  {
+   "page": 64,
+   "file": "fig/pharm/p064.jpg",
+   "w": 1183,
+   "h": 567
+  },
+  {
+   "page": 65,
+   "file": "fig/pharm/p065.jpg",
+   "w": 1183,
+   "h": 341
+  },
+  {
+   "page": 67,
+   "file": "fig/pharm/p067.jpg",
+   "w": 1083,
+   "h": 924
+  },
+  {
+   "page": 68,
+   "file": "fig/pharm/p068.jpg",
+   "w": 961,
+   "h": 376
+  },
+  {
+   "page": 69,
+   "file": "fig/pharm/p069.jpg",
+   "w": 1122,
+   "h": 248
+  },
+  {
+   "page": 72,
+   "file": "fig/pharm/p072.jpg",
+   "w": 1057,
+   "h": 355
+  },
+  {
+   "page": 74,
+   "file": "fig/pharm/p074.jpg",
+   "w": 1075,
+   "h": 266
+  },
+  {
+   "page": 76,
+   "file": "fig/pharm/p076.jpg",
+   "w": 1080,
+   "h": 159
+  },
+  {
+   "page": 77,
+   "file": "fig/pharm/p077.jpg",
+   "w": 1103,
+   "h": 1218
+  },
+  {
+   "page": 80,
+   "file": "fig/pharm/p080.jpg",
+   "w": 1069,
+   "h": 507
+  },
+  {
+   "page": 81,
+   "file": "fig/pharm/p081.jpg",
+   "w": 938,
+   "h": 189
+  },
+  {
+   "page": 83,
+   "file": "fig/pharm/p083.jpg",
+   "w": 1049,
+   "h": 248
+  },
+  {
+   "page": 85,
+   "file": "fig/pharm/p085.jpg",
+   "w": 1080,
+   "h": 484
+  },
+  {
+   "page": 86,
+   "file": "fig/pharm/p086.jpg",
+   "w": 1121,
+   "h": 346
+  },
+  {
+   "page": 87,
+   "file": "fig/pharm/p087.jpg",
+   "w": 1109,
+   "h": 562
+  },
+  {
+   "page": 93,
+   "file": "fig/pharm/p093.jpg",
+   "w": 1061,
+   "h": 1293
+  },
+  {
+   "page": 94,
+   "file": "fig/pharm/p094.jpg",
+   "w": 1060,
+   "h": 534
+  },
+  {
+   "page": 96,
+   "file": "fig/pharm/p096.jpg",
+   "w": 1127,
+   "h": 477
+  },
+  {
+   "page": 97,
+   "file": "fig/pharm/p097.jpg",
+   "w": 1154,
+   "h": 619
+  },
+  {
+   "page": 100,
+   "file": "fig/pharm/p100.jpg",
+   "w": 1111,
+   "h": 838
+  },
+  {
+   "page": 101,
+   "file": "fig/pharm/p101.jpg",
+   "w": 504,
+   "h": 147
+  },
+  {
+   "page": 105,
+   "file": "fig/pharm/p105.jpg",
+   "w": 796,
+   "h": 196
+  },
+  {
+   "page": 142,
+   "file": "fig/pharm/p142.jpg",
+   "w": 863,
+   "h": 1321
+  },
+  {
+   "page": 143,
+   "file": "fig/pharm/p143.jpg",
+   "w": 1031,
+   "h": 1086
+  },
+  {
+   "page": 144,
+   "file": "fig/pharm/p144.jpg",
+   "w": 1139,
+   "h": 1168
+  },
+  {
+   "page": 145,
+   "file": "fig/pharm/p145.jpg",
+   "w": 824,
+   "h": 391
+  },
+  {
+   "page": 146,
+   "file": "fig/pharm/p146.jpg",
+   "w": 992,
+   "h": 1310
+  },
+  {
+   "page": 147,
+   "file": "fig/pharm/p147.jpg",
+   "w": 1000,
+   "h": 1182
+  },
+  {
+   "page": 148,
+   "file": "fig/pharm/p148.jpg",
+   "w": 838,
+   "h": 840
+  },
+  {
+   "page": 150,
+   "file": "fig/pharm/p150.jpg",
+   "w": 876,
+   "h": 643
+  },
+  {
+   "page": 151,
+   "file": "fig/pharm/p151.jpg",
+   "w": 1154,
+   "h": 1159
+  },
+  {
+   "page": 152,
+   "file": "fig/pharm/p152.jpg",
+   "w": 933,
+   "h": 878
+  },
+  {
+   "page": 153,
+   "file": "fig/pharm/p153.jpg",
+   "w": 951,
+   "h": 1108
+  },
+  {
+   "page": 154,
+   "file": "fig/pharm/p154.jpg",
+   "w": 950,
+   "h": 902
+  },
+  {
+   "page": 155,
+   "file": "fig/pharm/p155.jpg",
+   "w": 928,
+   "h": 1386
+  },
+  {
+   "page": 156,
+   "file": "fig/pharm/p156.jpg",
+   "w": 605,
+   "h": 307
+  },
+  {
+   "page": 157,
+   "file": "fig/pharm/p157.jpg",
+   "w": 645,
+   "h": 306
+  },
+  {
+   "page": 158,
+   "file": "fig/pharm/p158.jpg",
+   "w": 1009,
+   "h": 1330
+  },
+  {
+   "page": 159,
+   "file": "fig/pharm/p159.jpg",
+   "w": 953,
+   "h": 282
+  },
+  {
+   "page": 160,
+   "file": "fig/pharm/p160.jpg",
+   "w": 345,
+   "h": 258
+  },
+  {
+   "page": 161,
+   "file": "fig/pharm/p161.jpg",
+   "w": 796,
+   "h": 164
+  }
+ ],
+ "micro": [
+  {
+   "page": 1,
+   "file": "fig/micro/p001.jpg",
+   "w": 1102,
+   "h": 1084
+  },
+  {
+   "page": 2,
+   "file": "fig/micro/p002.jpg",
+   "w": 952,
+   "h": 1245
+  },
+  {
+   "page": 3,
+   "file": "fig/micro/p003.jpg",
+   "w": 974,
+   "h": 1302
+  },
+  {
+   "page": 4,
+   "file": "fig/micro/p004.jpg",
+   "w": 989,
+   "h": 1273
+  },
+  {
+   "page": 5,
+   "file": "fig/micro/p005.jpg",
+   "w": 1078,
+   "h": 891
+  },
+  {
+   "page": 6,
+   "file": "fig/micro/p006.jpg",
+   "w": 978,
+   "h": 1322
+  },
+  {
+   "page": 7,
+   "file": "fig/micro/p007.jpg",
+   "w": 982,
+   "h": 1317
+  },
+  {
+   "page": 8,
+   "file": "fig/micro/p008.jpg",
+   "w": 953,
+   "h": 1315
+  },
+  {
+   "page": 9,
+   "file": "fig/micro/p009.jpg",
+   "w": 1040,
+   "h": 1301
+  },
+  {
+   "page": 10,
+   "file": "fig/micro/p010.jpg",
+   "w": 1031,
+   "h": 1312
+  },
+  {
+   "page": 11,
+   "file": "fig/micro/p011.jpg",
+   "w": 1076,
+   "h": 1307
+  },
+  {
+   "page": 12,
+   "file": "fig/micro/p012.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 13,
+   "file": "fig/micro/p013.jpg",
+   "w": 1110,
+   "h": 1416
+  },
+  {
+   "page": 14,
+   "file": "fig/micro/p014.jpg",
+   "w": 1102,
+   "h": 1224
+  },
+  {
+   "page": 15,
+   "file": "fig/micro/p015.jpg",
+   "w": 1116,
+   "h": 1346
+  },
+  {
+   "page": 16,
+   "file": "fig/micro/p016.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 17,
+   "file": "fig/micro/p017.jpg",
+   "w": 1033,
+   "h": 1301
+  },
+  {
+   "page": 18,
+   "file": "fig/micro/p018.jpg",
+   "w": 1163,
+   "h": 942
+  },
+  {
+   "page": 19,
+   "file": "fig/micro/p019.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 20,
+   "file": "fig/micro/p020.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 21,
+   "file": "fig/micro/p021.jpg",
+   "w": 1114,
+   "h": 917
+  },
+  {
+   "page": 22,
+   "file": "fig/micro/p022.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 23,
+   "file": "fig/micro/p023.jpg",
+   "w": 1065,
+   "h": 1300
+  },
+  {
+   "page": 24,
+   "file": "fig/micro/p024.jpg",
+   "w": 1059,
+   "h": 1199
+  },
+  {
+   "page": 25,
+   "file": "fig/micro/p025.jpg",
+   "w": 1058,
+   "h": 1278
+  },
+  {
+   "page": 26,
+   "file": "fig/micro/p026.jpg",
+   "w": 1048,
+   "h": 1249
+  },
+  {
+   "page": 27,
+   "file": "fig/micro/p027.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 28,
+   "file": "fig/micro/p028.jpg",
+   "w": 1140,
+   "h": 524
+  },
+  {
+   "page": 29,
+   "file": "fig/micro/p029.jpg",
+   "w": 691,
+   "h": 267
+  },
+  {
+   "page": 30,
+   "file": "fig/micro/p030.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 31,
+   "file": "fig/micro/p031.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 32,
+   "file": "fig/micro/p032.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 33,
+   "file": "fig/micro/p033.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 34,
+   "file": "fig/micro/p034.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 35,
+   "file": "fig/micro/p035.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 36,
+   "file": "fig/micro/p036.jpg",
+   "w": 1098,
+   "h": 934
+  },
+  {
+   "page": 37,
+   "file": "fig/micro/p037.jpg",
+   "w": 898,
+   "h": 1324
+  },
+  {
+   "page": 38,
+   "file": "fig/micro/p038.jpg",
+   "w": 1011,
+   "h": 471
+  },
+  {
+   "page": 39,
+   "file": "fig/micro/p039.jpg",
+   "w": 1057,
+   "h": 427
+  },
+  {
+   "page": 40,
+   "file": "fig/micro/p040.jpg",
+   "w": 1065,
+   "h": 1249
+  },
+  {
+   "page": 41,
+   "file": "fig/micro/p041.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 42,
+   "file": "fig/micro/p042.jpg",
+   "w": 1037,
+   "h": 340
+  },
+  {
+   "page": 43,
+   "file": "fig/micro/p043.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 44,
+   "file": "fig/micro/p044.jpg",
+   "w": 1144,
+   "h": 1382
+  },
+  {
+   "page": 45,
+   "file": "fig/micro/p045.jpg",
+   "w": 691,
+   "h": 267
+  },
+  {
+   "page": 46,
+   "file": "fig/micro/p046.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 47,
+   "file": "fig/micro/p047.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 48,
+   "file": "fig/micro/p048.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 49,
+   "file": "fig/micro/p049.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 50,
+   "file": "fig/micro/p050.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 51,
+   "file": "fig/micro/p051.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 52,
+   "file": "fig/micro/p052.jpg",
+   "w": 972,
+   "h": 1205
+  },
+  {
+   "page": 53,
+   "file": "fig/micro/p053.jpg",
+   "w": 921,
+   "h": 700
+  },
+  {
+   "page": 54,
+   "file": "fig/micro/p054.jpg",
+   "w": 1065,
+   "h": 1225
+  },
+  {
+   "page": 55,
+   "file": "fig/micro/p055.jpg",
+   "w": 1154,
+   "h": 1172
+  },
+  {
+   "page": 56,
+   "file": "fig/micro/p056.jpg",
+   "w": 1062,
+   "h": 865
+  },
+  {
+   "page": 57,
+   "file": "fig/micro/p057.jpg",
+   "w": 1069,
+   "h": 1287
+  },
+  {
+   "page": 58,
+   "file": "fig/micro/p058.jpg",
+   "w": 1009,
+   "h": 672
+  },
+  {
+   "page": 59,
+   "file": "fig/micro/p059.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 60,
+   "file": "fig/micro/p060.jpg",
+   "w": 1104,
+   "h": 1299
+  },
+  {
+   "page": 61,
+   "file": "fig/micro/p061.jpg",
+   "w": 1139,
+   "h": 966
+  },
+  {
+   "page": 62,
+   "file": "fig/micro/p062.jpg",
+   "w": 1065,
+   "h": 920
+  },
+  {
+   "page": 63,
+   "file": "fig/micro/p063.jpg",
+   "w": 970,
+   "h": 695
+  },
+  {
+   "page": 64,
+   "file": "fig/micro/p064.jpg",
+   "w": 960,
+   "h": 1270
+  },
+  {
+   "page": 65,
+   "file": "fig/micro/p065.jpg",
+   "w": 1141,
+   "h": 1281
+  },
+  {
+   "page": 66,
+   "file": "fig/micro/p066.jpg",
+   "w": 1053,
+   "h": 726
+  },
+  {
+   "page": 67,
+   "file": "fig/micro/p067.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 68,
+   "file": "fig/micro/p068.jpg",
+   "w": 1121,
+   "h": 942
+  },
+  {
+   "page": 69,
+   "file": "fig/micro/p069.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 70,
+   "file": "fig/micro/p070.jpg",
+   "w": 1106,
+   "h": 1005
+  },
+  {
+   "page": 71,
+   "file": "fig/micro/p071.jpg",
+   "w": 963,
+   "h": 1319
+  },
+  {
+   "page": 72,
+   "file": "fig/micro/p072.jpg",
+   "w": 988,
+   "h": 1158
+  },
+  {
+   "page": 73,
+   "file": "fig/micro/p073.jpg",
+   "w": 1082,
+   "h": 1307
+  },
+  {
+   "page": 74,
+   "file": "fig/micro/p074.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 75,
+   "file": "fig/micro/p075.jpg",
+   "w": 947,
+   "h": 944
+  },
+  {
+   "page": 76,
+   "file": "fig/micro/p076.jpg",
+   "w": 1072,
+   "h": 866
+  },
+  {
+   "page": 77,
+   "file": "fig/micro/p077.jpg",
+   "w": 1104,
+   "h": 717
+  },
+  {
+   "page": 78,
+   "file": "fig/micro/p078.jpg",
+   "w": 1081,
+   "h": 1308
+  },
+  {
+   "page": 79,
+   "file": "fig/micro/p079.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 80,
+   "file": "fig/micro/p080.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 81,
+   "file": "fig/micro/p081.jpg",
+   "w": 1048,
+   "h": 1296
+  },
+  {
+   "page": 82,
+   "file": "fig/micro/p082.jpg",
+   "w": 1065,
+   "h": 1201
+  },
+  {
+   "page": 83,
+   "file": "fig/micro/p083.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 84,
+   "file": "fig/micro/p084.jpg",
+   "w": 1065,
+   "h": 723
+  },
+  {
+   "page": 85,
+   "file": "fig/micro/p085.jpg",
+   "w": 975,
+   "h": 1189
+  },
+  {
+   "page": 86,
+   "file": "fig/micro/p086.jpg",
+   "w": 691,
+   "h": 267
+  },
+  {
+   "page": 87,
+   "file": "fig/micro/p087.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 88,
+   "file": "fig/micro/p088.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 89,
+   "file": "fig/micro/p089.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 90,
+   "file": "fig/micro/p090.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 91,
+   "file": "fig/micro/p091.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 92,
+   "file": "fig/micro/p092.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 93,
+   "file": "fig/micro/p093.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 94,
+   "file": "fig/micro/p094.jpg",
+   "w": 1025,
+   "h": 1325
+  },
+  {
+   "page": 95,
+   "file": "fig/micro/p095.jpg",
+   "w": 1105,
+   "h": 690
+  },
+  {
+   "page": 96,
+   "file": "fig/micro/p096.jpg",
+   "w": 1092,
+   "h": 1263
+  },
+  {
+   "page": 97,
+   "file": "fig/micro/p097.jpg",
+   "w": 1008,
+   "h": 510
+  },
+  {
+   "page": 98,
+   "file": "fig/micro/p098.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 99,
+   "file": "fig/micro/p099.jpg",
+   "w": 785,
+   "h": 571
+  },
+  {
+   "page": 100,
+   "file": "fig/micro/p100.jpg",
+   "w": 1133,
+   "h": 1316
+  },
+  {
+   "page": 101,
+   "file": "fig/micro/p101.jpg",
+   "w": 1048,
+   "h": 1300
+  },
+  {
+   "page": 102,
+   "file": "fig/micro/p102.jpg",
+   "w": 1074,
+   "h": 1315
+  },
+  {
+   "page": 103,
+   "file": "fig/micro/p103.jpg",
+   "w": 1065,
+   "h": 942
+  },
+  {
+   "page": 104,
+   "file": "fig/micro/p104.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 105,
+   "file": "fig/micro/p105.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 106,
+   "file": "fig/micro/p106.jpg",
+   "w": 1139,
+   "h": 1215
+  },
+  {
+   "page": 107,
+   "file": "fig/micro/p107.jpg",
+   "w": 1149,
+   "h": 1281
+  },
+  {
+   "page": 108,
+   "file": "fig/micro/p108.jpg",
+   "w": 1175,
+   "h": 947
+  },
+  {
+   "page": 109,
+   "file": "fig/micro/p109.jpg",
+   "w": 1036,
+   "h": 639
+  },
+  {
+   "page": 110,
+   "file": "fig/micro/p110.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 111,
+   "file": "fig/micro/p111.jpg",
+   "w": 1184,
+   "h": 815
+  },
+  {
+   "page": 112,
+   "file": "fig/micro/p112.jpg",
+   "w": 691,
+   "h": 267
+  },
+  {
+   "page": 113,
+   "file": "fig/micro/p113.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 114,
+   "file": "fig/micro/p114.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 115,
+   "file": "fig/micro/p115.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 116,
+   "file": "fig/micro/p116.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 117,
+   "file": "fig/micro/p117.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 118,
+   "file": "fig/micro/p118.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 119,
+   "file": "fig/micro/p119.jpg",
+   "w": 972,
+   "h": 1191
+  },
+  {
+   "page": 120,
+   "file": "fig/micro/p120.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 121,
+   "file": "fig/micro/p121.jpg",
+   "w": 1132,
+   "h": 1312
+  },
+  {
+   "page": 122,
+   "file": "fig/micro/p122.jpg",
+   "w": 1091,
+   "h": 1258
+  },
+  {
+   "page": 123,
+   "file": "fig/micro/p123.jpg",
+   "w": 1038,
+   "h": 916
+  },
+  {
+   "page": 124,
+   "file": "fig/micro/p124.jpg",
+   "w": 1044,
+   "h": 1304
+  },
+  {
+   "page": 125,
+   "file": "fig/micro/p125.jpg",
+   "w": 1112,
+   "h": 1061
+  },
+  {
+   "page": 126,
+   "file": "fig/micro/p126.jpg",
+   "w": 1058,
+   "h": 593
+  },
+  {
+   "page": 127,
+   "file": "fig/micro/p127.jpg",
+   "w": 691,
+   "h": 825
+  },
+  {
+   "page": 128,
+   "file": "fig/micro/p128.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 129,
+   "file": "fig/micro/p129.jpg",
+   "w": 947,
+   "h": 912
+  },
+  {
+   "page": 130,
+   "file": "fig/micro/p130.jpg",
+   "w": 1116,
+   "h": 1028
+  },
+  {
+   "page": 131,
+   "file": "fig/micro/p131.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 132,
+   "file": "fig/micro/p132.jpg",
+   "w": 966,
+   "h": 543
+  },
+  {
+   "page": 133,
+   "file": "fig/micro/p133.jpg",
+   "w": 1061,
+   "h": 696
+  },
+  {
+   "page": 134,
+   "file": "fig/micro/p134.jpg",
+   "w": 995,
+   "h": 596
+  },
+  {
+   "page": 135,
+   "file": "fig/micro/p135.jpg",
+   "w": 974,
+   "h": 654
+  },
+  {
+   "page": 136,
+   "file": "fig/micro/p136.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 137,
+   "file": "fig/micro/p137.jpg",
+   "w": 1047,
+   "h": 1314
+  },
+  {
+   "page": 138,
+   "file": "fig/micro/p138.jpg",
+   "w": 691,
+   "h": 267
+  },
+  {
+   "page": 139,
+   "file": "fig/micro/p139.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 140,
+   "file": "fig/micro/p140.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 141,
+   "file": "fig/micro/p141.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 142,
+   "file": "fig/micro/p142.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 143,
+   "file": "fig/micro/p143.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 144,
+   "file": "fig/micro/p144.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 145,
+   "file": "fig/micro/p145.jpg",
+   "w": 1094,
+   "h": 504
+  },
+  {
+   "page": 146,
+   "file": "fig/micro/p146.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 147,
+   "file": "fig/micro/p147.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 148,
+   "file": "fig/micro/p148.jpg",
+   "w": 1154,
+   "h": 1081
+  },
+  {
+   "page": 149,
+   "file": "fig/micro/p149.jpg",
+   "w": 1104,
+   "h": 1274
+  },
+  {
+   "page": 150,
+   "file": "fig/micro/p150.jpg",
+   "w": 971,
+   "h": 1299
+  },
+  {
+   "page": 151,
+   "file": "fig/micro/p151.jpg",
+   "w": 1032,
+   "h": 976
+  },
+  {
+   "page": 152,
+   "file": "fig/micro/p152.jpg",
+   "w": 1097,
+   "h": 880
+  },
+  {
+   "page": 153,
+   "file": "fig/micro/p153.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 154,
+   "file": "fig/micro/p154.jpg",
+   "w": 691,
+   "h": 342
+  },
+  {
+   "page": 155,
+   "file": "fig/micro/p155.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 156,
+   "file": "fig/micro/p156.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 157,
+   "file": "fig/micro/p157.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 158,
+   "file": "fig/micro/p158.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 159,
+   "file": "fig/micro/p159.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 160,
+   "file": "fig/micro/p160.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 161,
+   "file": "fig/micro/p161.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 162,
+   "file": "fig/micro/p162.jpg",
+   "w": 972,
+   "h": 1276
+  },
+  {
+   "page": 163,
+   "file": "fig/micro/p163.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 164,
+   "file": "fig/micro/p164.jpg",
+   "w": 1077,
+   "h": 1168
+  },
+  {
+   "page": 165,
+   "file": "fig/micro/p165.jpg",
+   "w": 1065,
+   "h": 586
+  },
+  {
+   "page": 166,
+   "file": "fig/micro/p166.jpg",
+   "w": 1030,
+   "h": 1273
+  },
+  {
+   "page": 167,
+   "file": "fig/micro/p167.jpg",
+   "w": 831,
+   "h": 669
+  },
+  {
+   "page": 168,
+   "file": "fig/micro/p168.jpg",
+   "w": 1088,
+   "h": 1186
+  },
+  {
+   "page": 169,
+   "file": "fig/micro/p169.jpg",
+   "w": 1110,
+   "h": 1276
+  },
+  {
+   "page": 170,
+   "file": "fig/micro/p170.jpg",
+   "w": 1074,
+   "h": 1168
+  },
+  {
+   "page": 171,
+   "file": "fig/micro/p171.jpg",
+   "w": 1059,
+   "h": 993
+  },
+  {
+   "page": 172,
+   "file": "fig/micro/p172.jpg",
+   "w": 253,
+   "h": 182
+  },
+  {
+   "page": 173,
+   "file": "fig/micro/p173.jpg",
+   "w": 961,
+   "h": 1265
+  },
+  {
+   "page": 174,
+   "file": "fig/micro/p174.jpg",
+   "w": 948,
+   "h": 1209
+  },
+  {
+   "page": 175,
+   "file": "fig/micro/p175.jpg",
+   "w": 1076,
+   "h": 1012
+  },
+  {
+   "page": 176,
+   "file": "fig/micro/p176.jpg",
+   "w": 879,
+   "h": 723
+  },
+  {
+   "page": 177,
+   "file": "fig/micro/p177.jpg",
+   "w": 1199,
+   "h": 975
+  },
+  {
+   "page": 178,
+   "file": "fig/micro/p178.jpg",
+   "w": 901,
+   "h": 1283
+  },
+  {
+   "page": 179,
+   "file": "fig/micro/p179.jpg",
+   "w": 817,
+   "h": 1124
+  },
+  {
+   "page": 180,
+   "file": "fig/micro/p180.jpg",
+   "w": 813,
+   "h": 644
+  },
+  {
+   "page": 181,
+   "file": "fig/micro/p181.jpg",
+   "w": 1061,
+   "h": 521
+  },
+  {
+   "page": 182,
+   "file": "fig/micro/p182.jpg",
+   "w": 253,
+   "h": 182
+  }
+ ],
+ "biochem": [
+  {
+   "page": 1,
+   "file": "fig/biochem/p001.jpg",
+   "w": 1224,
+   "h": 1584
+  },
+  {
+   "page": 2,
+   "file": "fig/biochem/p002.jpg",
+   "w": 435,
+   "h": 1584
+  },
+  {
+   "page": 4,
+   "file": "fig/biochem/p004.jpg",
+   "w": 851,
+   "h": 343
+  },
+  {
+   "page": 6,
+   "file": "fig/biochem/p006.jpg",
+   "w": 478,
+   "h": 946
+  },
+  {
+   "page": 7,
+   "file": "fig/biochem/p007.jpg",
+   "w": 271,
+   "h": 312
+  },
+  {
+   "page": 8,
+   "file": "fig/biochem/p008.jpg",
+   "w": 598,
+   "h": 835
+  },
+  {
+   "page": 9,
+   "file": "fig/biochem/p009.jpg",
+   "w": 888,
+   "h": 1097
+  },
+  {
+   "page": 10,
+   "file": "fig/biochem/p010.jpg",
+   "w": 587,
+   "h": 340
+  },
+  {
+   "page": 11,
+   "file": "fig/biochem/p011.jpg",
+   "w": 438,
+   "h": 339
+  },
+  {
+   "page": 12,
+   "file": "fig/biochem/p012.jpg",
+   "w": 278,
+   "h": 705
+  },
+  {
+   "page": 13,
+   "file": "fig/biochem/p013.jpg",
+   "w": 497,
+   "h": 202
+  },
+  {
+   "page": 14,
+   "file": "fig/biochem/p014.jpg",
+   "w": 1068,
+   "h": 1128
+  },
+  {
+   "page": 15,
+   "file": "fig/biochem/p015.jpg",
+   "w": 690,
+   "h": 405
+  },
+  {
+   "page": 16,
+   "file": "fig/biochem/p016.jpg",
+   "w": 704,
+   "h": 723
+  },
+  {
+   "page": 17,
+   "file": "fig/biochem/p017.jpg",
+   "w": 851,
+   "h": 925
+  },
+  {
+   "page": 18,
+   "file": "fig/biochem/p018.jpg",
+   "w": 848,
+   "h": 972
+  },
+  {
+   "page": 19,
+   "file": "fig/biochem/p019.jpg",
+   "w": 759,
+   "h": 872
+  },
+  {
+   "page": 20,
+   "file": "fig/biochem/p020.jpg",
+   "w": 851,
+   "h": 221
+  },
+  {
+   "page": 21,
+   "file": "fig/biochem/p021.jpg",
+   "w": 851,
+   "h": 495
+  },
+  {
+   "page": 22,
+   "file": "fig/biochem/p022.jpg",
+   "w": 851,
+   "h": 338
+  },
+  {
+   "page": 23,
+   "file": "fig/biochem/p023.jpg",
+   "w": 959,
+   "h": 1065
+  },
+  {
+   "page": 24,
+   "file": "fig/biochem/p024.jpg",
+   "w": 743,
+   "h": 308
+  },
+  {
+   "page": 25,
+   "file": "fig/biochem/p025.jpg",
+   "w": 851,
+   "h": 959
+  },
+  {
+   "page": 26,
+   "file": "fig/biochem/p026.jpg",
+   "w": 755,
+   "h": 838
+  },
+  {
+   "page": 28,
+   "file": "fig/biochem/p028.jpg",
+   "w": 922,
+   "h": 881
+  },
+  {
+   "page": 29,
+   "file": "fig/biochem/p029.jpg",
+   "w": 852,
+   "h": 525
+  },
+  {
+   "page": 30,
+   "file": "fig/biochem/p030.jpg",
+   "w": 684,
+   "h": 936
+  },
+  {
+   "page": 31,
+   "file": "fig/biochem/p031.jpg",
+   "w": 956,
+   "h": 1250
+  },
+  {
+   "page": 32,
+   "file": "fig/biochem/p032.jpg",
+   "w": 739,
+   "h": 754
+  },
+  {
+   "page": 33,
+   "file": "fig/biochem/p033.jpg",
+   "w": 851,
+   "h": 785
+  },
+  {
+   "page": 37,
+   "file": "fig/biochem/p037.jpg",
+   "w": 852,
+   "h": 1270
+  },
+  {
+   "page": 38,
+   "file": "fig/biochem/p038.jpg",
+   "w": 851,
+   "h": 938
+  },
+  {
+   "page": 39,
+   "file": "fig/biochem/p039.jpg",
+   "w": 980,
+   "h": 549
+  },
+  {
+   "page": 40,
+   "file": "fig/biochem/p040.jpg",
+   "w": 851,
+   "h": 260
+  },
+  {
+   "page": 41,
+   "file": "fig/biochem/p041.jpg",
+   "w": 851,
+   "h": 1013
+  },
+  {
+   "page": 42,
+   "file": "fig/biochem/p042.jpg",
+   "w": 849,
+   "h": 768
+  },
+  {
+   "page": 43,
+   "file": "fig/biochem/p043.jpg",
+   "w": 847,
+   "h": 362
+  },
+  {
+   "page": 44,
+   "file": "fig/biochem/p044.jpg",
+   "w": 852,
+   "h": 245
+  },
+  {
+   "page": 45,
+   "file": "fig/biochem/p045.jpg",
+   "w": 440,
+   "h": 295
+  },
+  {
+   "page": 46,
+   "file": "fig/biochem/p046.jpg",
+   "w": 852,
+   "h": 853
+  },
+  {
+   "page": 47,
+   "file": "fig/biochem/p047.jpg",
+   "w": 934,
+   "h": 1194
+  },
+  {
+   "page": 48,
+   "file": "fig/biochem/p048.jpg",
+   "w": 944,
+   "h": 1136
+  },
+  {
+   "page": 50,
+   "file": "fig/biochem/p050.jpg",
+   "w": 735,
+   "h": 819
+  },
+  {
+   "page": 51,
+   "file": "fig/biochem/p051.jpg",
+   "w": 851,
+   "h": 494
+  },
+  {
+   "page": 52,
+   "file": "fig/biochem/p052.jpg",
+   "w": 712,
+   "h": 470
+  },
+  {
+   "page": 54,
+   "file": "fig/biochem/p054.jpg",
+   "w": 709,
+   "h": 365
+  },
+  {
+   "page": 55,
+   "file": "fig/biochem/p055.jpg",
+   "w": 546,
+   "h": 352
+  },
+  {
+   "page": 56,
+   "file": "fig/biochem/p056.jpg",
+   "w": 938,
+   "h": 538
+  },
+  {
+   "page": 57,
+   "file": "fig/biochem/p057.jpg",
+   "w": 912,
+   "h": 1083
+  },
+  {
+   "page": 58,
+   "file": "fig/biochem/p058.jpg",
+   "w": 957,
+   "h": 320
+  },
+  {
+   "page": 59,
+   "file": "fig/biochem/p059.jpg",
+   "w": 956,
+   "h": 789
+  },
+  {
+   "page": 60,
+   "file": "fig/biochem/p060.jpg",
+   "w": 957,
+   "h": 306
+  },
+  {
+   "page": 61,
+   "file": "fig/biochem/p061.jpg",
+   "w": 664,
+   "h": 1131
+  },
+  {
+   "page": 62,
+   "file": "fig/biochem/p062.jpg",
+   "w": 533,
+   "h": 262
+  },
+  {
+   "page": 63,
+   "file": "fig/biochem/p063.jpg",
+   "w": 581,
+   "h": 286
+  },
+  {
+   "page": 64,
+   "file": "fig/biochem/p064.jpg",
+   "w": 606,
+   "h": 424
+  },
+  {
+   "page": 66,
+   "file": "fig/biochem/p066.jpg",
+   "w": 819,
+   "h": 944
+  },
+  {
+   "page": 67,
+   "file": "fig/biochem/p067.jpg",
+   "w": 956,
+   "h": 566
+  },
+  {
+   "page": 68,
+   "file": "fig/biochem/p068.jpg",
+   "w": 851,
+   "h": 660
+  },
+  {
+   "page": 69,
+   "file": "fig/biochem/p069.jpg",
+   "w": 852,
+   "h": 363
+  },
+  {
+   "page": 70,
+   "file": "fig/biochem/p070.jpg",
+   "w": 604,
+   "h": 904
+  },
+  {
+   "page": 71,
+   "file": "fig/biochem/p071.jpg",
+   "w": 768,
+   "h": 664
+  },
+  {
+   "page": 72,
+   "file": "fig/biochem/p072.jpg",
+   "w": 851,
+   "h": 1048
+  },
+  {
+   "page": 73,
+   "file": "fig/biochem/p073.jpg",
+   "w": 896,
+   "h": 1268
+  },
+  {
+   "page": 74,
+   "file": "fig/biochem/p074.jpg",
+   "w": 851,
+   "h": 253
+  },
+  {
+   "page": 75,
+   "file": "fig/biochem/p075.jpg",
+   "w": 389,
+   "h": 397
+  },
+  {
+   "page": 76,
+   "file": "fig/biochem/p076.jpg",
+   "w": 616,
+   "h": 891
+  },
+  {
+   "page": 77,
+   "file": "fig/biochem/p077.jpg",
+   "w": 904,
+   "h": 1195
+  },
+  {
+   "page": 79,
+   "file": "fig/biochem/p079.jpg",
+   "w": 366,
+   "h": 472
+  },
+  {
+   "page": 80,
+   "file": "fig/biochem/p080.jpg",
+   "w": 810,
+   "h": 306
+  },
+  {
+   "page": 81,
+   "file": "fig/biochem/p081.jpg",
+   "w": 676,
+   "h": 1075
+  },
+  {
+   "page": 82,
+   "file": "fig/biochem/p082.jpg",
+   "w": 851,
+   "h": 300
+  },
+  {
+   "page": 83,
+   "file": "fig/biochem/p083.jpg",
+   "w": 726,
+   "h": 328
+  },
+  {
+   "page": 84,
+   "file": "fig/biochem/p084.jpg",
+   "w": 710,
+   "h": 293
+  },
+  {
+   "page": 87,
+   "file": "fig/biochem/p087.jpg",
+   "w": 525,
+   "h": 347
+  },
+  {
+   "page": 88,
+   "file": "fig/biochem/p088.jpg",
+   "w": 618,
+   "h": 469
+  },
+  {
+   "page": 89,
+   "file": "fig/biochem/p089.jpg",
+   "w": 379,
+   "h": 1102
+  },
+  {
+   "page": 90,
+   "file": "fig/biochem/p090.jpg",
+   "w": 814,
+   "h": 723
+  },
+  {
+   "page": 91,
+   "file": "fig/biochem/p091.jpg",
+   "w": 341,
+   "h": 833
+  },
+  {
+   "page": 93,
+   "file": "fig/biochem/p093.jpg",
+   "w": 643,
+   "h": 866
+  },
+  {
+   "page": 94,
+   "file": "fig/biochem/p094.jpg",
+   "w": 799,
+   "h": 800
+  },
+  {
+   "page": 95,
+   "file": "fig/biochem/p095.jpg",
+   "w": 852,
+   "h": 356
+  },
+  {
+   "page": 96,
+   "file": "fig/biochem/p096.jpg",
+   "w": 291,
+   "h": 987
+  },
+  {
+   "page": 97,
+   "file": "fig/biochem/p097.jpg",
+   "w": 999,
+   "h": 583
+  },
+  {
+   "page": 98,
+   "file": "fig/biochem/p098.jpg",
+   "w": 533,
+   "h": 999
+  },
+  {
+   "page": 99,
+   "file": "fig/biochem/p099.jpg",
+   "w": 360,
+   "h": 916
+  },
+  {
+   "page": 100,
+   "file": "fig/biochem/p100.jpg",
+   "w": 885,
+   "h": 1199
+  },
+  {
+   "page": 101,
+   "file": "fig/biochem/p101.jpg",
+   "w": 760,
+   "h": 448
+  },
+  {
+   "page": 102,
+   "file": "fig/biochem/p102.jpg",
+   "w": 360,
+   "h": 1210
+  },
+  {
+   "page": 104,
+   "file": "fig/biochem/p104.jpg",
+   "w": 724,
+   "h": 567
+  },
+  {
+   "page": 105,
+   "file": "fig/biochem/p105.jpg",
+   "w": 714,
+   "h": 336
+  },
+  {
+   "page": 106,
+   "file": "fig/biochem/p106.jpg",
+   "w": 469,
+   "h": 442
+  },
+  {
+   "page": 108,
+   "file": "fig/biochem/p108.jpg",
+   "w": 751,
+   "h": 914
+  },
+  {
+   "page": 109,
+   "file": "fig/biochem/p109.jpg",
+   "w": 558,
+   "h": 314
+  },
+  {
+   "page": 110,
+   "file": "fig/biochem/p110.jpg",
+   "w": 282,
+   "h": 477
+  },
+  {
+   "page": 111,
+   "file": "fig/biochem/p111.jpg",
+   "w": 286,
+   "h": 833
+  },
+  {
+   "page": 113,
+   "file": "fig/biochem/p113.jpg",
+   "w": 489,
+   "h": 453
+  },
+  {
+   "page": 114,
+   "file": "fig/biochem/p114.jpg",
+   "w": 401,
+   "h": 296
+  },
+  {
+   "page": 115,
+   "file": "fig/biochem/p115.jpg",
+   "w": 837,
+   "h": 553
+  },
+  {
+   "page": 116,
+   "file": "fig/biochem/p116.jpg",
+   "w": 676,
+   "h": 457
+  },
+  {
+   "page": 117,
+   "file": "fig/biochem/p117.jpg",
+   "w": 644,
+   "h": 422
+  },
+  {
+   "page": 118,
+   "file": "fig/biochem/p118.jpg",
+   "w": 775,
+   "h": 601
+  },
+  {
+   "page": 119,
+   "file": "fig/biochem/p119.jpg",
+   "w": 851,
+   "h": 411
+  },
+  {
+   "page": 121,
+   "file": "fig/biochem/p121.jpg",
+   "w": 841,
+   "h": 668
+  },
+  {
+   "page": 122,
+   "file": "fig/biochem/p122.jpg",
+   "w": 821,
+   "h": 911
+  },
+  {
+   "page": 124,
+   "file": "fig/biochem/p124.jpg",
+   "w": 786,
+   "h": 782
+  },
+  {
+   "page": 126,
+   "file": "fig/biochem/p126.jpg",
+   "w": 470,
+   "h": 512
+  },
+  {
+   "page": 127,
+   "file": "fig/biochem/p127.jpg",
+   "w": 678,
+   "h": 527
+  },
+  {
+   "page": 128,
+   "file": "fig/biochem/p128.jpg",
+   "w": 758,
+   "h": 907
+  },
+  {
+   "page": 129,
+   "file": "fig/biochem/p129.jpg",
+   "w": 269,
+   "h": 451
+  },
+  {
+   "page": 130,
+   "file": "fig/biochem/p130.jpg",
+   "w": 874,
+   "h": 504
+  },
+  {
+   "page": 132,
+   "file": "fig/biochem/p132.jpg",
+   "w": 865,
+   "h": 505
+  },
+  {
+   "page": 133,
+   "file": "fig/biochem/p133.jpg",
+   "w": 276,
+   "h": 433
+  },
+  {
+   "page": 134,
+   "file": "fig/biochem/p134.jpg",
+   "w": 716,
+   "h": 832
+  },
+  {
+   "page": 135,
+   "file": "fig/biochem/p135.jpg",
+   "w": 321,
+   "h": 303
+  },
+  {
+   "page": 136,
+   "file": "fig/biochem/p136.jpg",
+   "w": 813,
+   "h": 343
+  },
+  {
+   "page": 137,
+   "file": "fig/biochem/p137.jpg",
+   "w": 956,
+   "h": 962
+  },
+  {
+   "page": 138,
+   "file": "fig/biochem/p138.jpg",
+   "w": 956,
+   "h": 1279
+  },
+  {
+   "page": 139,
+   "file": "fig/biochem/p139.jpg",
+   "w": 803,
+   "h": 1107
+  },
+  {
+   "page": 140,
+   "file": "fig/biochem/p140.jpg",
+   "w": 749,
+   "h": 1248
+  },
+  {
+   "page": 141,
+   "file": "fig/biochem/p141.jpg",
+   "w": 673,
+   "h": 522
+  },
+  {
+   "page": 143,
+   "file": "fig/biochem/p143.jpg",
+   "w": 187,
+   "h": 250
+  },
+  {
+   "page": 144,
+   "file": "fig/biochem/p144.jpg",
+   "w": 459,
+   "h": 1112
+  },
+  {
+   "page": 145,
+   "file": "fig/biochem/p145.jpg",
+   "w": 956,
+   "h": 987
+  },
+  {
+   "page": 147,
+   "file": "fig/biochem/p147.jpg",
+   "w": 1017,
+   "h": 725
+  },
+  {
+   "page": 148,
+   "file": "fig/biochem/p148.jpg",
+   "w": 722,
+   "h": 953
+  },
+  {
+   "page": 149,
+   "file": "fig/biochem/p149.jpg",
+   "w": 625,
+   "h": 737
+  },
+  {
+   "page": 151,
+   "file": "fig/biochem/p151.jpg",
+   "w": 1009,
+   "h": 428
+  },
+  {
+   "page": 152,
+   "file": "fig/biochem/p152.jpg",
+   "w": 739,
+   "h": 716
+  },
+  {
+   "page": 153,
+   "file": "fig/biochem/p153.jpg",
+   "w": 802,
+   "h": 447
+  },
+  {
+   "page": 154,
+   "file": "fig/biochem/p154.jpg",
+   "w": 850,
+   "h": 938
+  },
+  {
+   "page": 155,
+   "file": "fig/biochem/p155.jpg",
+   "w": 667,
+   "h": 511
+  },
+  {
+   "page": 159,
+   "file": "fig/biochem/p159.jpg",
+   "w": 876,
+   "h": 1067
+  },
+  {
+   "page": 160,
+   "file": "fig/biochem/p160.jpg",
+   "w": 958,
+   "h": 217
+  },
+  {
+   "page": 161,
+   "file": "fig/biochem/p161.jpg",
+   "w": 775,
+   "h": 212
+  },
+  {
+   "page": 162,
+   "file": "fig/biochem/p162.jpg",
+   "w": 355,
+   "h": 752
+  },
+  {
+   "page": 163,
+   "file": "fig/biochem/p163.jpg",
+   "w": 858,
+   "h": 226
+  },
+  {
+   "page": 164,
+   "file": "fig/biochem/p164.jpg",
+   "w": 1013,
+   "h": 985
+  },
+  {
+   "page": 165,
+   "file": "fig/biochem/p165.jpg",
+   "w": 570,
+   "h": 380
+  },
+  {
+   "page": 167,
+   "file": "fig/biochem/p167.jpg",
+   "w": 957,
+   "h": 738
+  },
+  {
+   "page": 169,
+   "file": "fig/biochem/p169.jpg",
+   "w": 296,
+   "h": 650
+  },
+  {
+   "page": 170,
+   "file": "fig/biochem/p170.jpg",
+   "w": 1024,
+   "h": 518
+  },
+  {
+   "page": 171,
+   "file": "fig/biochem/p171.jpg",
+   "w": 952,
+   "h": 173
+  },
+  {
+   "page": 172,
+   "file": "fig/biochem/p172.jpg",
+   "w": 318,
+   "h": 636
+  },
+  {
+   "page": 173,
+   "file": "fig/biochem/p173.jpg",
+   "w": 384,
+   "h": 252
+  },
+  {
+   "page": 174,
+   "file": "fig/biochem/p174.jpg",
+   "w": 667,
+   "h": 486
+  },
+  {
+   "page": 175,
+   "file": "fig/biochem/p175.jpg",
+   "w": 727,
+   "h": 415
+  },
+  {
+   "page": 176,
+   "file": "fig/biochem/p176.jpg",
+   "w": 530,
+   "h": 409
+  },
+  {
+   "page": 177,
+   "file": "fig/biochem/p177.jpg",
+   "w": 439,
+   "h": 1243
+  },
+  {
+   "page": 179,
+   "file": "fig/biochem/p179.jpg",
+   "w": 469,
+   "h": 484
+  },
+  {
+   "page": 182,
+   "file": "fig/biochem/p182.jpg",
+   "w": 758,
+   "h": 1130
+  },
+  {
+   "page": 183,
+   "file": "fig/biochem/p183.jpg",
+   "w": 699,
+   "h": 1199
+  },
+  {
+   "page": 184,
+   "file": "fig/biochem/p184.jpg",
+   "w": 836,
+   "h": 892
+  },
+  {
+   "page": 186,
+   "file": "fig/biochem/p186.jpg",
+   "w": 351,
+   "h": 366
+  },
+  {
+   "page": 187,
+   "file": "fig/biochem/p187.jpg",
+   "w": 674,
+   "h": 260
+  },
+  {
+   "page": 189,
+   "file": "fig/biochem/p189.jpg",
+   "w": 900,
+   "h": 699
+  },
+  {
+   "page": 190,
+   "file": "fig/biochem/p190.jpg",
+   "w": 307,
+   "h": 464
+  },
+  {
+   "page": 191,
+   "file": "fig/biochem/p191.jpg",
+   "w": 763,
+   "h": 438
+  },
+  {
+   "page": 192,
+   "file": "fig/biochem/p192.jpg",
+   "w": 445,
+   "h": 373
+  },
+  {
+   "page": 194,
+   "file": "fig/biochem/p194.jpg",
+   "w": 652,
+   "h": 569
+  },
+  {
+   "page": 195,
+   "file": "fig/biochem/p195.jpg",
+   "w": 1036,
+   "h": 1263
+  },
+  {
+   "page": 196,
+   "file": "fig/biochem/p196.jpg",
+   "w": 1034,
+   "h": 1179
+  },
+  {
+   "page": 197,
+   "file": "fig/biochem/p197.jpg",
+   "w": 983,
+   "h": 1195
+  },
+  {
+   "page": 198,
+   "file": "fig/biochem/p198.jpg",
+   "w": 957,
+   "h": 1260
+  },
+  {
+   "page": 199,
+   "file": "fig/biochem/p199.jpg",
+   "w": 990,
+   "h": 1307
+  },
+  {
+   "page": 200,
+   "file": "fig/biochem/p200.jpg",
+   "w": 976,
+   "h": 1278
+  },
+  {
+   "page": 201,
+   "file": "fig/biochem/p201.jpg",
+   "w": 975,
+   "h": 1309
+  },
+  {
+   "page": 202,
+   "file": "fig/biochem/p202.jpg",
+   "w": 965,
+   "h": 1227
+  },
+  {
+   "page": 203,
+   "file": "fig/biochem/p203.jpg",
+   "w": 813,
+   "h": 431
+  },
+  {
+   "page": 207,
+   "file": "fig/biochem/p207.jpg",
+   "w": 627,
+   "h": 392
+  },
+  {
+   "page": 213,
+   "file": "fig/biochem/p213.jpg",
+   "w": 819,
+   "h": 466
+  },
+  {
+   "page": 214,
+   "file": "fig/biochem/p214.jpg",
+   "w": 872,
+   "h": 305
+  },
+  {
+   "page": 222,
+   "file": "fig/biochem/p222.jpg",
+   "w": 489,
+   "h": 545
+  },
+  {
+   "page": 226,
+   "file": "fig/biochem/p226.jpg",
+   "w": 790,
+   "h": 481
+  },
+  {
+   "page": 227,
+   "file": "fig/biochem/p227.jpg",
+   "w": 863,
+   "h": 591
+  },
+  {
+   "page": 233,
+   "file": "fig/biochem/p233.jpg",
+   "w": 956,
+   "h": 654
+  },
+  {
+   "page": 239,
+   "file": "fig/biochem/p239.jpg",
+   "w": 199,
+   "h": 259
+  },
+  {
+   "page": 240,
+   "file": "fig/biochem/p240.jpg",
+   "w": 304,
+   "h": 1040
+  },
+  {
+   "page": 242,
+   "file": "fig/biochem/p242.jpg",
+   "w": 212,
+   "h": 952
+  },
+  {
+   "page": 243,
+   "file": "fig/biochem/p243.jpg",
+   "w": 227,
+   "h": 294
+  },
+  {
+   "page": 245,
+   "file": "fig/biochem/p245.jpg",
+   "w": 408,
+   "h": 434
+  },
+  {
+   "page": 335,
+   "file": "fig/biochem/p335.jpg",
+   "w": 487,
+   "h": 575
+  },
+  {
+   "page": 336,
+   "file": "fig/biochem/p336.jpg",
+   "w": 206,
+   "h": 168
+  },
+  {
+   "page": 359,
+   "file": "fig/biochem/p359.jpg",
+   "w": 860,
+   "h": 850
+  }
+ ],
+ "parasit": [
+  {
+   "page": 1,
+   "file": "fig/parasit/p001.jpg",
+   "w": 1112,
+   "h": 362
+  },
+  {
+   "page": 2,
+   "file": "fig/parasit/p002.jpg",
+   "w": 1432,
+   "h": 686
+  },
+  {
+   "page": 3,
+   "file": "fig/parasit/p003.jpg",
+   "w": 1158,
+   "h": 881
+  },
+  {
+   "page": 4,
+   "file": "fig/parasit/p004.jpg",
+   "w": 1189,
+   "h": 250
+  },
+  {
+   "page": 5,
+   "file": "fig/parasit/p005.jpg",
+   "w": 1252,
+   "h": 289
+  },
+  {
+   "page": 6,
+   "file": "fig/parasit/p006.jpg",
+   "w": 1340,
+   "h": 322
+  },
+  {
+   "page": 7,
+   "file": "fig/parasit/p007.jpg",
+   "w": 305,
+   "h": 362
+  },
+  {
+   "page": 8,
+   "file": "fig/parasit/p008.jpg",
+   "w": 978,
+   "h": 581
+  },
+  {
+   "page": 9,
+   "file": "fig/parasit/p009.jpg",
+   "w": 1202,
+   "h": 270
+  },
+  {
+   "page": 10,
+   "file": "fig/parasit/p010.jpg",
+   "w": 1268,
+   "h": 243
+  },
+  {
+   "page": 11,
+   "file": "fig/parasit/p011.jpg",
+   "w": 1260,
+   "h": 217
+  },
+  {
+   "page": 12,
+   "file": "fig/parasit/p012.jpg",
+   "w": 1430,
+   "h": 362
+  },
+  {
+   "page": 13,
+   "file": "fig/parasit/p013.jpg",
+   "w": 1134,
+   "h": 224
+  },
+  {
+   "page": 14,
+   "file": "fig/parasit/p014.jpg",
+   "w": 1019,
+   "h": 859
+  },
+  {
+   "page": 15,
+   "file": "fig/parasit/p015.jpg",
+   "w": 890,
+   "h": 583
+  },
+  {
+   "page": 16,
+   "file": "fig/parasit/p016.jpg",
+   "w": 1244,
+   "h": 263
+  },
+  {
+   "page": 17,
+   "file": "fig/parasit/p017.jpg",
+   "w": 1313,
+   "h": 298
+  },
+  {
+   "page": 18,
+   "file": "fig/parasit/p018.jpg",
+   "w": 688,
+   "h": 328
+  },
+  {
+   "page": 19,
+   "file": "fig/parasit/p019.jpg",
+   "w": 969,
+   "h": 365
+  },
+  {
+   "page": 20,
+   "file": "fig/parasit/p020.jpg",
+   "w": 1409,
+   "h": 758
+  },
+  {
+   "page": 21,
+   "file": "fig/parasit/p021.jpg",
+   "w": 1187,
+   "h": 362
+  },
+  {
+   "page": 22,
+   "file": "fig/parasit/p022.jpg",
+   "w": 1337,
+   "h": 1078
+  },
+  {
+   "page": 26,
+   "file": "fig/parasit/p026.jpg",
+   "w": 1339,
+   "h": 733
+  },
+  {
+   "page": 27,
+   "file": "fig/parasit/p027.jpg",
+   "w": 1345,
+   "h": 672
+  },
+  {
+   "page": 28,
+   "file": "fig/parasit/p028.jpg",
+   "w": 1357,
+   "h": 955
+  },
+  {
+   "page": 29,
+   "file": "fig/parasit/p029.jpg",
+   "w": 1055,
+   "h": 796
+  },
+  {
+   "page": 30,
+   "file": "fig/parasit/p030.jpg",
+   "w": 607,
+   "h": 316
+  },
+  {
+   "page": 31,
+   "file": "fig/parasit/p031.jpg",
+   "w": 1375,
+   "h": 563
+  },
+  {
+   "page": 32,
+   "file": "fig/parasit/p032.jpg",
+   "w": 1341,
+   "h": 610
+  },
+  {
+   "page": 33,
+   "file": "fig/parasit/p033.jpg",
+   "w": 1095,
+   "h": 442
+  },
+  {
+   "page": 38,
+   "file": "fig/parasit/p038.jpg",
+   "w": 1291,
+   "h": 702
+  },
+  {
+   "page": 40,
+   "file": "fig/parasit/p040.jpg",
+   "w": 1405,
+   "h": 1003
+  },
+  {
+   "page": 41,
+   "file": "fig/parasit/p041.jpg",
+   "w": 1316,
+   "h": 395
+  },
+  {
+   "page": 42,
+   "file": "fig/parasit/p042.jpg",
+   "w": 1281,
+   "h": 567
+  },
+  {
+   "page": 43,
+   "file": "fig/parasit/p043.jpg",
+   "w": 974,
+   "h": 588
+  },
+  {
+   "page": 44,
+   "file": "fig/parasit/p044.jpg",
+   "w": 867,
+   "h": 577
+  },
+  {
+   "page": 46,
+   "file": "fig/parasit/p046.jpg",
+   "w": 656,
+   "h": 551
+  },
+  {
+   "page": 47,
+   "file": "fig/parasit/p047.jpg",
+   "w": 566,
+   "h": 1015
+  },
+  {
+   "page": 48,
+   "file": "fig/parasit/p048.jpg",
+   "w": 850,
+   "h": 701
+  },
+  {
+   "page": 50,
+   "file": "fig/parasit/p050.jpg",
+   "w": 506,
+   "h": 806
+  },
+  {
+   "page": 51,
+   "file": "fig/parasit/p051.jpg",
+   "w": 1192,
+   "h": 543
+  },
+  {
+   "page": 52,
+   "file": "fig/parasit/p052.jpg",
+   "w": 1314,
+   "h": 422
+  },
+  {
+   "page": 53,
+   "file": "fig/parasit/p053.jpg",
+   "w": 444,
+   "h": 813
+  },
+  {
+   "page": 54,
+   "file": "fig/parasit/p054.jpg",
+   "w": 1314,
+   "h": 471
+  },
+  {
+   "page": 60,
+   "file": "fig/parasit/p060.jpg",
+   "w": 1336,
+   "h": 1030
+  },
+  {
+   "page": 61,
+   "file": "fig/parasit/p061.jpg",
+   "w": 813,
+   "h": 423
+  },
+  {
+   "page": 62,
+   "file": "fig/parasit/p062.jpg",
+   "w": 1317,
+   "h": 699
+  },
+  {
+   "page": 63,
+   "file": "fig/parasit/p063.jpg",
+   "w": 1392,
+   "h": 636
+  },
+  {
+   "page": 65,
+   "file": "fig/parasit/p065.jpg",
+   "w": 1229,
+   "h": 531
+  },
+  {
+   "page": 66,
+   "file": "fig/parasit/p066.jpg",
+   "w": 1358,
+   "h": 520
+  },
+  {
+   "page": 67,
+   "file": "fig/parasit/p067.jpg",
+   "w": 1349,
+   "h": 502
+  },
+  {
+   "page": 68,
+   "file": "fig/parasit/p068.jpg",
+   "w": 866,
+   "h": 679
+  },
+  {
+   "page": 69,
+   "file": "fig/parasit/p069.jpg",
+   "w": 1240,
+   "h": 271
+  },
+  {
+   "page": 70,
+   "file": "fig/parasit/p070.jpg",
+   "w": 1003,
+   "h": 882
+  },
+  {
+   "page": 71,
+   "file": "fig/parasit/p071.jpg",
+   "w": 1244,
+   "h": 272
+  },
+  {
+   "page": 73,
+   "file": "fig/parasit/p073.jpg",
+   "w": 1322,
+   "h": 474
+  },
+  {
+   "page": 79,
+   "file": "fig/parasit/p079.jpg",
+   "w": 1014,
+   "h": 586
+  },
+  {
+   "page": 80,
+   "file": "fig/parasit/p080.jpg",
+   "w": 1416,
+   "h": 617
+  },
+  {
+   "page": 82,
+   "file": "fig/parasit/p082.jpg",
+   "w": 524,
+   "h": 639
+  },
+  {
+   "page": 83,
+   "file": "fig/parasit/p083.jpg",
+   "w": 634,
+   "h": 702
+  },
+  {
+   "page": 85,
+   "file": "fig/parasit/p085.jpg",
+   "w": 1400,
+   "h": 514
+  },
+  {
+   "page": 86,
+   "file": "fig/parasit/p086.jpg",
+   "w": 1316,
+   "h": 597
+  },
+  {
+   "page": 88,
+   "file": "fig/parasit/p088.jpg",
+   "w": 1228,
+   "h": 734
+  },
+  {
+   "page": 89,
+   "file": "fig/parasit/p089.jpg",
+   "w": 1373,
+   "h": 1008
+  },
+  {
+   "page": 94,
+   "file": "fig/parasit/p094.jpg",
+   "w": 1258,
+   "h": 450
+  },
+  {
+   "page": 95,
+   "file": "fig/parasit/p095.jpg",
+   "w": 1316,
+   "h": 439
+  },
+  {
+   "page": 96,
+   "file": "fig/parasit/p096.jpg",
+   "w": 1131,
+   "h": 645
+  },
+  {
+   "page": 97,
+   "file": "fig/parasit/p097.jpg",
+   "w": 1437,
+   "h": 547
+  },
+  {
+   "page": 98,
+   "file": "fig/parasit/p098.jpg",
+   "w": 1117,
+   "h": 733
+  },
+  {
+   "page": 99,
+   "file": "fig/parasit/p099.jpg",
+   "w": 1070,
+   "h": 643
+  },
+  {
+   "page": 100,
+   "file": "fig/parasit/p100.jpg",
+   "w": 1263,
+   "h": 470
+  },
+  {
+   "page": 101,
+   "file": "fig/parasit/p101.jpg",
+   "w": 477,
+   "h": 460
+  },
+  {
+   "page": 102,
+   "file": "fig/parasit/p102.jpg",
+   "w": 1328,
+   "h": 506
+  },
+  {
+   "page": 103,
+   "file": "fig/parasit/p103.jpg",
+   "w": 1177,
+   "h": 474
+  },
+  {
+   "page": 104,
+   "file": "fig/parasit/p104.jpg",
+   "w": 1025,
+   "h": 679
+  },
+  {
+   "page": 105,
+   "file": "fig/parasit/p105.jpg",
+   "w": 464,
+   "h": 544
+  },
+  {
+   "page": 112,
+   "file": "fig/parasit/p112.jpg",
+   "w": 1396,
+   "h": 1019
+  },
+  {
+   "page": 113,
+   "file": "fig/parasit/p113.jpg",
+   "w": 1296,
+   "h": 1007
+  },
+  {
+   "page": 114,
+   "file": "fig/parasit/p114.jpg",
+   "w": 1316,
+   "h": 973
+  },
+  {
+   "page": 115,
+   "file": "fig/parasit/p115.jpg",
+   "w": 1296,
+   "h": 996
+  },
+  {
+   "page": 116,
+   "file": "fig/parasit/p116.jpg",
+   "w": 1296,
+   "h": 973
+  },
+  {
+   "page": 117,
+   "file": "fig/parasit/p117.jpg",
+   "w": 1296,
+   "h": 973
+  },
+  {
+   "page": 118,
+   "file": "fig/parasit/p118.jpg",
+   "w": 1296,
+   "h": 973
+  },
+  {
+   "page": 119,
+   "file": "fig/parasit/p119.jpg",
+   "w": 1288,
+   "h": 984
+  },
+  {
+   "page": 120,
+   "file": "fig/parasit/p120.jpg",
+   "w": 1304,
+   "h": 973
+  },
+  {
+   "page": 121,
+   "file": "fig/parasit/p121.jpg",
+   "w": 1087,
+   "h": 748
+  },
+  {
+   "page": 122,
+   "file": "fig/parasit/p122.jpg",
+   "w": 1278,
+   "h": 962
+  },
+  {
+   "page": 123,
+   "file": "fig/parasit/p123.jpg",
+   "w": 1288,
+   "h": 985
+  },
+  {
+   "page": 124,
+   "file": "fig/parasit/p124.jpg",
+   "w": 1262,
+   "h": 973
+  },
+  {
+   "page": 125,
+   "file": "fig/parasit/p125.jpg",
+   "w": 1278,
+   "h": 973
+  },
+  {
+   "page": 126,
+   "file": "fig/parasit/p126.jpg",
+   "w": 1288,
+   "h": 996
+  },
+  {
+   "page": 127,
+   "file": "fig/parasit/p127.jpg",
+   "w": 1278,
+   "h": 996
+  },
+  {
+   "page": 128,
+   "file": "fig/parasit/p128.jpg",
+   "w": 1292,
+   "h": 774
+  },
+  {
+   "page": 129,
+   "file": "fig/parasit/p129.jpg",
+   "w": 1316,
+   "h": 439
+  },
+  {
+   "page": 130,
+   "file": "fig/parasit/p130.jpg",
+   "w": 1306,
+   "h": 863
+  },
+  {
+   "page": 134,
+   "file": "fig/parasit/p134.jpg",
+   "w": 722,
+   "h": 837
+  },
+  {
+   "page": 135,
+   "file": "fig/parasit/p135.jpg",
+   "w": 1075,
+   "h": 827
+  },
+  {
+   "page": 137,
+   "file": "fig/parasit/p137.jpg",
+   "w": 1316,
+   "h": 951
+  },
+  {
+   "page": 138,
+   "file": "fig/parasit/p138.jpg",
+   "w": 1208,
+   "h": 648
+  },
+  {
+   "page": 139,
+   "file": "fig/parasit/p139.jpg",
+   "w": 1316,
+   "h": 604
+  },
+  {
+   "page": 140,
+   "file": "fig/parasit/p140.jpg",
+   "w": 1316,
+   "h": 837
+  },
+  {
+   "page": 141,
+   "file": "fig/parasit/p141.jpg",
+   "w": 635,
+   "h": 848
+  },
+  {
+   "page": 142,
+   "file": "fig/parasit/p142.jpg",
+   "w": 1281,
+   "h": 408
+  },
+  {
+   "page": 143,
+   "file": "fig/parasit/p143.jpg",
+   "w": 531,
+   "h": 769
+  },
+  {
+   "page": 144,
+   "file": "fig/parasit/p144.jpg",
+   "w": 500,
+   "h": 513
+  },
+  {
+   "page": 145,
+   "file": "fig/parasit/p145.jpg",
+   "w": 411,
+   "h": 633
+  },
+  {
+   "page": 146,
+   "file": "fig/parasit/p146.jpg",
+   "w": 446,
+   "h": 769
+  },
+  {
+   "page": 148,
+   "file": "fig/parasit/p148.jpg",
+   "w": 1316,
+   "h": 498
+  },
+  {
+   "page": 150,
+   "file": "fig/parasit/p150.jpg",
+   "w": 1109,
+   "h": 637
+  },
+  {
+   "page": 157,
+   "file": "fig/parasit/p157.jpg",
+   "w": 624,
+   "h": 504
+  },
+  {
+   "page": 158,
+   "file": "fig/parasit/p158.jpg",
+   "w": 720,
+   "h": 568
+  },
+  {
+   "page": 159,
+   "file": "fig/parasit/p159.jpg",
+   "w": 1123,
+   "h": 484
+  },
+  {
+   "page": 160,
+   "file": "fig/parasit/p160.jpg",
+   "w": 688,
+   "h": 737
+  },
+  {
+   "page": 161,
+   "file": "fig/parasit/p161.jpg",
+   "w": 1223,
+   "h": 566
+  },
+  {
+   "page": 162,
+   "file": "fig/parasit/p162.jpg",
+   "w": 883,
+   "h": 599
+  },
+  {
+   "page": 163,
+   "file": "fig/parasit/p163.jpg",
+   "w": 1271,
+   "h": 507
+  },
+  {
+   "page": 164,
+   "file": "fig/parasit/p164.jpg",
+   "w": 1257,
+   "h": 578
+  },
+  {
+   "page": 165,
+   "file": "fig/parasit/p165.jpg",
+   "w": 1041,
+   "h": 440
+  },
+  {
+   "page": 166,
+   "file": "fig/parasit/p166.jpg",
+   "w": 922,
+   "h": 697
+  }
+ ],
+ "anatomy": [
+  {
+   "page": 1,
+   "file": "fig/anatomy/p001.jpg",
+   "w": 1198,
+   "h": 190
+  },
+  {
+   "page": 4,
+   "file": "fig/anatomy/p004.jpg",
+   "w": 248,
+   "h": 479
+  },
+  {
+   "page": 5,
+   "file": "fig/anatomy/p005.jpg",
+   "w": 654,
+   "h": 1107
+  },
+  {
+   "page": 6,
+   "file": "fig/anatomy/p006.jpg",
+   "w": 310,
+   "h": 442
+  },
+  {
+   "page": 7,
+   "file": "fig/anatomy/p007.jpg",
+   "w": 350,
+   "h": 1192
+  },
+  {
+   "page": 8,
+   "file": "fig/anatomy/p008.jpg",
+   "w": 500,
+   "h": 375
+  },
+  {
+   "page": 9,
+   "file": "fig/anatomy/p009.jpg",
+   "w": 774,
+   "h": 1056
+  },
+  {
+   "page": 10,
+   "file": "fig/anatomy/p010.jpg",
+   "w": 883,
+   "h": 847
+  },
+  {
+   "page": 11,
+   "file": "fig/anatomy/p011.jpg",
+   "w": 836,
+   "h": 1065
+  },
+  {
+   "page": 12,
+   "file": "fig/anatomy/p012.jpg",
+   "w": 889,
+   "h": 1069
+  },
+  {
+   "page": 13,
+   "file": "fig/anatomy/p013.jpg",
+   "w": 834,
+   "h": 1003
+  },
+  {
+   "page": 14,
+   "file": "fig/anatomy/p014.jpg",
+   "w": 386,
+   "h": 523
+  },
+  {
+   "page": 15,
+   "file": "fig/anatomy/p015.jpg",
+   "w": 464,
+   "h": 444
+  },
+  {
+   "page": 16,
+   "file": "fig/anatomy/p016.jpg",
+   "w": 434,
+   "h": 1036
+  },
+  {
+   "page": 17,
+   "file": "fig/anatomy/p017.jpg",
+   "w": 564,
+   "h": 541
+  },
+  {
+   "page": 18,
+   "file": "fig/anatomy/p018.jpg",
+   "w": 608,
+   "h": 776
+  },
+  {
+   "page": 19,
+   "file": "fig/anatomy/p019.jpg",
+   "w": 611,
+   "h": 1108
+  },
+  {
+   "page": 20,
+   "file": "fig/anatomy/p020.jpg",
+   "w": 872,
+   "h": 329
+  },
+  {
+   "page": 21,
+   "file": "fig/anatomy/p021.jpg",
+   "w": 468,
+   "h": 655
+  },
+  {
+   "page": 22,
+   "file": "fig/anatomy/p022.jpg",
+   "w": 368,
+   "h": 462
+  },
+  {
+   "page": 23,
+   "file": "fig/anatomy/p023.jpg",
+   "w": 848,
+   "h": 944
+  },
+  {
+   "page": 24,
+   "file": "fig/anatomy/p024.jpg",
+   "w": 617,
+   "h": 1000
+  },
+  {
+   "page": 26,
+   "file": "fig/anatomy/p026.jpg",
+   "w": 983,
+   "h": 738
+  },
+  {
+   "page": 27,
+   "file": "fig/anatomy/p027.jpg",
+   "w": 958,
+   "h": 1172
+  },
+  {
+   "page": 28,
+   "file": "fig/anatomy/p028.jpg",
+   "w": 904,
+   "h": 1222
+  },
+  {
+   "page": 29,
+   "file": "fig/anatomy/p029.jpg",
+   "w": 794,
+   "h": 564
+  },
+  {
+   "page": 30,
+   "file": "fig/anatomy/p030.jpg",
+   "w": 814,
+   "h": 1091
+  },
+  {
+   "page": 31,
+   "file": "fig/anatomy/p031.jpg",
+   "w": 812,
+   "h": 939
+  },
+  {
+   "page": 33,
+   "file": "fig/anatomy/p033.jpg",
+   "w": 872,
+   "h": 1283
+  },
+  {
+   "page": 34,
+   "file": "fig/anatomy/p034.jpg",
+   "w": 845,
+   "h": 714
+  },
+  {
+   "page": 35,
+   "file": "fig/anatomy/p035.jpg",
+   "w": 833,
+   "h": 1073
+  },
+  {
+   "page": 36,
+   "file": "fig/anatomy/p036.jpg",
+   "w": 804,
+   "h": 539
+  },
+  {
+   "page": 37,
+   "file": "fig/anatomy/p037.jpg",
+   "w": 412,
+   "h": 595
+  },
+  {
+   "page": 38,
+   "file": "fig/anatomy/p038.jpg",
+   "w": 844,
+   "h": 982
+  },
+  {
+   "page": 40,
+   "file": "fig/anatomy/p040.jpg",
+   "w": 920,
+   "h": 603
+  },
+  {
+   "page": 41,
+   "file": "fig/anatomy/p041.jpg",
+   "w": 640,
+   "h": 409
+  },
+  {
+   "page": 42,
+   "file": "fig/anatomy/p042.jpg",
+   "w": 920,
+   "h": 487
+  },
+  {
+   "page": 43,
+   "file": "fig/anatomy/p043.jpg",
+   "w": 776,
+   "h": 564
+  },
+  {
+   "page": 44,
+   "file": "fig/anatomy/p044.jpg",
+   "w": 822,
+   "h": 1101
+  },
+  {
+   "page": 46,
+   "file": "fig/anatomy/p046.jpg",
+   "w": 676,
+   "h": 1059
+  },
+  {
+   "page": 48,
+   "file": "fig/anatomy/p048.jpg",
+   "w": 809,
+   "h": 494
+  },
+  {
+   "page": 49,
+   "file": "fig/anatomy/p049.jpg",
+   "w": 552,
+   "h": 552
+  },
+  {
+   "page": 50,
+   "file": "fig/anatomy/p050.jpg",
+   "w": 529,
+   "h": 511
+  },
+  {
+   "page": 51,
+   "file": "fig/anatomy/p051.jpg",
+   "w": 983,
+   "h": 1214
+  },
+  {
+   "page": 53,
+   "file": "fig/anatomy/p053.jpg",
+   "w": 703,
+   "h": 694
+  },
+  {
+   "page": 54,
+   "file": "fig/anatomy/p054.jpg",
+   "w": 926,
+   "h": 530
+  },
+  {
+   "page": 55,
+   "file": "fig/anatomy/p055.jpg",
+   "w": 873,
+   "h": 1416
+  },
+  {
+   "page": 56,
+   "file": "fig/anatomy/p056.jpg",
+   "w": 988,
+   "h": 618
+  },
+  {
+   "page": 57,
+   "file": "fig/anatomy/p057.jpg",
+   "w": 883,
+   "h": 1381
+  },
+  {
+   "page": 58,
+   "file": "fig/anatomy/p058.jpg",
+   "w": 1184,
+   "h": 676
+  },
+  {
+   "page": 59,
+   "file": "fig/anatomy/p059.jpg",
+   "w": 739,
+   "h": 621
+  },
+  {
+   "page": 60,
+   "file": "fig/anatomy/p060.jpg",
+   "w": 1010,
+   "h": 1298
+  },
+  {
+   "page": 61,
+   "file": "fig/anatomy/p061.jpg",
+   "w": 562,
+   "h": 659
+  },
+  {
+   "page": 62,
+   "file": "fig/anatomy/p062.jpg",
+   "w": 808,
+   "h": 641
+  },
+  {
+   "page": 63,
+   "file": "fig/anatomy/p063.jpg",
+   "w": 1058,
+   "h": 834
+  },
+  {
+   "page": 64,
+   "file": "fig/anatomy/p064.jpg",
+   "w": 952,
+   "h": 545
+  },
+  {
+   "page": 65,
+   "file": "fig/anatomy/p065.jpg",
+   "w": 1036,
+   "h": 1257
+  },
+  {
+   "page": 66,
+   "file": "fig/anatomy/p066.jpg",
+   "w": 890,
+   "h": 583
+  },
+  {
+   "page": 67,
+   "file": "fig/anatomy/p067.jpg",
+   "w": 830,
+   "h": 617
+  },
+  {
+   "page": 68,
+   "file": "fig/anatomy/p068.jpg",
+   "w": 890,
+   "h": 562
+  },
+  {
+   "page": 69,
+   "file": "fig/anatomy/p069.jpg",
+   "w": 805,
+   "h": 610
+  },
+  {
+   "page": 70,
+   "file": "fig/anatomy/p070.jpg",
+   "w": 983,
+   "h": 1186
+  },
+  {
+   "page": 71,
+   "file": "fig/anatomy/p071.jpg",
+   "w": 868,
+   "h": 724
+  },
+  {
+   "page": 72,
+   "file": "fig/anatomy/p072.jpg",
+   "w": 983,
+   "h": 562
+  },
+  {
+   "page": 73,
+   "file": "fig/anatomy/p073.jpg",
+   "w": 983,
+   "h": 1141
+  },
+  {
+   "page": 74,
+   "file": "fig/anatomy/p074.jpg",
+   "w": 895,
+   "h": 521
+  },
+  {
+   "page": 75,
+   "file": "fig/anatomy/p075.jpg",
+   "w": 847,
+   "h": 813
+  },
+  {
+   "page": 76,
+   "file": "fig/anatomy/p076.jpg",
+   "w": 983,
+   "h": 562
+  },
+  {
+   "page": 77,
+   "file": "fig/anatomy/p077.jpg",
+   "w": 860,
+   "h": 435
+  },
+  {
+   "page": 78,
+   "file": "fig/anatomy/p078.jpg",
+   "w": 983,
+   "h": 1222
+  },
+  {
+   "page": 79,
+   "file": "fig/anatomy/p079.jpg",
+   "w": 774,
+   "h": 688
+  },
+  {
+   "page": 80,
+   "file": "fig/anatomy/p080.jpg",
+   "w": 983,
+   "h": 1165
+  },
+  {
+   "page": 81,
+   "file": "fig/anatomy/p081.jpg",
+   "w": 898,
+   "h": 609
+  },
+  {
+   "page": 82,
+   "file": "fig/anatomy/p082.jpg",
+   "w": 983,
+   "h": 297
+  },
+  {
+   "page": 83,
+   "file": "fig/anatomy/p083.jpg",
+   "w": 868,
+   "h": 903
+  },
+  {
+   "page": 84,
+   "file": "fig/anatomy/p084.jpg",
+   "w": 787,
+   "h": 588
+  },
+  {
+   "page": 85,
+   "file": "fig/anatomy/p085.jpg",
+   "w": 746,
+   "h": 566
+  },
+  {
+   "page": 86,
+   "file": "fig/anatomy/p086.jpg",
+   "w": 844,
+   "h": 320
+  },
+  {
+   "page": 87,
+   "file": "fig/anatomy/p087.jpg",
+   "w": 898,
+   "h": 520
+  },
+  {
+   "page": 88,
+   "file": "fig/anatomy/p088.jpg",
+   "w": 920,
+   "h": 1298
+  },
+  {
+   "page": 89,
+   "file": "fig/anatomy/p089.jpg",
+   "w": 920,
+   "h": 1246
+  },
+  {
+   "page": 90,
+   "file": "fig/anatomy/p090.jpg",
+   "w": 868,
+   "h": 1216
+  },
+  {
+   "page": 91,
+   "file": "fig/anatomy/p091.jpg",
+   "w": 707,
+   "h": 613
+  },
+  {
+   "page": 92,
+   "file": "fig/anatomy/p092.jpg",
+   "w": 807,
+   "h": 1185
+  },
+  {
+   "page": 93,
+   "file": "fig/anatomy/p093.jpg",
+   "w": 827,
+   "h": 1054
+  },
+  {
+   "page": 94,
+   "file": "fig/anatomy/p094.jpg",
+   "w": 726,
+   "h": 1153
+  },
+  {
+   "page": 95,
+   "file": "fig/anatomy/p095.jpg",
+   "w": 580,
+   "h": 657
+  },
+  {
+   "page": 96,
+   "file": "fig/anatomy/p096.jpg",
+   "w": 920,
+   "h": 668
+  },
+  {
+   "page": 97,
+   "file": "fig/anatomy/p097.jpg",
+   "w": 677,
+   "h": 999
+  },
+  {
+   "page": 98,
+   "file": "fig/anatomy/p098.jpg",
+   "w": 564,
+   "h": 428
+  },
+  {
+   "page": 99,
+   "file": "fig/anatomy/p099.jpg",
+   "w": 542,
+   "h": 363
+  },
+  {
+   "page": 100,
+   "file": "fig/anatomy/p100.jpg",
+   "w": 739,
+   "h": 460
+  },
+  {
+   "page": 101,
+   "file": "fig/anatomy/p101.jpg",
+   "w": 920,
+   "h": 595
+  },
+  {
+   "page": 102,
+   "file": "fig/anatomy/p102.jpg",
+   "w": 912,
+   "h": 1063
+  },
+  {
+   "page": 103,
+   "file": "fig/anatomy/p103.jpg",
+   "w": 899,
+   "h": 1000
+  },
+  {
+   "page": 105,
+   "file": "fig/anatomy/p105.jpg",
+   "w": 920,
+   "h": 676
+  },
+  {
+   "page": 106,
+   "file": "fig/anatomy/p106.jpg",
+   "w": 1090,
+   "h": 511
+  },
+  {
+   "page": 107,
+   "file": "fig/anatomy/p107.jpg",
+   "w": 1077,
+   "h": 1428
+  },
+  {
+   "page": 109,
+   "file": "fig/anatomy/p109.jpg",
+   "w": 686,
+   "h": 565
+  },
+  {
+   "page": 110,
+   "file": "fig/anatomy/p110.jpg",
+   "w": 876,
+   "h": 438
+  },
+  {
+   "page": 111,
+   "file": "fig/anatomy/p111.jpg",
+   "w": 611,
+   "h": 546
+  },
+  {
+   "page": 112,
+   "file": "fig/anatomy/p112.jpg",
+   "w": 583,
+   "h": 641
+  },
+  {
+   "page": 113,
+   "file": "fig/anatomy/p113.jpg",
+   "w": 692,
+   "h": 598
+  },
+  {
+   "page": 114,
+   "file": "fig/anatomy/p114.jpg",
+   "w": 908,
+   "h": 505
+  },
+  {
+   "page": 115,
+   "file": "fig/anatomy/p115.jpg",
+   "w": 492,
+   "h": 445
+  },
+  {
+   "page": 116,
+   "file": "fig/anatomy/p116.jpg",
+   "w": 1008,
+   "h": 497
+  },
+  {
+   "page": 117,
+   "file": "fig/anatomy/p117.jpg",
+   "w": 836,
+   "h": 632
+  },
+  {
+   "page": 118,
+   "file": "fig/anatomy/p118.jpg",
+   "w": 775,
+   "h": 336
+  },
+  {
+   "page": 119,
+   "file": "fig/anatomy/p119.jpg",
+   "w": 625,
+   "h": 794
+  },
+  {
+   "page": 120,
+   "file": "fig/anatomy/p120.jpg",
+   "w": 784,
+   "h": 763
+  },
+  {
+   "page": 121,
+   "file": "fig/anatomy/p121.jpg",
+   "w": 632,
+   "h": 1204
+  },
+  {
+   "page": 123,
+   "file": "fig/anatomy/p123.jpg",
+   "w": 488,
+   "h": 548
+  },
+  {
+   "page": 124,
+   "file": "fig/anatomy/p124.jpg",
+   "w": 442,
+   "h": 673
+  },
+  {
+   "page": 125,
+   "file": "fig/anatomy/p125.jpg",
+   "w": 613,
+   "h": 579
+  },
+  {
+   "page": 126,
+   "file": "fig/anatomy/p126.jpg",
+   "w": 800,
+   "h": 604
+  },
+  {
+   "page": 127,
+   "file": "fig/anatomy/p127.jpg",
+   "w": 514,
+   "h": 1069
+  },
+  {
+   "page": 128,
+   "file": "fig/anatomy/p128.jpg",
+   "w": 698,
+   "h": 670
+  },
+  {
+   "page": 129,
+   "file": "fig/anatomy/p129.jpg",
+   "w": 346,
+   "h": 652
+  },
+  {
+   "page": 130,
+   "file": "fig/anatomy/p130.jpg",
+   "w": 620,
+   "h": 513
+  },
+  {
+   "page": 131,
+   "file": "fig/anatomy/p131.jpg",
+   "w": 576,
+   "h": 946
+  },
+  {
+   "page": 132,
+   "file": "fig/anatomy/p132.jpg",
+   "w": 656,
+   "h": 501
+  },
+  {
+   "page": 135,
+   "file": "fig/anatomy/p135.jpg",
+   "w": 983,
+   "h": 508
+  },
+  {
+   "page": 136,
+   "file": "fig/anatomy/p136.jpg",
+   "w": 692,
+   "h": 692
+  },
+  {
+   "page": 138,
+   "file": "fig/anatomy/p138.jpg",
+   "w": 748,
+   "h": 818
+  },
+  {
+   "page": 139,
+   "file": "fig/anatomy/p139.jpg",
+   "w": 678,
+   "h": 772
+  },
+  {
+   "page": 140,
+   "file": "fig/anatomy/p140.jpg",
+   "w": 594,
+   "h": 912
+  },
+  {
+   "page": 141,
+   "file": "fig/anatomy/p141.jpg",
+   "w": 678,
+   "h": 473
+  },
+  {
+   "page": 142,
+   "file": "fig/anatomy/p142.jpg",
+   "w": 670,
+   "h": 588
+  },
+  {
+   "page": 143,
+   "file": "fig/anatomy/p143.jpg",
+   "w": 818,
+   "h": 756
+  },
+  {
+   "page": 144,
+   "file": "fig/anatomy/p144.jpg",
+   "w": 544,
+   "h": 597
+  },
+  {
+   "page": 145,
+   "file": "fig/anatomy/p145.jpg",
+   "w": 656,
+   "h": 1315
+  },
+  {
+   "page": 146,
+   "file": "fig/anatomy/p146.jpg",
+   "w": 534,
+   "h": 844
+  },
+  {
+   "page": 147,
+   "file": "fig/anatomy/p147.jpg",
+   "w": 906,
+   "h": 1062
+  },
+  {
+   "page": 148,
+   "file": "fig/anatomy/p148.jpg",
+   "w": 875,
+   "h": 1178
+  },
+  {
+   "page": 149,
+   "file": "fig/anatomy/p149.jpg",
+   "w": 758,
+   "h": 416
+  },
+  {
+   "page": 150,
+   "file": "fig/anatomy/p150.jpg",
+   "w": 608,
+   "h": 797
+  },
+  {
+   "page": 151,
+   "file": "fig/anatomy/p151.jpg",
+   "w": 932,
+   "h": 680
+  },
+  {
+   "page": 152,
+   "file": "fig/anatomy/p152.jpg",
+   "w": 575,
+   "h": 778
+  },
+  {
+   "page": 153,
+   "file": "fig/anatomy/p153.jpg",
+   "w": 796,
+   "h": 594
+  },
+  {
+   "page": 154,
+   "file": "fig/anatomy/p154.jpg",
+   "w": 577,
+   "h": 733
+  },
+  {
+   "page": 155,
+   "file": "fig/anatomy/p155.jpg",
+   "w": 570,
+   "h": 733
+  },
+  {
+   "page": 156,
+   "file": "fig/anatomy/p156.jpg",
+   "w": 980,
+   "h": 764
+  }
+ ],
+ "histol": [
+  {
+   "page": 1,
+   "file": "fig/histol/p001.jpg",
+   "w": 1224,
+   "h": 1584
+  },
+  {
+   "page": 3,
+   "file": "fig/histol/p003.jpg",
+   "w": 1224,
+   "h": 1584
+  },
+  {
+   "page": 4,
+   "file": "fig/histol/p004.jpg",
+   "w": 1224,
+   "h": 1584
+  },
+  {
+   "page": 5,
+   "file": "fig/histol/p005.jpg",
+   "w": 1082,
+   "h": 634
+  },
+  {
+   "page": 7,
+   "file": "fig/histol/p007.jpg",
+   "w": 1029,
+   "h": 1275
+  },
+  {
+   "page": 8,
+   "file": "fig/histol/p008.jpg",
+   "w": 907,
+   "h": 1054
+  },
+  {
+   "page": 9,
+   "file": "fig/histol/p009.jpg",
+   "w": 743,
+   "h": 437
+  },
+  {
+   "page": 11,
+   "file": "fig/histol/p011.jpg",
+   "w": 942,
+   "h": 570
+  },
+  {
+   "page": 16,
+   "file": "fig/histol/p016.jpg",
+   "w": 1012,
+   "h": 457
+  },
+  {
+   "page": 17,
+   "file": "fig/histol/p017.jpg",
+   "w": 840,
+   "h": 1063
+  },
+  {
+   "page": 18,
+   "file": "fig/histol/p018.jpg",
+   "w": 802,
+   "h": 441
+  },
+  {
+   "page": 19,
+   "file": "fig/histol/p019.jpg",
+   "w": 726,
+   "h": 417
+  },
+  {
+   "page": 20,
+   "file": "fig/histol/p020.jpg",
+   "w": 866,
+   "h": 620
+  },
+  {
+   "page": 21,
+   "file": "fig/histol/p021.jpg",
+   "w": 644,
+   "h": 475
+  },
+  {
+   "page": 25,
+   "file": "fig/histol/p025.jpg",
+   "w": 1098,
+   "h": 676
+  },
+  {
+   "page": 28,
+   "file": "fig/histol/p028.jpg",
+   "w": 1098,
+   "h": 859
+  },
+  {
+   "page": 29,
+   "file": "fig/histol/p029.jpg",
+   "w": 1078,
+   "h": 497
+  },
+  {
+   "page": 30,
+   "file": "fig/histol/p030.jpg",
+   "w": 1098,
+   "h": 1394
+  },
+  {
+   "page": 31,
+   "file": "fig/histol/p031.jpg",
+   "w": 950,
+   "h": 867
+  },
+  {
+   "page": 39,
+   "file": "fig/histol/p039.jpg",
+   "w": 1052,
+   "h": 1101
+  },
+  {
+   "page": 40,
+   "file": "fig/histol/p040.jpg",
+   "w": 1047,
+   "h": 1390
+  },
+  {
+   "page": 41,
+   "file": "fig/histol/p041.jpg",
+   "w": 1224,
+   "h": 1584
+  },
+  {
+   "page": 43,
+   "file": "fig/histol/p043.jpg",
+   "w": 782,
+   "h": 563
+  },
+  {
+   "page": 44,
+   "file": "fig/histol/p044.jpg",
+   "w": 1098,
+   "h": 549
+  },
+  {
+   "page": 46,
+   "file": "fig/histol/p046.jpg",
+   "w": 1064,
+   "h": 511
+  },
+  {
+   "page": 47,
+   "file": "fig/histol/p047.jpg",
+   "w": 882,
+   "h": 367
+  },
+  {
+   "page": 52,
+   "file": "fig/histol/p052.jpg",
+   "w": 1020,
+   "h": 623
+  },
+  {
+   "page": 53,
+   "file": "fig/histol/p053.jpg",
+   "w": 709,
+   "h": 516
+  },
+  {
+   "page": 55,
+   "file": "fig/histol/p055.jpg",
+   "w": 463,
+   "h": 473
+  },
+  {
+   "page": 56,
+   "file": "fig/histol/p056.jpg",
+   "w": 992,
+   "h": 464
+  },
+  {
+   "page": 57,
+   "file": "fig/histol/p057.jpg",
+   "w": 639,
+   "h": 695
+  },
+  {
+   "page": 62,
+   "file": "fig/histol/p062.jpg",
+   "w": 306,
+   "h": 295
+  },
+  {
+   "page": 63,
+   "file": "fig/histol/p063.jpg",
+   "w": 436,
+   "h": 1313
+  },
+  {
+   "page": 64,
+   "file": "fig/histol/p064.jpg",
+   "w": 711,
+   "h": 337
+  },
+  {
+   "page": 65,
+   "file": "fig/histol/p065.jpg",
+   "w": 738,
+   "h": 1241
+  },
+  {
+   "page": 66,
+   "file": "fig/histol/p066.jpg",
+   "w": 949,
+   "h": 980
+  },
+  {
+   "page": 67,
+   "file": "fig/histol/p067.jpg",
+   "w": 619,
+   "h": 360
+  },
+  {
+   "page": 68,
+   "file": "fig/histol/p068.jpg",
+   "w": 391,
+   "h": 308
+  },
+  {
+   "page": 73,
+   "file": "fig/histol/p073.jpg",
+   "w": 600,
+   "h": 675
+  },
+  {
+   "page": 74,
+   "file": "fig/histol/p074.jpg",
+   "w": 759,
+   "h": 818
+  },
+  {
+   "page": 75,
+   "file": "fig/histol/p075.jpg",
+   "w": 651,
+   "h": 729
+  },
+  {
+   "page": 76,
+   "file": "fig/histol/p076.jpg",
+   "w": 729,
+   "h": 769
+  },
+  {
+   "page": 77,
+   "file": "fig/histol/p077.jpg",
+   "w": 677,
+   "h": 741
+  },
+  {
+   "page": 79,
+   "file": "fig/histol/p079.jpg",
+   "w": 900,
+   "h": 936
+  },
+  {
+   "page": 80,
+   "file": "fig/histol/p080.jpg",
+   "w": 866,
+   "h": 936
+  },
+  {
+   "page": 82,
+   "file": "fig/histol/p082.jpg",
+   "w": 891,
+   "h": 966
+  },
+  {
+   "page": 94,
+   "file": "fig/histol/p094.jpg",
+   "w": 1054,
+   "h": 1155
+  },
+  {
+   "page": 95,
+   "file": "fig/histol/p095.jpg",
+   "w": 1057,
+   "h": 1126
+  },
+  {
+   "page": 96,
+   "file": "fig/histol/p096.jpg",
+   "w": 1054,
+   "h": 1033
+  },
+  {
+   "page": 97,
+   "file": "fig/histol/p097.jpg",
+   "w": 1085,
+   "h": 1151
+  },
+  {
+   "page": 98,
+   "file": "fig/histol/p098.jpg",
+   "w": 514,
+   "h": 945
+  },
+  {
+   "page": 99,
+   "file": "fig/histol/p099.jpg",
+   "w": 1224,
+   "h": 1584
+  },
+  {
+   "page": 100,
+   "file": "fig/histol/p100.jpg",
+   "w": 1098,
+   "h": 695
+  },
+  {
+   "page": 102,
+   "file": "fig/histol/p102.jpg",
+   "w": 1082,
+   "h": 1162
+  },
+  {
+   "page": 104,
+   "file": "fig/histol/p104.jpg",
+   "w": 1093,
+   "h": 260
+  },
+  {
+   "page": 105,
+   "file": "fig/histol/p105.jpg",
+   "w": 1097,
+   "h": 148
+  },
+  {
+   "page": 106,
+   "file": "fig/histol/p106.jpg",
+   "w": 1048,
+   "h": 526
+  },
+  {
+   "page": 107,
+   "file": "fig/histol/p107.jpg",
+   "w": 757,
+   "h": 604
+  },
+  {
+   "page": 108,
+   "file": "fig/histol/p108.jpg",
+   "w": 1041,
+   "h": 1002
+  },
+  {
+   "page": 115,
+   "file": "fig/histol/p115.jpg",
+   "w": 452,
+   "h": 1141
+  },
+  {
+   "page": 116,
+   "file": "fig/histol/p116.jpg",
+   "w": 994,
+   "h": 690
+  },
+  {
+   "page": 117,
+   "file": "fig/histol/p117.jpg",
+   "w": 1082,
+   "h": 1000
+  },
+  {
+   "page": 118,
+   "file": "fig/histol/p118.jpg",
+   "w": 909,
+   "h": 1461
+  },
+  {
+   "page": 119,
+   "file": "fig/histol/p119.jpg",
+   "w": 371,
+   "h": 554
+  },
+  {
+   "page": 120,
+   "file": "fig/histol/p120.jpg",
+   "w": 1054,
+   "h": 795
+  },
+  {
+   "page": 121,
+   "file": "fig/histol/p121.jpg",
+   "w": 1098,
+   "h": 625
+  },
+  {
+   "page": 123,
+   "file": "fig/histol/p123.jpg",
+   "w": 1077,
+   "h": 1301
+  },
+  {
+   "page": 132,
+   "file": "fig/histol/p132.jpg",
+   "w": 1089,
+   "h": 883
+  },
+  {
+   "page": 133,
+   "file": "fig/histol/p133.jpg",
+   "w": 315,
+   "h": 707
+  },
+  {
+   "page": 134,
+   "file": "fig/histol/p134.jpg",
+   "w": 488,
+   "h": 1108
+  },
+  {
+   "page": 135,
+   "file": "fig/histol/p135.jpg",
+   "w": 969,
+   "h": 772
+  },
+  {
+   "page": 136,
+   "file": "fig/histol/p136.jpg",
+   "w": 545,
+   "h": 486
+  },
+  {
+   "page": 138,
+   "file": "fig/histol/p138.jpg",
+   "w": 881,
+   "h": 1010
+  },
+  {
+   "page": 145,
+   "file": "fig/histol/p145.jpg",
+   "w": 676,
+   "h": 459
+  },
+  {
+   "page": 146,
+   "file": "fig/histol/p146.jpg",
+   "w": 1078,
+   "h": 1366
+  },
+  {
+   "page": 147,
+   "file": "fig/histol/p147.jpg",
+   "w": 508,
+   "h": 366
+  },
+  {
+   "page": 148,
+   "file": "fig/histol/p148.jpg",
+   "w": 1084,
+   "h": 759
+  },
+  {
+   "page": 149,
+   "file": "fig/histol/p149.jpg",
+   "w": 711,
+   "h": 509
+  },
+  {
+   "page": 151,
+   "file": "fig/histol/p151.jpg",
+   "w": 1073,
+   "h": 1065
+  },
+  {
+   "page": 152,
+   "file": "fig/histol/p152.jpg",
+   "w": 248,
+   "h": 320
+  },
+  {
+   "page": 153,
+   "file": "fig/histol/p153.jpg",
+   "w": 401,
+   "h": 362
+  },
+  {
+   "page": 164,
+   "file": "fig/histol/p164.jpg",
+   "w": 1057,
+   "h": 1270
+  },
+  {
+   "page": 165,
+   "file": "fig/histol/p165.jpg",
+   "w": 1058,
+   "h": 1057
+  },
+  {
+   "page": 166,
+   "file": "fig/histol/p166.jpg",
+   "w": 1054,
+   "h": 1007
+  },
+  {
+   "page": 167,
+   "file": "fig/histol/p167.jpg",
+   "w": 1077,
+   "h": 1276
+  },
+  {
+   "page": 168,
+   "file": "fig/histol/p168.jpg",
+   "w": 1044,
+   "h": 1094
+  }
+ ]
+}
