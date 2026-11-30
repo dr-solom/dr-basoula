@@ -1,0 +1,66 @@
+# -*- coding: utf-8 -*-
+_Q = [
+ ("Gluconeogenesis is the synthesis of glucose from:",["Non-carbohydrate precursors","Glycogen only","Dietary starch","Fructose only","Fatty acids directly"],0,"التكوين الجديد للجلوكوز هو تصنيع الجلوكوز من:","مواد غير كربوهيدراتية زي اللاكتات والجليسرول والأحماض الأمينية.",["","تكسير الجلايكوجين اسمه glycogenolysis.","النشا الغذائي بيتهضم مش بيدخل التكوين الجديد.","الفركتوز سكر مش من مواد التكوين الجديد الأساسية.","الأحماض الدهنية لا تتحول لجلوكوز مباشرة."]),
+ ("Liver glycogen can supply glucose without dietary intake for about:",["10-18 hours","1-2 hours","3 days","1 week","1 month"],0,"جلايكوجين الكبد بيكفي الاحتياج للجلوكوز من غير أكل لمدة حوالي:","10 إلى 18 ساعة، وبعدها لازم تكوين جديد.",["","أقل من المخزون الفعلي.","أطول من المخزون الفعلي.","أطول بكتير.","أطول بكتير."]),
+ ("Which tissue needs a continuous glucose supply?",["Brain","Liver","Adipose tissue at rest","Bone","Skin keratin"],0,"أي نسيج محتاج إمداد مستمر بالجلوكوز؟","المخ، وكذلك كريات الدم الحمراء ونخاع الكلى وعدسة وقرنية العين والعضلة أثناء المجهود.",["","الكبد بيصنع الجلوكوز.","الأنسجة الدهنية في الراحة بتستخدم الدهون.","العظم مش معتمد عليه باستمرار.","الكيراتين بروتين مش نسيج محتاج جلوكوز."]),
+ ("Gluconeogenesis occurs mainly in the:",["Liver (and kidney)","Muscle","Brain","RBCs","Adipose tissue"],0,"التكوين الجديد للجلوكوز بيحصل أساسا في:","الكبد (والكلى)، وبيحتاج إنزيمات ميتوكوندرية وسيتوزولية.",["","العضلة مفيهاش glucose 6-phosphatase.","المخ مستهلك مش منتج.","كريات الدم بلا ميتوكوندريا.","الدهني مفيهوش glycerol kinase."]),
+ ("Glycerol enters gluconeogenesis after conversion to:",["Dihydroxyacetone phosphate","Pyruvate directly","Acetyl CoA","Oxaloacetate directly","Lactate"],0,"الجليسرول بيدخل التكوين الجديد بعد تحوله إلى:","DHAP، عن طريق glycerol kinase ثم glycerol phosphate dehydrogenase.",["","مش مباشرة.","الجليسرول مبيتحولش لأسيتيل CoA هنا.","مش مباشرة.","اللاكتات مادة منفصلة."]),
+ ("Why can't adipocytes use glycerol for gluconeogenesis?",["They lack glycerol kinase","They lack hexokinase","They lack insulin receptors","They lack mitochondria","They lack lipase"],0,"ليه الخلايا الدهنية مبتستخدمش الجليسرول؟","لأنها تفتقر إنزيم glycerol kinase.",["","عندها هكسوكيناز.","عندها مستقبلات الإنسولين.","عندها ميتوكوندريا.","عندها lipase لتحلل الدهون."]),
+ ("The Cori cycle transfers:",["Lactate from muscle/RBCs to liver","Glucose from liver to RBCs only","Alanine to brain","Fatty acids to muscle","Ketones to liver"],0,"دورة Cori بتنقل:","اللاكتات من العضلة وكريات الدم للكبد، ويرجع جلوكوز للدم.",["","ناقصة، الدورة بتبدأ باللاكتات.","ده مسار الجلوكوز-ألانين.","ليست جزء منها.","الكيتونات تتكون في الكبد."]),
+ ("How many glycolytic reactions are irreversible?",["3","1","5","7","10"],0,"عدد تفاعلات تحلل الجلوكوز غير العكوسة:","ثلاثة: هكسوكيناز وPFK-1 وبيروفات كيناز.",["","أقل من الحقيقة.","أكبر من الحقيقة.","ده عدد التفاعلات العكوسة.","كل التفاعلات مش غير عكوسة."]),
+ ("How many glycolytic reactions are reversible and shared with gluconeogenesis?",["7","3","10","11","5"],0,"عدد التفاعلات العكوسة المشتركة:","سبعة، والثلاثة الباقية بتتجاوز بإنزيمات بديلة.",["","دي غير العكوسة.","ده العدد الكلي.","ده عدد تفاعلات تحويل البيروفات لجلوكوز حر.","أقل من الواقع."]),
+ ("Pyruvate carboxylase in gluconeogenesis is located in:",["Mitochondria","Cytosol","Nucleus","Lysosome","Golgi"],0,"إنزيم pyruvate carboxylase موقعه:","الميتوكوندريا، فالبيروفات لازم يدخلها.",["","PEPCK موجود في السيتوسول لكن ده الكربوكسيليز.","مش موقعه.","مش موقعه.","مش موقعه."]),
+ ("OAA leaves mitochondria to the cytosol as:",["Malate","Pyruvate","Citrate only","Acetyl CoA","Succinate"],0,"الـ OAA بيخرج للسيتوسول على شكل:","مالات، لأنه مش بيعدي الغشاء الداخلي مباشرة.",["","ده ما قبل OAA.","السترات ناقل مختلف لـ acetyl CoA.","ده مش ناقل لـ OAA.","ده مش ناقل لـ OAA."]),
+ ("Why is cytosolic malate reoxidized to OAA?",["It generates NADH needed for 1,3-BPG reduction","It makes ATP","It makes FADH2","It makes GTP","It makes acetyl CoA"],0,"فايدة إعادة أكسدة المالات في السيتوسول:","بيتكون NADH يستخدم في اختزال 1,3-BPG إلى جليسرالدهيد 3-فوسفات.",["","مش هدفه ATP.","مش بيتكون FADH2.","GTP بيستهلك في PEPCK.","مش المطلوب."]),
+ ("PEP carboxykinase is driven by hydrolysis of:",["GTP","ATP","NADH","FAD","UTP"],0,"تفاعل PEPCK بيتحرك بتحلل:","GTP، وبيحول OAA لـ PEP.",["","ATP يستخدم في pyruvate carboxylase.","NADH ناقل اختزال.","FAD مرافق.","UTP للجلايكوجين."]),
+ ("Pyruvate carboxylase requires:",["Biotin","TPP","Lipoate","FAD","Vitamin B6"],0,"إنزيم pyruvate carboxylase بيحتاج:","بيوتين.",["","لـ PDH.","لـ PDH.","لـ SDH.","لإنزيمات الأحماض الأمينية."]),
+ ("The enzyme that bypasses PFK-1 in gluconeogenesis is:",["Fructose 1,6-bisphosphatase","Aldolase","Hexokinase","Glucose 6-phosphatase","Pyruvate kinase"],0,"الإنزيم الذي يتجاوز PFK-1:","fructose 1,6-bisphosphatase.",["","موجود في الاتجاهين.","يتجاوزه glucose 6-phosphatase.","يتجاوز هكسوكيناز.","يتجاوزه carboxylase وPEPCK."]),
+ ("Fructose 1,6-bisphosphatase is inhibited by:",["AMP","ATP","Acetyl CoA","Glucagon","Citrate"],0,"إنزيم fructose 1,6-bisphosphatase بيتثبط بـ:","AMP (طاقة منخفضة)، وكذلك fructose 2,6-bisphosphate.",["","وجود ATP لا يثبطه.","acetyl CoA ينشط carboxylase.","الجلوكاجون ينشط التكوين الجديد.","السترات ينشط FBPase."]),
+ ("The enzyme that bypasses hexokinase is:",["Glucose 6-phosphatase","Fructose 1,6-bisphosphatase","PEPCK","Pyruvate carboxylase","Aldolase"],0,"الإنزيم الذي يتجاوز الهكسوكيناز:","glucose 6-phosphatase وبيعطي جلوكوز حر.",["","يتجاوز PFK-1.","يتجاوز pyruvate kinase.","يتجاوز pyruvate kinase.","موجود في الاتجاهين."]),
+ ("Which three enzymes bypass the glycolytic irreversible steps?",["Glucose 6-phosphatase, FBPase-1, PC/PEPCK","Hexokinase, PFK-1, PK","Aldolase, enolase, mutase","LDH, PDH, PC","Glucokinase, PK, LDH"],0,"الإنزيمات الثلاثة اللي بتتجاوز الخطوات غير العكوسة:","glucose 6-phosphatase وfructose 1,6-bisphosphatase وpyruvate carboxylase/PEPCK.",["","دي إنزيمات تحلل الجلوكوز نفسها.","دي عكوسة.","ليست كلها للتجاوز.","جلوكوكيناز ليست للتجاوز."]),
+ ("Gluconeogenesis is stimulated mainly by:",["Glucagon","Insulin","Epinephrine only","Growth hormone only","Thyroxine only"],0,"التكوين الجديد للجلوكوز بينشطه أساسا:","الجلوكاجون من خلايا ألفا في البنكرياس، وتوافر المواد الأولية.",["","الإنسولين بيخفض الجلوكوز.","ليس الأساسي.","ليس الأساسي.","ليس الأساسي."]),
+ ("Acetyl CoA effect on pyruvate carboxylase:",["Activation","Inhibition","None","Degradation","Phosphorylation only"],0,"تأثير acetyl CoA على pyruvate carboxylase:","تنشيط، فيوجه البيروفات للتكوين الجديد.",["","عكس الصحيح، هو يثبط PDH.","له تأثير واضح.","مش بيحصل تكسير.","ده تنظيم تفاعلي مش فسفرة."]),
+ ("Insulin and glucagon have which effect on blood glucose?",["Insulin lowers, glucagon raises","Both raise","Both lower","Insulin raises, glucagon lowers","No effect"],0,"تأثير الإنسولين والجلوكاجون على سكر الدم:","الإنسولين بيخفضه والجلوكاجون بيرفعه.",["","الإنسولين لا يرفع.","الجلوكاجون لا يخفض.","معكوس.","لهم تأثير أساسي."]),
+]
+def _mk(t):
+    q,opts,a,qa,ea,rs=t
+    w=list(rs); w[a]=''
+    return {'q':q,'opts':opts,'a':a,'q_ar':qa,'exp_ar':ea,'wrong_ar':w,'exp_en':ea}
+
+CHAPTER = {
+ 'id':'c9','title_ar':'التكوين الجديد للجلوكوز (Gluconeogenesis)','title_en':'Gluconeogenesis',
+ 'pages':[119,127],
+ 'figcaps':{
+  '119':'الأنسجة اللي بتحتاج إمداد مستمر بالجلوكوز: المخ، كريات الدم الحمراء، نخاع الكلى، عدسة وقرنية العين، والعضلة أثناء المجهود.',
+  '121':'(أعلى) الجليسرول: في الكبد يتحول لـ glycerol phosphate بـ glycerol kinase ثم DHAP، وفي الأنسجة الدهنية لا لعدم وجود الإنزيم. (أسفل) دورة Cori: العضلة تحول الجلوكوز للاكتات، والكبد يحولها لجلوكوز.',
+  '122':'خريطة تكامل تحلل الجلوكوز والتكوين الجديد: الإنزيمات المنظمة وتأثير F-2,6-BP وAMP وATP والسترات وacetyl CoA وADP والألانين.',
+  '124':'(أعلى) مكوك الدايكربوكسيليك: بيروفات ← OAA ← مالات ← OAA ← PEP. (أسفل) fructose 1,6-bisphosphatase بيحول F1,6BP إلى F6P ويثبطه AMP وfructose 2,6-bisphosphate.',
+  '126':'خريطة تنظيم التفاعلات المشتركة: تحلل الجلوكوز مقابل التكوين الجديد مع المنشطات والمثبطات عند PFK-1 وpyruvate kinase.',
+  '127':'الإنسولين يخفض سكر الدم بتخزينه، والجلوكاجون يرفعه بتحرير الجلوكوز من الكبد، وكل منهما يحفز إفراز الآخر.',
+ },
+ 'sections':[
+  {'h_ar':'نظرة عامة ومواد التكوين الجديد','h_en':'Overview and substrates','pages':[119,121],
+   'lead_ar':'تصنيع الجلوكوز من غير الكربوهيدرات.',
+   'ar':['أنسجة زي المخ وكريات الدم الحمراء ونخاع الكلى وعدسة وقرنية العين والخصيتين والعضلة أثناء المجهود محتاجة إمداد مستمر بالجلوكوز.',
+    'جلايكوجين الكبد مصدر أساسي بعد الأكل لكنه يكفي 10-18 ساعة فقط من غير كربوهيدرات.',
+    'في الصيام الطويل بيتصنع الجلوكوز من اللاكتات والبيروفات والجليسرول (من TAG) والأحماض الكيتونية الناتجة من الأحماض الأمينية المولدة للجلوكوز. العملية دي اسمها gluconeogenesis، وبتحتاج إنزيمات ميتوكوندرية وسيتوزولية.',
+    'الجليسرول: بيتحرر من تحلل الدهون الثلاثية في النسيج الدهني ويروح للكبد، يتفسفر بـ glycerol kinase ثم يتأكسد بـ glycerol phosphate DH إلى DHAP. الخلايا الدهنية مبتقدرش تفسفره لنقص glycerol kinase.',
+    'اللاكتات: بتتحرر من العضلة المجهدة ومن الخلايا اللي بلا ميتوكوندريا زي كريات الدم الحمراء. في دورة Cori الجلوكوز يتحول للاكتات في العضلة، يروح للكبد ويتحول جلوكوز ويرجع للدم.'],
+   'tip_ar':'الجليسرول بيدخل عند DHAP واللاكتات عند البيروفات.'},
+  {'h_ar':'التفاعلات الخاصة بالتكوين الجديد','h_en':'Unique reactions','pages':[121,125],
+   'lead_ar':'3 تفاعلات غير عكوسة بتتجاوز ببدائل.',
+   'ar':['سبعة تفاعلات من تحلل الجلوكوز عكوسة وبتستخدم في التكوين الجديد، لكن 3 تفاعلات غير عكوسة لازم تتجاوز ببدائل مناسبة للتخليق.',
+    'أ) مكوك الدايكربوكسيليك: (1) كربوكسلة البيروفات: البيروفات يدخل الميتوكوندريا ولا يدخل PDH، فيتكربكس بـ pyruvate carboxylase (بيوتين) إلى OAA. (2) نقل OAA للسيتوسول: مبيعدش الغشاء الداخلي مباشرة، فيتختزل لمالات بـ malate DH الميتوكوندري، ينتقل للسيتوسول ويتأكسد ثانية لـ OAA وبيتكون NADH يستخدم في اختزال 1,3-BPG. (3) نزع كربوكسيل OAA السيتوزولي وفسفرته لـ PEP بـ PEPCK، والتفاعل بيتحرك بتحلل GTP. ثم تفاعلات التحلل بالعكس لحد fructose 1,6-bisphosphate.',
+    'ب) إزالة الفوسفات من fructose 1,6-bisphosphate بـ fructose 1,6-bisphosphatase، فيتجاوز PFK-1 ويعطي F6P. ده موقع تنظيم مهم، ويتثبط بـ AMP.',
+    'ج) إزالة الفوسفات من glucose 6-phosphate بـ glucose 6-phosphatase، فيتجاوز الهكسوكيناز ويعطي جلوكوز حر.',
+    'من 11 تفاعل لتحويل البيروفات لجلوكوز حر، 7 بإنزيمات التحلل العكوسة، وغير العكوسة (hexokinase وPFK-1 وpyruvate kinase) بتتجاوز بـ glucose 6-phosphatase وfructose 1,6-bisphosphatase وpyruvate carboxylase/PEPCK.'],
+   'tip_ar':'بيوتين للكربوكسلة، وGTP لـ PEPCK.'},
+  {'h_ar':'تنظيم التكوين الجديد','h_en':'Regulation','pages':[126,127],
+   'lead_ar':'الجلوكاجون هو المنظم اللحظي.',
+   'ar':['التنظيم اللحظي بيحدده أساسا مستوى الجلوكاجون المنتشر وتوافر المواد الأولية. الجلوكاجون بتفرزه خلايا ألفا في جزر البنكرياس وبينشط التكوين الجديد.',
+    'الإنسولين يخفض سكر الدم بتخزين الجلوكوز في الكبد والعضلة والدهون، والجلوكاجون يرفعه بتحرير الجلوكوز من الكبد، وبيحفز كل منهما إفراز الآخر حسب الشكل.',
+    'Acetyl CoA ينشط pyruvate carboxylase، وAMP وfructose 2,6-bisphosphate يثبطوا FBPase-1.'],
+   'tip_ar':'جلوكاجون عالي = تكوين جديد للجلوكوز.'},
+ ],
+ 'quiz':[_mk(t) for t in _Q],
+}
