@@ -91,7 +91,7 @@ CHAPTER = {
    'exp_ar': 'مقاومة المضادات الحيوية وإنتاج السموم من أشهر صفات البلازميدات.',
    'wrong_ar': ['الرايبوسوم مش بلازميدي.', 'جينات الجدار أساسية على الكروموسوم.', '', 'مفيش غشاء نووي في البكتيريا.', 'مفيش ميتوكوندريا.'],
    'exp_en': 'Plasmids often carry resistance and virulence genes.'},
-  {'q': 'The bacterial ribosome is:', 'a': 2,
+  {'q': 'The bacterial ribosome is:', 'a': 1,
    'opts': ['80S formed of 40S and 60S subunits', '70S formed of 30S and 50S subunits', '60S formed of 30S and 30S subunits', '50S only', 'A single 70S subunit with no subunits'],
    'q_ar': 'الرايبوسوم البكتيري:',
    'exp_ar': '70S من وحدتين 30S و50S، عكس رايبوسوم حقيقية النواة 80S.',
