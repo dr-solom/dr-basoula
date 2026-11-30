@@ -30,7 +30,7 @@ Last push commit: see `git log --oneline -1` (anatomy ch8-9 + English tips for h
 | res | 11 | 37 | 160 | 15 | live |
 | anatomy | 9 | 40 | 155 | 135 | live (c1-c9 complete) |
 | pubh | 12 | 97 | 243 | 11 | live (complete) |
-| histol | 4 chapters | 35 | 91 | 20 | live (c1 microtechniques, c2 staining, c3 karyotype/banding, c4 cell cycle) |
+| histol | 5 chapters | 43 | 114 | 25 | live (c1 microtechniques, c2 staining, c3 karyotype/banding, c4 cell cycle, c5 skin/keratogenesis) |
 | micro, pharm, parasit, biochem | — | — | — | — | not started |
 
 Figure counts dropped after the dedupe change in build.py (same page image is no longer repeated in a later section of the same chapter).
@@ -50,7 +50,7 @@ Figure counts dropped after the dedupe change in build.py (same page image is no
 1. histol: c2 onwards. Module pattern is `src/histol.py` + `src/histol_cN.py` (auto-loads c1..c14).
    Chapter plan from the book's own lecture headings (PDF page starts):
    c1 microtechniques 5-11 (done) · c2 histological staining 16-24 (done) · c3 karyotype & banding 25-35 (done) ·
-   c4 cell cycle 42-47 (done) · c5 keratogenesis/epidermis 52-61 · c6 thermoregulation & sensation (skin) 62-72 ·
+   c4 cell cycle 42-47 (done) · c5 skin/keratogenesis 52-57 (done; p58-61 are its MCQ bank) · c6 thermoregulation & sensation (skin) 62-72 ·
    c7 protective membranes/epithelia 73-87 · c8 mononuclear phagocyte system 88-91 ·
    c9 cell membrane 100-113 · c10 membranous organelles 115-130 · c11 non-membranous organelles 131-144 ·
    c12 nucleus 145-158. Pages 36-40, 92-98 and 159-168 are pure MCQ/OSPE banks, not content chapters.
