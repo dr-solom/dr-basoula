@@ -260,6 +260,6 @@ CHAPTER = {
    'opts': ['Protozoa', 'Arthropods', 'Trematodes only', 'Cestodes only', 'All parasites equally'],
    'q_ar': 'الطور البالغ عادة هو الطور التشخيصي في:',
    'exp_ar': 'في المفصليات الطور البالغ هو الطور التشخيصي، وفي الديدان البيض غالباً، وفي الأوليات الكيس أو التروفوزويت.',
-   'wrong_ar': ['في الأوليات الكيس أو التروفوزويت.', '', 'في التريماتودا البيض غالباً.', 'في الشريطية البيض أو القطعة الجravid.', 'مش قاعدة عامة لكل الطفيليات.'], 'exp_en': 'In arthropods the adult stage is usually diagnostic.'},
+   'wrong_ar': ['في الأوليات الكيس أو التروفوزويت.', '', 'في التريماتودا البيض غالباً.', 'في الشريطية البيض أو القطعة الناضجة.', 'مش قاعدة عامة لكل الطفيليات.'], 'exp_en': 'In arthropods the adult stage is usually diagnostic.'},
  ],
 }
