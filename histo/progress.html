@@ -8,11 +8,11 @@
 <title>تقدمي · الطب في الجيب مع د/بسوله</title>
 <link rel="stylesheet" href="../assets/style.css">
 <style>
-  .p-row{display:flex;align-items:center;gap:10px;margin:8px 0}
+  .p-row{display:flex;align-items:center;gap:10px;margin:8px 0;text-decoration:none}
   .p-row .nm{flex:1;min-width:0}
-  .p-row .nm b{font-family:var(--font-head);font-size:16px;display:block}
+  .p-row .nm b{font-family:var(--font-head);font-size:16px;display:block;color:var(--ink)}
   .p-row .nm span{font-size:12px;color:var(--ink2)}
-  .p-bar{height:8px;border-radius:99px;background:var(--paper2);border:1px solid var(--line);overflow:hidden;margin-top:6px}
+  .p-bar{display:block;height:8px;border-radius:99px;background:var(--paper2);border:1px solid var(--line);overflow:hidden;margin-top:6px}
   .p-bar i{display:block;height:100%;background:var(--green);border-radius:99px}
   .p-box{background:var(--paper2);border:1.5px solid var(--line);border-radius:12px;padding:12px;margin:10px 0}
   .p-box textarea{width:100%;min-height:76px;border:1.5px solid var(--line);border-radius:9px;background:var(--paper);
@@ -37,24 +37,23 @@ const P = '../';
 const st = Store.load();
 
 const { books } = await (await fetch(P + 'data/books.json', { cache: 'no-cache' })).json();
-const metas = {};
-for (const b of books) {
-  try { metas[b.id] = await (await fetch(P + 'data/' + b.id + '.json', { cache: 'no-cache' })).json(); }
-  catch (e) { metas[b.id] = null; }
-}
+let idx = {};
+try { idx = await (await fetch(P + 'data/index.json', { cache: 'no-cache' })).json(); } catch (e) { idx = {}; }
 
-const ready = books.filter(b => metas[b.id]);
-const pcts = ready.map(b => Store.bookPct(metas[b.id]));
+const ready = books.filter(b => idx[b.id]);
+const pcts = ready.map(b => Store.bookPctMeta(b.id, idx[b.id].chapters));
 const overall = pcts.length ? Math.round(pcts.reduce((a, c) => a + c, 0) / pcts.length) : 0;
+
+const chPct = (bookId, c) => {
+  const rec = Store.ch(bookId, c.id);
+  const read = Math.min((rec.s || []).length / (c.nsec || 1), 1);
+  const quiz = c.nq ? (rec.q || 0) / 100 : 1;
+  return Math.round((read * 0.85 + quiz * 0.15) * 100);
+};
 
 let readSections = 0, totalSections = 0, examsDone = 0, bestSum = 0;
 ready.forEach(b => {
-  const m = metas[b.id];
-  m.chapters.forEach(c => {
-    totalSections += c.sections.length || 0;
-    const rec = Store.ch(b.id, c.id);
-    readSections += (rec.s || []).length;
-  });
+  idx[b.id].chapters.forEach(c => { totalSections += c.nsec || 0; readSections += (Store.ch(b.id, c.id).s || []).length; });
   const ex = (st.exams || {})[b.id] || {};
   Object.keys(ex).forEach(k => { examsDone += 1; bestSum += ex[k].best || 0; });
 });
@@ -84,7 +83,7 @@ $('#app').innerHTML = `
 
   <div class="sec-h"><h2>كود التقدم</h2><span class="rule"></span></div>
   <div class="p-box">
-    <p class="p-note">انسخ الكود ده واحفظه، أو الصقه في أي جهاز تاني عندك و اضغط «استرجاع».</p>
+    <p class="p-note">انسخ الكود ده واحفظه، أو الصقه في أي جهاز تاني عندك واضغط «استرجاع».</p>
     <textarea id="code" readonly>${esc(Store.exportCode())}</textarea>
     <div class="row">
       <button class="btn sm primary" id="copy">انسخ الكود</button>
@@ -98,18 +97,17 @@ $('#app').innerHTML = `
   </div>
 `;
 
-const { basoulaSVG } = await import(P + 'assets/basoula.js');
-$('#heroFig').innerHTML = basoulaSVG(84);
+$('#heroFig').innerHTML = (await import(P + 'assets/basoula.js')).basoulaSVG(84);
 
 $('#rows').innerHTML = books.map(b => {
-  const m = metas[b.id];
-  if (!m) {
-    return `<div class="p-row"><div class="nm"><b>${esc(b.title_ar)}</b><span>قيد الإعداد</span></div><span class="chip">قريب</span></div>`;
+  const im = idx[b.id];
+  if (!im) {
+    return `<div class="p-row"><span class="nm"><b>${esc(b.title_ar)}</b><span>قيد الإعداد</span></span><span class="chip">قريب</span></div>`;
   }
-  const pct = Store.bookPct(m);
-  const done = m.chapters.filter(c => Store.chapterPct(b.id, c) >= 100).length;
-  return `<a class="p-row" href="${b.id}/index.html" style="color:inherit">
-    <span class="nm"><b>${esc(b.title_ar)}</b><span>${done}/${m.chapters.length} أجزاء خلصتها · ${esc(b.title_en)}</span>
+  const pct = Store.bookPctMeta(b.id, im.chapters);
+  const done = im.chapters.filter(c => chPct(b.id, c) >= 100).length;
+  return `<a class="p-row" href="${b.id}/index.html">
+    <span class="nm"><b>${esc(b.title_ar)}</b><span>${done}/${im.chapters.length} أجزاء خلصتها · ${esc(b.title_en)}</span>
       <span class="p-bar"><i style="width:${pct}%;background:${b.color}"></i></span></span>
     ${pctRing(pct, 48, b.color)}
   </a>`;

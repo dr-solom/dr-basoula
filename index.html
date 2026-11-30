@@ -51,21 +51,19 @@ initSpeech();
 $('#heroFig').innerHTML = basoulaSVG(96);
 
 const { books } = await loadBooks();
-const metas = {};
-for (const b of books) {
-  try { metas[b.id] = await (await fetch(`data/${b.id}.json`, { cache: 'no-cache' })).json(); } catch (e) { metas[b.id] = null; }
-}
+let idx = {};
+try { idx = await (await fetch('data/index.json', { cache: 'no-cache' })).json(); } catch (e) { idx = {}; }
 
 $('#books').innerHTML = books.map(b => {
-  const m = metas[b.id];
-  const pct = m ? Store.bookPct(m) : 0;
-  const ready = !!m;
+  const im = idx[b.id];
+  const ready = !!im;
+  const pct = ready ? Store.bookPctMeta(b.id, im.chapters) : 0;
   return `<a class="book-card" href="${ready ? b.id + '/index.html' : '#'}" style="${ready ? '' : 'opacity:.55'}">
     <span class="spine" style="background:${b.color}"></span>
     <span class="bc-main">
       <h3>${b.title_ar}</h3>
       <span class="bc-sub">${b.title_en}</span>
-      <span class="bc-meta"><span class="chip">${b.tag}</span><span class="chip">${ready ? (m.chapters.length + ' أجزاء') : 'قيد الإعداد'}</span></span>
+      <span class="bc-meta"><span class="chip">${b.tag}</span><span class="chip">${ready ? (im.chapters.length + ' أجزاء') : 'قيد الإعداد'}</span></span>
     </span>
     ${ready ? pctRing(pct, 52, b.color) : '<span class="chip">قريب</span>'}
   </a>`;
@@ -74,7 +72,8 @@ $('#books').innerHTML = books.map(b => {
 const st = Store.load();
 if (st.last) {
   const b = books.find(x => x.id === st.last.book);
-  const m = b && metas[b.id];
+  let m = null;
+  if (b && idx[b.id]) { try { m = await (await fetch(`data/${b.id}.json`, { cache: 'no-cache' })).json(); } catch (e) { m = null; } }
   if (m) {
     const ch = m.chapters.find(c => c.id === st.last.ch);
     if (ch) $('#continueBox').innerHTML = `<a class="book-card" style="border-color:var(--green);background:#f2f9f4" href="${b.id}/chapter.html?c=${ch.id}">

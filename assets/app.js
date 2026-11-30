@@ -87,6 +87,16 @@ export const Store = {
     const quiz = chapter.quiz && chapter.quiz.length ? (c.q || 0) / 100 : 1;
     return Math.round((read * 0.85 + quiz * 0.15) * 100);
   },
+  bookPctMeta(bookId, chapters) {
+    if (!chapters || !chapters.length) return 0;
+    const sum = chapters.reduce((a, c) => {
+      const rec = this.ch(bookId, c.id);
+      const read = Math.min((rec.s || []).length / (c.nsec || 1), 1);
+      const quiz = c.nq ? (rec.q || 0) / 100 : 1;
+      return a + (read * 0.85 + quiz * 0.15) * 100;
+    }, 0);
+    return Math.round(sum / chapters.length);
+  },
   bookPct(book) {
     if (!book.chapters.length) return 0;
     const sum = book.chapters.reduce((a, c) => a + this.chapterPct(book.id, c), 0);
