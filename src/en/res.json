@@ -1,0 +1,113 @@
+{
+ "c1:0": {
+  "tip_en": "If a question asks for the first purpose of research, the answer is measuring the size, distribution and trends of the problem: measurement comes before anything else."
+ },
+ "c1:1": {
+  "tip_en": "If a question asks what to do with an odd result in a previous study, do not build on it straight away: rule out chance, bias and measurement problems first, then consider a plausible explanation."
+ },
+ "c1:2": {
+  "tip_en": "The avoid duplication criterion answers the question about a study that already asked the same thing: you do not have to drop it, but you must justify what is new, a different population, place, period or outcome."
+ },
+ "c2:0": {
+  "tip_en": "If a question asks what determines sample size, the answer is the primary aim and primary outcome, not the general aim."
+ },
+ "c2:1": {
+  "tip_en": "Exams like turning a weak aim into a precise one. The key is an action verb plus who, which variable, where and when."
+ },
+ "c2:2": {
+  "tip_en": "If the question asks what the N in FINER means, it is Novel: it adds knowledge or confirms, refutes or extends earlier evidence."
+ },
+ "c2:3": {
+  "tip_en": "If the question asks for the order of protocol components: field, topic, general aim, objectives, research question."
+ },
+ "c3:0": {
+  "tip_en": "If the question asks what separates a literature review from a literature search, a review appraises and synthesises while a search only locates and retrieves."
+ },
+ "c3:1": {
+  "tip_en": "For the best source of randomised trials the answer is Cochrane CENTRAL, and for drugs and devices it is Embase."
+ },
+ "c3:2": {
+  "tip_en": "If the question asks which operator widens a search, it is OR, because AND narrows."
+ },
+ "c4:0": {
+  "tip_en": "If the question says smoking and its relation to lung cancer, the independent variable is smoking, because it is the exposure, the presumed cause."
+ },
+ "c4:1": {
+  "tip_en": "Exams like blood group and education level. The first is nominal and the second ordinal, and that is the commonest mistake."
+ },
+ "c4:2": {
+  "tip_en": "If the question asks why temperature is interval and not ratio: its zero is arbitrary and does not mean no heat."
+ },
+ "c5:0": {
+  "tip_en": "The sampling frame is not the target population. It is the list the sample is actually drawn from, and an incomplete list gives a biased sample."
+ },
+ "c5:1": {
+  "tip_en": "If the question says every fifth case, it is systematic sampling; if it says random numbers from a list, it is simple random."
+ },
+ "c5:2": {
+  "tip_en": "The key difference: stratified sampling draws from every stratum, cluster sampling picks whole clusters and studies what is inside them."
+ },
+ "c5:3": {
+  "tip_en": "Any question describing choosing governorates, then departments, then records is multistage sampling."
+ },
+ "c5:4": {
+  "tip_en": "If the question asks which method suits a hard-to-reach group such as drug users, the answer is snowball sampling."
+ },
+ "c6:0": {
+  "tip_en": "If the question asks what determines the study design, the answer is the nature of the research question, the objectives and the resources."
+ },
+ "c6:1": {
+  "tip_en": "Any question about a new undescribed disease is answered by a case report, not a cross-sectional study."
+ },
+ "c6:2": {
+  "tip_en": "If the question asks why a case series cannot give prevalence, it is because it collects the cases that reached the service rather than counting the whole population."
+ },
+ "c6:3": {
+  "tip_en": "If the disease is rare choose case control, if you want to establish causation choose experimental, and if you want prevalence quickly choose cross-sectional."
+ },
+ "c7:0": {
+  "tip_en": "If the question describes measuring exposure and outcome at the same time while comparing two groups, that is an analytical cross-sectional study."
+ },
+ "c7:1": {
+  "tip_en": "If the question asks what rises for a chronic long-lasting disease, the answer is prevalence, because cases stay in the population."
+ },
+ "c7:2": {
+  "tip_en": "If a 2x2 table appears in the exam, the denominator is the total of the group row, not the total of the table."
+ },
+ "c8:0": {
+  "tip_en": "If the question describes an online questionnaire the participant fills in, it is self-administered; a face-to-face interview is interviewer-administered."
+ },
+ "c8:1": {
+  "tip_en": "Sensitive questions are hard in a face-to-face interview, which is why a self-administered questionnaire is chosen for them."
+ },
+ "c8:2": {
+  "tip_en": "A question like did your speaking and leadership skills improve is double-barrelled, and that is a wording fault."
+ },
+ "c9:0": {
+  "tip_en": "If the question asks the difference between a protocol and the final report, the key is proposed methods versus actual results."
+ },
+ "c9:1": {
+  "tip_en": "If the question asks the role of the conceptual framework, it shows the expected relations between concepts and variables."
+ },
+ "c9:2": {
+  "tip_en": "If the question asks what must be stated about sample size, it is the method and its assumptions: prevalence, confidence, power, precision and non-response."
+ },
+ "c9:3": {
+  "tip_en": "The protocol versus final report comparison repeats. Learn the table: purpose, methods, results, conclusion."
+ },
+ "c10:0": {
+  "tip_en": "If the question asks when ethics applies, the answer is throughout, from the question to publication, not one administrative step."
+ },
+ "c10:1": {
+  "tip_en": "If the question asks which principle covers distributing burdens and benefits, it is justice."
+ },
+ "c10:2": {
+  "tip_en": "The commonest question: fabrication is inventing data from nothing, falsification is manipulating data that exist."
+ },
+ "c11:0": {
+  "tip_en": "If the question asks the difference between a reference list and a bibliography: the list holds only what is cited, the bibliography holds every source."
+ },
+ "c11:1": {
+  "tip_en": "For the order of references in Vancouver style: by first appearance in the text, not alphabetically."
+ }
+}

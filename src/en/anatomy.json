@@ -1,0 +1,122 @@
+{
+ "c1:0": {
+  "tip_en": "The plane that divides the body into two exactly equal halves is the sagittal (median) plane."
+ },
+ "c1:1": {
+  "tip_en": "The elbow is nearer the root than the wrist, so the wrist is distal and the elbow proximal, even though both sit on the same limb."
+ },
+ "c1:2": {
+  "tip_en": "Dorsiflexion brings the top of the foot towards the shin; plantar flexion points the toes down, as when standing on tiptoe."
+ },
+ "c1:3": {
+  "tip_en": "In the anatomical position the palm is supinated and the radius and ulna are parallel, and that is the most common question."
+ },
+ "c2:0": {
+  "tip_en": "The thumb and the big toe have only two phalanges while every other digit has three. This question repeats."
+ },
+ "c2:1": {
+  "tip_en": "The epiphysis is covered by hyaline cartilage and the shaft by periosteum, and that difference is what gets asked."
+ },
+ "c3:0": {
+  "tip_en": "The joints between the vertebral bodies and the pubic symphysis are secondary cartilaginous, and their cartilage is fibrocartilage."
+ },
+ "c3:1": {
+  "tip_en": "A meniscus in the knee, a disc in the sternoclavicular joint, a labrum in the hip and shoulder. Do not mix them up."
+ },
+ "c3:2": {
+  "tip_en": "Joint stability is not shape alone: shape, ligaments, muscle tone and tendons, four factors."
+ },
+ "c4:0": {
+  "tip_en": "The only striated involuntary muscle is cardiac muscle. That is the most common question in the chapter."
+ },
+ "c4:1": {
+  "tip_en": "If a question asks for the fibre arrangement of deltoid, it is multipennate; biceps brachii is fusiform."
+ },
+ "c4:2": {
+  "tip_en": "Isometric contraction of a fixator: tension rises with no movement. That is what separates it from a prime mover."
+ },
+ "c5:0": {
+  "tip_en": "The cerebral cortex is grey matter (cell bodies) and the depth is white matter (fibres). A recurring question."
+ },
+ "c5:1": {
+  "tip_en": "There are 31 pairs of spinal nerves, 8 cervical and not 7 like the vertebrae. That is an exam trap."
+ },
+ "c5:2": {
+  "tip_en": "The dorsal root is sensory and the ventral root motor, and together they form a mixed nerve. The dorsal root ganglion holds the sensory cell bodies."
+ },
+ "c6:0": {
+  "tip_en": "If the question asks how many synovial joints the skull has, the answer is two: the temporomandibular and the atlanto-occipital. Every other skull joint is not synovial."
+ },
+ "c6:1": {
+  "tip_en": "The anterior fontanelle closes late (18 months) and the posterior one early (6 months). A classic anatomy exam question."
+ },
+ "c6:2": {
+  "tip_en": "The supraorbital foramen transmits the supraorbital nerve and the infraorbital foramen the infraorbital nerve. Check the name before you choose."
+ },
+ "c6:3": {
+  "tip_en": "The infratemporal fossa has no anatomical floor, and that gets asked often. Learn its seven contents as a list."
+ },
+ "c6:4": {
+  "tip_en": "The most repeated question: the jugular foramen transmits 9, 10 and 11, and the hypoglossal canal transmits 12. The foramen lacerum is closed by cartilage from below."
+ },
+ "c6:5": {
+  "tip_en": "The foramen rotundum is for the maxillary nerve and the ovale for the mandibular nerve. One letter separates them in the question, so read carefully."
+ },
+ "c6:6": {
+  "tip_en": "The sphenomandibular ligament runs from the spine of the sphenoid to the lingula, and the stylomandibular ligament from the styloid process to the angle of the mandible. Do not mix them."
+ },
+ "c7:0": {
+  "tip_en": "The lower border of the falx cerebri is free and lies above the corpus callosum, which is what lets the inferior sagittal sinus sit in it."
+ },
+ "c7:1": {
+  "tip_en": "The extradural space in the skull is potential and closed, but in the spinal cord it is real and holds fat and a venous plexus, which is what epidural anaesthesia uses."
+ },
+ "c7:2": {
+  "tip_en": "Lumbar puncture is done below L1 because there is no cord there, only the cauda equina. If asked for the best site: the lumbar cistern from L1 to S2."
+ },
+ "c7:3": {
+  "tip_en": "The inferior sagittal sinus runs only in the posterior two thirds of the free border of the falx, not its whole length. Arachnoid granulations are most numerous in the superior sagittal sinus."
+ },
+ "c7:4": {
+  "tip_en": "The abducent nerve (6) is the only nerve running inside the cavernous sinus rather than in its wall, so it is affected early in cavernous sinus thrombosis, a common question."
+ },
+ "c7:5": {
+  "tip_en": "Sigmoid sinus thrombosis follows middle ear and mastoid infection. Always link a sinus to what lies next to it."
+ },
+ "c8:0": {
+  "tip_en": "If the question asks which layer holds the small vessels and lets the scalp move, the answer is the loose areolar tissue, not the aponeurosis."
+ },
+ "c8:1": {
+  "tip_en": "If the question says a muscle compresses the cheek against the teeth and is pierced by the parotid duct, it is buccinator every time."
+ },
+ "c8:2": {
+  "tip_en": "Any question about sucking tears or dilating the lacrimal sac is answered by the lacrimal part, not the palpebral part."
+ },
+ "c8:3": {
+  "tip_en": "Temporalis is the only muscle that retracts the protruded mandible, so any question about retraction is answered by its posterior fibres."
+ },
+ "c8:4": {
+  "tip_en": "Masseter fibres run downwards and backwards, and that is what tells it apart from medial pterygoid in the figures."
+ },
+ "c8:5": {
+  "tip_en": "If the question asks which muscle pulls the head of the mandible forwards while opening the mouth, the answer is lateral pterygoid, not temporalis."
+ },
+ "c9:0": {
+  "tip_en": "Any question about which side the head turns: the face looks to the opposite side from the contracting muscle."
+ },
+ "c9:1": {
+  "tip_en": "If a question asks for the boundaries of the posterior triangle, its base is the middle third of the clavicle, not the whole clavicle."
+ },
+ "c9:2": {
+  "tip_en": "The anterior triangle is based on the lower border of the mandible and the posterior triangle on the clavicle. Any question about the base separates them."
+ },
+ "c9:3": {
+  "tip_en": "If the question asks which infrahyoid muscle is not supplied by ansa cervicalis, the answer is thyrohyoid every time."
+ },
+ "c9:4": {
+  "tip_en": "Digastric is the only muscle whose two bellies have different nerves, so any question about two bellies with two nerves means digastric."
+ },
+ "c9:5": {
+  "tip_en": "If the question asks for the triangle containing the last three cranial nerves, it is the carotid triangle, not the digastric one."
+ }
+}

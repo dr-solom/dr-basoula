@@ -1,0 +1,68 @@
+{
+ "c1:0": {
+  "tip_en": "If a question asks for the difference between a predisposing factor and a direct factor: the predisposing one only helps (like smoking), while the direct one causes the lesion itself."
+ },
+ "c1:1": {
+  "tip_en": "The request form is not routine: the differential diagnosis the clinician writes directs the pathologist to the right examination."
+ },
+ "c1:2": {
+  "tip_en": "Remember the difference: frozen section is fast and its decision is made during the operation, while the final report is more accurate and takes a day or more."
+ },
+ "c2:0": {
+  "tip_en": "Adaptation is not disease: the cell changes its shape or function to stay alive, as muscle hypertrophy does with training."
+ },
+ "c2:1": {
+  "tip_en": "If a question groups anaemia, hypoxia and ischaemia together, the shared answer is lack of oxygen as a physical cause."
+ },
+ "c2:2": {
+  "tip_en": "If the question asks for the first microscopic change in hypoxia, the answer is cell swelling (cloudy swelling)."
+ },
+ "c2:3": {
+  "tip_en": "If you see fine red granules with a normal nucleus, that is cloudy swelling, not necrosis."
+ },
+ "c3:0": {
+  "tip_en": "If a question asks how tissue dies in infarction: loss of blood supply, which means ischaemic necrosis."
+ },
+ "c3:1": {
+  "tip_en": "Release of lysosomal enzymes is what separates reversible from irreversible injury."
+ },
+ "c3:2": {
+  "tip_en": "The strongly eosinophilic cytoplasm in necrosis comes from denatured cytoplasmic proteins and increased eosin binding."
+ },
+ "c3:3": {
+  "tip_en": "If the question asks for the commonest type of necrosis, it is coagulative; if it asks about the brain, it is liquefactive, an important exception."
+ },
+ "c4:0": {
+  "tip_en": "The absence of inflammation around the dead cell is the clearest sign separating apoptosis from necrosis."
+ },
+ "c4:1": {
+  "tip_en": "Apoptosis also happens physiologically (like the endometrium during the cycle), while necrosis is always pathological."
+ },
+ "c5:0": {
+  "tip_en": "If the question says hyaline in the liver of an alcoholic, that is Mallory hyaline inside the cells."
+ },
+ "c5:1": {
+  "tip_en": "The commonest pathological calcification is dystrophic, and this question repeats."
+ },
+ "c5:2": {
+  "tip_en": "If the question is about a pigment that increases with age and wasting, the answer is lipofuscin."
+ },
+ "c5:3": {
+  "tip_en": "If a question asks for the most precise feature of amyloid, it is apple-green birefringence under polarised light after Congo red."
+ },
+ "c5:4": {
+  "tip_en": "If the question asks which is more damaging to organs, it is haemochromatosis, not haemosiderosis."
+ },
+ "c6:0": {
+  "tip_en": "If a question says benign tumour of glandular epithelium, the answer is adenoma, not papilloma."
+ },
+ "c6:1": {
+  "tip_en": "A naevus may be melanocytic or vascular; the word itself means any coloured skin lesion."
+ },
+ "c6:2": {
+  "tip_en": "The ulcer edge is rolled in in basal cell carcinoma and everted in squamous cell carcinoma."
+ },
+ "c6:3": {
+  "tip_en": "If a question asks for the most important prognostic factor in melanoma, it is depth of invasion, not tumour size."
+ }
+}

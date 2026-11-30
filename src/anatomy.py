@@ -1708,3 +1708,18 @@ BOOK = {
 },
  ],
 }
+
+
+# --- chapters 8 and 9 (muscles of scalp/face/mastication, triangles of the neck) ---
+import importlib.util as _ilu, os as _os
+
+
+def _load(fn):
+    _s = _ilu.spec_from_file_location('_x', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), fn))
+    _m = _ilu.module_from_spec(_s)
+    _s.loader.exec_module(_m)
+    return _m.CHAPTER
+
+
+for _fn in ('anatomy_c8.py', 'anatomy_c9.py'):
+    BOOK['chapters'].append(_load(_fn))
