@@ -6,7 +6,9 @@ Writes <book>_c<N>_s<M>_p<K>.txt (each < 4000 chars) plus a manifest.tsv.
 """
 import json, os, re, sys
 
-MAX = 3800
+MAX_AR = 1990
+MAX_EN = 2290
+MAX = MAX_AR
 
 def strip_tags(t):
     t = re.sub(r'<br\s*/?>', ' ', t)
@@ -73,6 +75,21 @@ def clean_en(t):
     t = re.sub(r'(\w)-\s+(\w)', r'\1\2', t)     # rejoin hyphenated line breaks
     t = t.replace('&nbsp;', ' ').replace('&amp;', 'and')
     t = re.sub(r'[\u0600-\u06FF]+', ' ', t)          # drop any Arabic
+    # symbols that a narrator cannot read
+    t = (t.replace('\u2192\u2193', ' decreases ').replace('\u2193\u2192', ' decreases ')
+          .replace('\u2192\u2191', ' increases ').replace('\u2191\u2192', ' increases ')
+          .replace('\u2193', ' decreases ').replace('\u2191', ' increases ')
+          .replace('\u2192', ' leads to ').replace('\u2265', ' greater than or equal to ')
+          .replace('\u2264', ' less than or equal to ').replace('\u00b1', ' plus or minus ')
+          .replace('\u00b5', 'micro').replace('%', ' percent ')
+          .replace('&', ' and ').replace('=', ' equals ').replace('\u00ae', ' '))
+    t = re.sub(r'\bN\.B\.?\)?', 'Note:', t)
+    t = re.sub(r'\be\.g\.', 'for example', t)
+    t = re.sub(r'\bi\.e\.', 'that is', t)
+    t = re.sub(r'\b\d+\s*Medical Biochemistry\s*\d+\.?', ' ', t)
+    t = re.sub(r'\bILOs?\b\.?', 'Learning objectives', t)
+    t = re.sub(r'\blon\b', 'Ion', t)
+    t = re.sub(r'\blodide\b', 'Iodide', t)
     t = re.sub(r'[•▪◆◂▸►▶✓✔✗✘←→↩️🔊📈🏠✚*_#|\\]', ' ', t)
     t = re.sub(r'\s*·\s*', ', ', t)
     t = re.sub(r'\(?\bpp?\.\s*\d+[\-–]?\d*\)?', ' ', t)   # page refs
@@ -129,7 +146,7 @@ def collect_en(sec):
     if tip: out.append(tip)
     return out
 
-def pack(blocks):
+def pack(blocks, MAX=MAX_AR):
     """Join blocks into parts under MAX chars, splitting long blocks by sentence."""
     parts, cur = [], ''
     def push(s):
@@ -165,7 +182,7 @@ def main():
     rows, total_chars, total_parts = [], 0, 0
     for ci, ch in enumerate(data['chapters'], 1):
         for si, sec in enumerate(ch['sections'], 1):
-            parts = pack(collect_en(sec) if EN else collect(sec))
+            parts = pack(collect_en(sec) if EN else collect(sec), MAX_EN if EN else MAX_AR)
             for pi, p in enumerate(parts, 1):
                 name = f'{book}_c{ci}_s{si}_p{pi}{suffix}.txt'
                 with open(os.path.join(outdir, name), 'w', encoding='utf-8') as f:
@@ -180,7 +197,7 @@ def main():
     # ~14 arabic chars per second of natural speech, 48 kbps mono = 6 KB/s
     est_min = total_chars / 14 / 60
     print(f'{book}{suffix}: {secs} sections -> {total_parts} files, {total_chars} chars, ~{est_min:.0f} min audio, ~{total_chars/14*6/1024:.1f} MB mp3')
-    big = [r for r in rows if r[4] > MAX]
+    big = [r for r in rows if r[4] > (MAX_EN if EN else MAX_AR)]
     if big: print('OVER LIMIT:', big)
 
 if __name__ == '__main__':
