@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('basoula.theme')||'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ea">
+<title>تقدمي · الطب في الجيب مع د/بسوله</title>
+<link rel="stylesheet" href="../assets/style.css?v=9">
+<style>
+  .p-row{display:flex;align-items:center;gap:10px;margin:8px 0;text-decoration:none}
+  .p-row .nm{flex:1;min-width:0}
+  .p-row .nm b{font-family:var(--font-head);font-size:16px;display:block;color:var(--ink)}
+  .p-row .nm span{font-size:12px;color:var(--ink2)}
+  .p-bar{display:block;height:8px;border-radius:99px;background:var(--paper2);border:1px solid var(--line);overflow:hidden;margin-top:6px}
+  .p-bar i{display:block;height:100%;background:var(--green);border-radius:99px}
+  .p-box{background:var(--paper2);border:1.5px solid var(--line);border-radius:12px;padding:12px;margin:10px 0}
+  .p-box textarea{width:100%;min-height:76px;border:1.5px solid var(--line);border-radius:9px;background:var(--paper);
+    color:var(--ink);font-family:var(--font-en);font-size:12px;padding:8px;direction:ltr;text-align:left;box-sizing:border-box}
+  .p-box .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .p-note{font-size:13px;color:var(--ink2);line-height:1.7;margin:0 0 8px}
+  .stat{display:flex;gap:10px;margin:10px 0}
+  .stat div{flex:1;background:var(--paper2);border:1.5px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+  .stat b{display:block;font-family:var(--font-head);font-size:22px;color:var(--navy)}
+  .stat span{font-size:11.5px;color:var(--ink2)}
+</style>
+</head>
+<body>
+<main class="wrap" id="app"><p class="mini-note">لحظة…</p></main>
+<script type="module">
+import { $, Store, mountTop, mountNav, toast, pctRing, esc } from '../assets/app.js?v=9';
+
+const T = (ar, en) => '<span class="ar-only">' + ar + '</span><span class="i18n">' + en + '</span>';
+const L = (ar, en) => document.body.classList.contains('lang-en') ? en : ar;
+mountTop({ title: 'تقدمي', sub: T('محفوظ على الجهاز ده', 'saved on this device') });
+mountNav('prog');
+
+const P = '../';
+const st = Store.load();
+
+const { books } = await (await fetch(P + 'data/books.json', { cache: 'no-cache' })).json();
+let idx = {};
+try { idx = await (await fetch(P + 'data/index.json', { cache: 'no-cache' })).json(); } catch (e) { idx = {}; }
+
+const ready = books.filter(b => idx[b.id]);
+const pcts = ready.map(b => Store.bookPctMeta(b.id, idx[b.id].chapters));
+const overall = pcts.length ? Math.round(pcts.reduce((a, c) => a + c, 0) / pcts.length) : 0;
+
+const chPct = (bookId, c) => {
+  const rec = Store.ch(bookId, c.id);
+  const read = Math.min((rec.s || []).length / (c.nsec || 1), 1);
+  const quiz = c.nq ? (rec.q || 0) / 100 : 1;
+  return Math.round((read * 0.85 + quiz * 0.15) * 100);
+};
+
+let readSections = 0, totalSections = 0, examsDone = 0, bestSum = 0;
+ready.forEach(b => {
+  idx[b.id].chapters.forEach(c => { totalSections += c.nsec || 0; readSections += (Store.ch(b.id, c.id).s || []).length; });
+  const ex = (st.exams || {})[b.id] || {};
+  Object.keys(ex).forEach(k => { examsDone += 1; bestSum += ex[k].best || 0; });
+});
+const avgExam = examsDone ? Math.round(bestSum / examsDone) : 0;
+const streak = (st.streak && st.streak.days) ? st.streak.days.length : 0;
+
+$('#app').innerHTML = `
+  <section class="hero" style="padding-bottom:6px">
+    <div class="hero-row">
+      <div class="bs-fig" id="heroFig"></div>
+      <div>
+        <h1 style="font-size:26px">${T('تقدّمك', 'Your progress')}<br>${T('يا دكتور', 'Doctor')}</h1>
+        <p>${T('كل حاجة هنا محفوظة على الجهاز ده بس، من غير حساب ولا إنترنت. لو غيّرت الموبايل انسخ الكود اللي تحت وحطه في الجهاز الجديد.', 'Everything here is saved on this device only, with no account and no internet. If you change phones, copy the code below into the new one.')}</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="stat">
+    <div><b>${overall}%</b><span>${T('إجمالي المنهج', 'Total syllabus')}</span></div>
+    <div><b>${readSections}/${totalSections}</b><span>${T('أجزاء مقروءة', 'Sections read')}</span></div>
+    <div><b>${avgExam}%</b><span>${T('متوسط الامتحانات', 'Exam average')}</span></div>
+    <div><b>${streak}</b><span>${T('يوم مذاكرة', 'Study days')}</span></div>
+  </div>
+
+  <div class="sec-h"><h2>${T('كتاب كتاب', 'Book by book')}</h2><span class="rule"></span></div>
+  <div id="rows"></div>
+
+  <div class="sec-h"><h2>${T('كود التقدم', 'Progress code')}</h2><span class="rule"></span></div>
+  <div class="p-box">
+    <p class="p-note">${T('انسخ الكود ده واحفظه، أو الصقه في أي جهاز تاني عندك واضغط «استرجاع».', 'Copy this code and keep it, or paste it on any other device and press “Restore”.')}</p>
+    <textarea id="code" readonly>${esc(Store.exportCode())}</textarea>
+    <div class="row">
+      <button class="btn sm primary" id="copy">${T('انسخ الكود', 'Copy code')}</button>
+      <button class="btn sm ghost" id="reset">${T('ابدأ من جديد', 'Start over')}</button>
+    </div>
+  </div>
+  <div class="p-box">
+    <p class="p-note">${T('عندك كود قديم؟ الصقه هنا.', 'Have an old code? Paste it here.')}</p>
+    <textarea id="inp" placeholder="BSL1-..."></textarea>
+    <div class="row"><button class="btn sm primary" id="restore">${T('استرجاع', 'Restore')}</button></div>
+  </div>
+`;
+
+$('#heroFig').innerHTML = (await import(P + 'assets/basoula.js?v=9')).basoulaSVG(84);
+
+$('#rows').innerHTML = books.map(b => {
+  const im = idx[b.id];
+  if (!im) {
+    return `<div class="p-row"><span class="nm"><b>${esc(b.title_ar)}</b><span>${T('قيد الإعداد', 'In preparation')}</span></span><span class="chip">${T('قريب', 'Soon')}</span></div>`;
+  }
+  const pct = Store.bookPctMeta(b.id, im.chapters);
+  const done = im.chapters.filter(c => chPct(b.id, c) >= 100).length;
+  return `<a class="p-row" href="${b.id}/index.html">
+    <span class="nm"><b>${esc(b.title_ar)}</b><span>${T(done + '/' + im.chapters.length + ' أجزاء خلصتها', done + '/' + im.chapters.length + ' parts finished')} · ${esc(b.title_en)}</span>
+      <span class="p-bar"><i style="width:${pct}%;background:${b.color}"></i></span></span>
+    ${pctRing(pct, 48, b.color)}
+  </a>`;
+}).join('');
+
+$('#copy').onclick = async () => {
+  const t = $('#code');
+  try { await navigator.clipboard.writeText(t.value); toast(L('الكود اتنسخ', 'Code copied')); }
+  catch (e) { t.select(); toast(L('اختار الكود وانسخه', 'Select the code and copy it')); }
+};
+$('#restore').onclick = () => {
+  const v = $('#inp').value.trim();
+  if (!v) return toast(L('الصق الكود الأول', 'Paste the code first'));
+  if (Store.importCode(v)) { toast(L('تمام، رجعنا تقدمك', 'Done, your progress is back')); setTimeout(() => location.reload(), 700); }
+  else toast(L('الكود مش مظبوط', 'That code is not valid'));
+};
+$('#reset').onclick = () => {
+  if (!confirm(L('متأكد؟ ده هيمسح كل التقدم على الجهاز ده.', 'Are you sure? This deletes all progress on this device.'))) return;
+  Store.reset(); toast(L('بدأنا من جديد', 'Starting over')); setTimeout(() => location.reload(), 600);
+};
+</script>
+</body>
+</html>
