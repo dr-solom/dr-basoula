@@ -42,6 +42,13 @@ Last push commit: see `git log --oneline -1` (anatomy ch8-9 + English tips for h
 - Scripts already sent: phys (40), histo (22), res (37), anatomy (40 Arabic / 42 English parts) as zips.
 - Pending: mp3 zips from main, then wire "اسمع الشرح" to play `audio/<book>_c<N>_s<M>_p<K>[_en].mp3` with play/pause, speed, progress bar, browser-voice fallback.
 
+## Next run — start here
+1. pubh (12 chapters). Chapter map in `work/pubh_map.md`; extracted text in `work/pubh.txt`.
+   Text for the other five books is already extracted: `work/{histol,micro,pharm,parasit,biochem}.txt`.
+2. Author `src/<book>.py` chapter by chapter (same shape as `src/res.py`), build, generate audio scripts,
+   add `src/en/<book>.json` tips, push, verify live.
+3. Book order: pubh → histol → micro → pharm → parasit → biochem.
+
 ## Open items
 - Six remaining books (content + Arabic/English audio scripts as each is built).
 - Mistakes page: English explanation not stored per mistake yet (only Arabic `exp`).
