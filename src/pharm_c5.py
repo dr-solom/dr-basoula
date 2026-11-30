@@ -254,7 +254,7 @@ CHAPTER = {
    'exp_ar': 'Vd × التركيز المطلوب (Css).',
    'wrong_ar': ['دي جرعة المداومة.', 'دي معدل التسريب.', '', 'مش المعادلة.', 'مش المعادلة.'],
    'exp_en': 'Loading dose = Vd x Css.'},
-  {'q': 'The maintenance dose is calculated as:', 'a': 2,
+  {'q': 'The maintenance dose is calculated as:', 'a': 1,
    'opts': ['Vd x Css', 'CL x Css x Tm', 'AUC x Vd', 'Kel x Vd', 'Css / Vd'],
    'q_ar': 'جرعة المداومة بتتحسب كـ:',
    'exp_ar': 'CL × Css × فاصل الجرعات (Tm).',
