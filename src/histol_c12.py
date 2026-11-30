@@ -260,7 +260,7 @@ CHAPTER = {
    'exp_ar': 'قاعدية شديدة = كروماتين مغاير متكثف = خلية غير نشطة نسبياً.',
    'wrong_ar': ['النشاط العالي نواته فاتحة.', 'الانقسام شكله مختلف.', '', 'الدهون في السيتوبلازم.', 'الموت مش لازم.'],
    'exp_en': 'Deep basophilia indicates condensed inactive chromatin.'},
-  {'q': 'Melanin is demonstrated in all of the following EXCEPT:', 'a': 2,
+  {'q': 'Melanin is demonstrated in all of the following EXCEPT:', 'a': 3,
    'opts': ['Skin', 'Pigment epithelium of the retina', 'Substantia nigra of the brain', 'Cardiac muscle of elderly people', 'Hair follicles'],
    'q_ar': 'الميلانين بيظهر في كل ما يلي ما عدا:',
    'exp_ar': 'الصبغة اللي بتتراكم في قلب كبار السن هي الليبوفيوسين مش الميلانين.',
