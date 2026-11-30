@@ -25,11 +25,15 @@ Last push commit: see `git log --oneline -1` (anatomy ch8-9 + English tips for h
 ## Content status
 | book | chapters | sections | questions | figures | notes |
 |---|---|---|---|---|---|
-| phys | 9 | 40 | 154 | 76 | live |
-| histo | 6 | 22 | 82 | 30 | live |
+| phys | 9 | 40 | 154 | 52 | live |
+| histo | 6 | 22 | 82 | 28 | live |
 | res | 11 | 37 | 160 | 15 | live |
-| anatomy | 9 | 40 | 155 | 155 | live (c1-c9 complete) |
-| pubh, histol, micro, pharm, parasit, biochem | — | — | — | — | not started |
+| anatomy | 9 | 40 | 155 | 135 | live (c1-c9 complete) |
+| pubh | 12 | 97 | 243 | 11 | live (complete) |
+| histol | 1 of 14 | 8 | 23 | 5 | live (c1 microtechniques) |
+| micro, pharm, parasit, biochem | — | — | — | — | not started |
+
+Figure counts dropped after the dedupe change in build.py (same page image is no longer repeated in a later section of the same chapter).
 
 ## English mode
 - Chapter pages: `.ar-only` / `.en-only` / `.i18n` spans; `?lang=en` forces English; body class `lang-en`.
@@ -43,11 +47,18 @@ Last push commit: see `git log --oneline -1` (anatomy ch8-9 + English tips for h
 - Pending: mp3 zips from main, then wire "اسمع الشرح" to play `audio/<book>_c<N>_s<M>_p<K>[_en].mp3` with play/pause, speed, progress bar, browser-voice fallback.
 
 ## Next run — start here
-1. pubh (12 chapters). Chapter map in `work/pubh_map.md`; extracted text in `work/pubh.txt`.
-   Text for the other five books is already extracted: `work/{histol,micro,pharm,parasit,biochem}.txt`.
-2. Author `src/<book>.py` chapter by chapter (same shape as `src/res.py`), build, generate audio scripts,
-   add `src/en/<book>.json` tips, push, verify live.
-3. Book order: pubh → histol → micro → pharm → parasit → biochem.
+1. histol: c2 onwards. Module pattern is `src/histol.py` + `src/histol_cN.py` (auto-loads c1..c14).
+   Chapter plan from the book's own lecture headings (PDF page starts):
+   c1 microtechniques 5-11 (done) · c2 histological staining 16-24 · c3 karyotype & banding 25-35 ·
+   c4 musculoskeletal MCQs 36-40 · c5 cell cycle 42-51 · c6 keratogenesis/epidermis 52-61 ·
+   c7 thermoregulation & sensation (skin) 62-72 · c8 protective membranes/epithelia 73-87 ·
+   c9 mononuclear phagocyte system 88-91 · c10 mixed MCQ bank 92-98 · c11 cell membrane 100-113 ·
+   c12 membranous organelles 115-130 · c13 non-membranous organelles 131-144 · c14 nucleus 145-158.
+   Reference text: `work/histol.txt` (`===== pNN =====` markers = PDF pages). MCQ banks at 159-168 need no chapter.
+2. Then micro, pharm, parasit, biochem in that order (parent's order), pushing and verifying per chapter.
+3. build.py now dedupes repeated English paragraphs per chapter and duplicate page figures; keep it that way.
+4. Still to do after content: English tips for pubh/histol (`src/en/pubh.json`, `src/en/histol.json`),
+   audio scripts per book (`tools/audio_script.py`), mp3 wiring when main sends the files.
 
 ## Open items
 - Six remaining books (content + Arabic/English audio scripts as each is built).
