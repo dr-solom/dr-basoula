@@ -50,4 +50,4 @@ export const basoulaSVG = (size = 96, mood = 'happy') => `
 </svg>`;
 
 export const basoulaBubble = (text, size = 44) => `
-<div class="tip"><div class="bs-avatar">${basoulaSVG(size)}</div><div class="tip-txt"><b>د/بسوله:</b> ${text}</div></div>`;
+<div class="tip"><div class="bs-avatar">${basoulaSVG(size)}</div><div class="tip-txt"><b><span class="ar-only">د/بسوله:</span><span class="i18n">Dr. Basoula:</span></b> ${text}</div></div>`;

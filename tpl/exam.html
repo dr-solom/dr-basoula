@@ -35,12 +35,13 @@ import { basoulaSVG } from '../assets/basoula.js?v=__V__';
 
 const BOOK = '__BOOK__', TITLE = '__TITLE__';
 const c = qp('c'), s = +(qp('s') || 1), e = qp('e'), m = qp('m');
-mountTop({ back: true, title: 'امتحان', sub: TITLE });
+mountTop({ back: true, title: T('امتحان', 'Exam'), sub: TITLE });
 mountNav('home');
 initSpeech();
 
 const meta = await (await fetch('./data.json', { cache: 'no-cache' })).json();
 const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
+const T = (ar, en) => '<span class="ar-only">' + ar + '</span><span class="i18n">' + en + '</span>';
 const ICO_OK = '<svg viewBox="0 0 24 24" width="15" height="15" style="vertical-align:-2px" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const ICO_BAD = '<svg viewBox="0 0 24 24" width="15" height="15" style="vertical-align:-2px" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" fill="none" stroke="#b42318" stroke-width="3.2" stroke-linecap="round"/></svg>';
 let title = '', qs = [], key = '', backHref = 'index.html', chapterId = '';
@@ -68,14 +69,14 @@ if (m) {
   qs = shuffle(bank, 7).slice(0, L);
   title = 'الامتحان الشامل · ' + TITLE;
   key = 'final'; chapterId = 'final'; backHref = 'index.html';
-  if (!bank.length) { $('#app').innerHTML = '<div class="empty">الامتحان الشامل بيتضاف قريب.</div>'; throw new Error('empty'); }
+  if (!bank.length) { $('#app').innerHTML = '<div class="empty">' + T('الامتحان الشامل بيتضاف قريب.', 'The full-book exam is coming soon.') + '</div>'; throw new Error('empty'); }
 } else if (e) {
   const ex = (meta.exams || []).find(x => x.id === e);
-  if (!ex) { $('#app').innerHTML = '<div class="empty">الامتحان مش موجود.</div>'; throw new Error('x'); }
+  if (!ex) { $('#app').innerHTML = '<div class="empty">' + T('الامتحان مش موجود.', 'That exam does not exist.') + '</div>'; throw new Error('x'); }
   title = ex.title_ar; qs = ex.qs; key = ex.id; backHref = 'index.html';
 } else {
   const ch = meta.chapters.find(x => x.id === c);
-  if (!ch) { $('#app').innerHTML = '<div class="empty">الجزء مش موجود.</div>'; throw new Error('x'); }
+  if (!ch) { $('#app').innerHTML = '<div class="empty">' + T('الجزء مش موجود.', 'That part does not exist.') + '</div>'; throw new Error('x'); }
   chapterId = ch.id;
   const bank = ch.quiz || [];
   // each set starts at a rotating offset; a set never repeats a question inside itself
@@ -83,7 +84,7 @@ if (m) {
   title = ch.title_ar + ' · امتحان القسم';
   qs = bank.slice(0, L); key = 'quiz-' + ch.id;
   backHref = 'chapter.html?c=' + ch.id;
-  if (!bank.length) { $('#app').innerHTML = '<div class="empty">الامتحانات بتتضاف قريب.</div>'; throw new Error('empty'); }
+  if (!bank.length) { $('#app').innerHTML = '<div class="empty">' + T('الامتحانات بتتضاف قريب.', 'Exams are coming soon.') + '</div>'; throw new Error('empty'); }
 }
 
 // shuffle questions and options for this attempt
@@ -107,14 +108,14 @@ function renderQ() {
   locked = false;
   const q = qs[i];
   $('#app').innerHTML = `<div class="q-wrap">
-    <div class="q-meta"><span>${title}</span><span>السؤال ${i + 1} من ${qs.length}</span></div>
+    <div class="q-meta"><span>${title}</span><span>${T('السؤال ' + (i + 1) + ' من ' + qs.length, 'Question ' + (i + 1) + ' of ' + qs.length)}</span></div>
     <div class="q-bar"><i style="width:${(i / qs.length) * 100}%"></i></div>
     <p class="q-stem">${q.q}</p>
     ${q.q_ar ? `<button class="btn sm" id="qar" style="margin:2px 0 6px">عربي</button>
     <p class="q-stem ar" id="qarBox" dir="rtl" style="display:none;font-family:var(--font-ar)">${q.q_ar}</p>` : ''}
     <div id="opts">${q.opts.map((o, k) => `<button class="opt" data-k="${k}"><span class="k">${letters[k]}</span><span>${o}</span></button>`).join('')}</div>
     <div id="exp"></div>
-    <div class="q-foot"><button class="btn primary" id="next" disabled>${i === qs.length - 1 ? 'شوف النتيجة' : 'السؤال اللي بعده'} ←</button></div>
+    <div class="q-foot"><button class="btn primary" id="next" disabled>${i === qs.length - 1 ? T('شوف النتيجة', 'See result') : T('السؤال اللي بعده', 'Next question')} ←</button></div>
   </div>`;
   $('#next').onclick = () => {
     if (i < qs.length - 1) { i++; renderQ(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
@@ -146,7 +147,7 @@ function pick(k, q) {
     return `<div class="ex-row ${good ? 'ok' : 'bad'}"><span class="k">${letters[k]}</span><span>${why}</span></div>`;
   }).join('');
   $('#exp').innerHTML = `<div class="exp ${right ? 'ok' : 'bad'}">
-    <b>${right ? ICO_OK + ' صح' : ICO_BAD + ' غلط — الصح: <span dir="ltr">' + letters[q.a] + '</span>'}</b>
+    <b>${right ? ICO_OK + ' ' + T('صح', 'Correct') : ICO_BAD + ' ' + T('غلط — الصح:', 'Wrong. Correct answer:') + ' <span dir="ltr">' + letters[q.a] + '</span>'}</b>
     ${q.page ? ` <span style="color:#8a8172">(الكتاب ص ${q.page})</span>` : ''}
     ${q.exp_en ? `<button class="btn sm" id="exen" style="margin:4px 0">EN</button><div id="exenBox" dir="ltr" style="display:none;font-family:var(--font-en);font-size:12px;text-align:left">${q.exp_en}</div>` : ''}
     <div class="ex-rows">${rows}</div></div>`;
@@ -166,33 +167,33 @@ function finish() {
   const score = answers.reduce((a, k, idx) => a + (k === qs[idx].a ? 1 : 0), 0);
   const pct = (score / qs.length) * 100;
   Store.setExam(BOOK, key, pct, qs.length);
-  const mood = pct >= 80 ? 'ممتاز' : pct >= 60 ? 'كويس' : 'محتاج مراجعة';
+  const mood = pct >= 80 ? T('ممتاز', 'Excellent') : pct >= 60 ? T('كويس', 'Good') : T('محتاج مراجعة', 'Needs revision');
   $('#app').innerHTML = `<section class="hero" style="text-align:center">
       <div class="bs-fig" style="width:96px;margin:0 auto 6px">${basoulaSVG(96, pct >= 60 ? 'happy' : 'oops')}</div>
       <div style="font-family:var(--font-head);font-size:52px;line-height:1">${Math.round(pct)}%</div>
-      <p style="margin:2px 0 0">${score} من ${qs.length} صح — ${mood}</p>
+      <p style="margin:2px 0 0">${T(score + ' من ' + qs.length + ' صح', score + ' of ' + qs.length + ' correct')} — ${mood}</p>
       <p class="mini-note" style="margin-top:6px">النتيجة اتحفظت.${score < qs.length ? ' والأسئلة الغلط اتسجلت في «خد بالك يا دكتور».' : ''}</p>
     </section>
-    <div class="sec-h"><h2>المراجعة</h2><span class="rule"></span></div>
+    <div class="sec-h"><h2>${T('المراجعة', 'Review')}</h2><span class="rule"></span></div>
     <div class="review">${qs.map((q, idx) => {
       const ok = answers[idx] === q.a;
       return `<div class="rv ${ok ? 'ok' : 'bad'}">
         <div class="q">${idx + 1}. ${q.q}</div>
-        <div class="a">${ok ? ICO_OK : ICO_BAD} إجابتك: <b>${letters[answers[idx]] ?? '—'}</b> · الصح: <b>${letters[q.a]}</b></div>
+        <div class="a">${ok ? ICO_OK : ICO_BAD} ${T('إجابتك:', 'Your answer:')} <b>${letters[answers[idx]] ?? '—'}</b> · ${T('الصح:', 'Correct:')} <b>${letters[q.a]}</b></div>
         <div class="a">${q.exp_ar || ''}</div>
         ${(q.wrong || []).map((w, k) => k === q.a || !w ? '' : `<div class="a" style="color:#8a5a52">${letters[k]}: ${w}</div>`).join('')}
       </div>`;
     }).join('')}</div>
     <div class="secnav">
-      <button class="btn primary" id="again">أعد الامتحان</button>
-      <a class="btn" href="${backHref}">رجوع</a>
-      <a class="btn yellow" href="mistakes.html">خد بالك يا دكتور</a>
+      <button class="btn primary" id="again">${T('أعد الامتحان', 'Retake exam')}</button>
+      <a class="btn" href="${backHref}">${T('رجوع', 'Back')}</a>
+      <a class="btn yellow" href="mistakes.html">${T('خد بالك يا دكتور', 'Mistakes log')}</a>
     </div>`;
   $('#again').onclick = () => { i = 0; answers = []; renderQ(); window.scrollTo(0, 0); };
   window.scrollTo(0, 0);
 }
 
-if (!qs.length) $('#app').innerHTML = '<div class="empty">مفيش أسئلة كفاية في الامتحان ده لسه.</div>';
+if (!qs.length) $('#app').innerHTML = '<div class="empty">' + T('مفيش أسئلة كفاية في الامتحان ده لسه.', 'There are not enough questions in this exam yet.') + '</div>';
 else renderQ();
 </script>
 </body>

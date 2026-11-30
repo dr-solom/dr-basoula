@@ -171,8 +171,8 @@ export function mountNav(active) {
   const n = document.createElement('nav');
   n.className = 'nav';
   n.innerHTML = '<div class="nav-in">' +
-    '<a href="index.html" class="' + (active === 'home' ? 'on' : '') + '"><span class="ic">🏠</span>الرئيسية</a>' +
-    '<a href="progress.html" class="' + (active === 'prog' ? 'on' : '') + '"><span class="ic">📈</span>تقدمي</a>' +
+    '<a href="index.html" class="' + (active === 'home' ? 'on' : '') + '"><span class="ic">🏠</span><span class="ar-only">الرئيسية</span><span class="i18n">Home</span></a>' +
+    '<a href="progress.html" class="' + (active === 'prog' ? 'on' : '') + '"><span class="ic">📈</span><span class="ar-only">تقدمي</span><span class="i18n">Progress</span></a>' +
   '</div>';
   document.body.appendChild(n);
 }

@@ -484,6 +484,11 @@ body.lang-en .en-only ul{padding-inline-start:20px;text-align:left}
 body.lang-en .en-only li{font-family:var(--font-en);text-align:left}
 .en{unicode-bidi:isolate}
 
+.ar-only{display:inline}
+body.lang-en .ar-only{display:none}
 .i18n{display:none}
+body.lang-en .i18n.blk{display:block}
 body.lang-en .i18n{display:inline;direction:ltr;unicode-bidi:isolate}
 body.lang-en .chip,body.lang-en .toc a{direction:ltr}
+body.lang-en .tip{direction:ltr;text-align:left}
+body.lang-en .tip .tip-txt{text-align:left}

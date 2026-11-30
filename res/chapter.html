@@ -37,12 +37,13 @@
 <body>
 <main class="wrap" id="app"><p class="mini-note">لحظة…</p></main>
 <script type="module">
-import { $, $$, qp, Store, mountTop, mountNav, toast, zoomable, speak, initSpeech } from '../assets/app.js?v=6';
-import { basoulaBubble } from '../assets/basoula.js?v=6';
+import { $, $$, qp, Store, mountTop, mountNav, toast, zoomable, speak, initSpeech } from '../assets/app.js?v=7';
+import { basoulaBubble } from '../assets/basoula.js?v=7';
 
 const BOOK = 'res', TITLE = 'مقدمة في البحث العلمي';
 const c = qp('c');
-mountTop({ back: true, title: 'الشرح', sub: TITLE });
+const L = (ar, en) => document.body.classList.contains('lang-en') ? en : ar;
+mountTop({ back: true, title: '<span class="ar-only">الشرح</span><span class="i18n">Explanation</span>', sub: TITLE });
 mountNav('home');
 initSpeech();
 
@@ -157,12 +158,12 @@ $$('[data-say]').forEach(btn => btn.addEventListener('click', () => {
   if (Store.lang() === 'en') {
     const txt = [s.lead_en || '', ...((s.en_blocks || []).map(b => b.ul ? b.ul.join('. ') : b.p))].filter(Boolean).join('. ');
     speak(txt || (s.h_en || ''), 'en-US');
-    toast('Reading the explanation… (needs an English voice on this device)');
+    toast(L('بيقرا الشرح بالإنجليزي… (محتاج صوت إنجليزي على الجهاز)', 'Reading the explanation… (needs an English voice on this device)'));
     return;
   }
   const txt = s.lead_ar + ' ' + (s.ar || []).map(x => typeof x === 'string' ? x : (x.ul ? x.ul.join('. ') : (x.h || x.key || ''))).join(' ');
   speak(txt, 'ar-EG');
-  toast('بيقرا الشرح… (لو مفيش صوت عربي على الجهاز مش هيشتغل)');
+  toast(L('بيقرا الشرح… (لو مفيش صوت عربي على الجهاز مش هيشتغل)', 'Reading the explanation…'));
 }));
 
 zoomable();
