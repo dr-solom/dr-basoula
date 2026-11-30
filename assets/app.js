@@ -177,21 +177,98 @@ export function mountNav(active) {
   document.body.appendChild(n);
 }
 
-/* ---------- speech (device TTS) ---------- */
+/* ---------- speech (device TTS, chunked for long Arabic text) ---------- */
 let voices = [];
 export function initSpeech() {
   if (!('speechSynthesis' in window)) return;
   const pick = () => { voices = speechSynthesis.getVoices(); };
   pick(); speechSynthesis.onvoiceschanged = pick;
 }
+
+function pickVoice(lang) {
+  const want = (lang || 'ar-EG').toLowerCase();
+  const base = want.slice(0, 2);
+  const all = voices.length ? voices : (window.speechSynthesis ? speechSynthesis.getVoices() : []);
+  const score = v => {
+    const l = (v.lang || '').toLowerCase().replace('_', '-');
+    let n = 0;
+    if (l === want) n += 100;
+    else if (l.startsWith(base)) n += 60;
+    else return -1;
+    if (/^ar-(eg|sa|ae|eg)/.test(l)) n += 10;
+    if (v.localService) n += 5;
+    if (/natural|neural|premium|enhanced/i.test(v.name || '')) n += 20;
+    return n;
+  };
+  return all.map(v => [score(v), v]).filter(x => x[0] > 0).sort((a, b) => b[0] - a[0]).map(x => x[1])[0] || null;
+}
+
+function cleanForSpeech(text, lang) {
+  let t = String(text || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/[\u2022\u25aa\u2756\u27a2\u25a0\u25cf]/g, '، ')
+    .replace(/[«»"“”()\[\]{}]/g, ' ')
+    .replace(/[▸▾►▶✓✔✗✘←→↩️🔊📈🏠✚]/g, ' ')
+    .replace(/\s*[·•|/\\]\s*/g, '، ')
+    .replace(/([a-zA-Z])\1{2,}/g, '$1');
+  if ((lang || '').startsWith('ar')) t = t.replace(/[A-Za-z][A-Za-z0-9.\-']{2,}/g, ' ');
+  else t = t.replace(/[\u0600-\u06FF]+/g, ' ');
+  t = t.replace(/\s*([،,;:])\s*/g, '$1 ').replace(/\s+/g, ' ').trim();
+  return t;
+}
+
+function chunkForSpeech(text, max = 170) {
+  const parts = text.split(/(?<=[.!?؟،;:])\s+/);
+  const out = [];
+  let cur = '';
+  for (const p of parts) {
+    if (!p) continue;
+    if ((cur + ' ' + p).trim().length > max && cur) { out.push(cur.trim()); cur = p; }
+    else cur = (cur ? cur + ' ' : '') + p;
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out.filter(x => x.length > 1);
+}
+
+export function stopSpeech() {
+  if ('speechSynthesis' in window) { try { speechSynthesis.cancel(); } catch (e) {} }
+}
+
 export function speak(text, lang = 'ar-EG') {
   if (!('speechSynthesis' in window)) { toast('المتصفح ده مش بيدعم القراءة الصوتية'); return; }
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text.replace(/<[^>]+>/g, ' ').slice(0, 700));
-  const v = voices.find(v => v.lang && v.lang.toLowerCase().startsWith(lang.slice(0, 2)));
-  if (v) u.voice = v;
-  u.lang = lang; u.rate = .95;
-  speechSynthesis.speak(u);
+  stopSpeech();
+  const v = pickVoice(lang);
+  const clean = cleanForSpeech(text, lang);
+  const chunks = chunkForSpeech(clean);
+  if (!chunks.length) { toast('مفيش نص يتقري هنا'); return; }
+  const isAr = (lang || '').startsWith('ar');
+  if (isAr && !v) { toast('جهازك مفيش فيه صوت عربي. نزّل صوت عربي من إعدادات الجهاز وجرب تاني'); return; }
+  if (!isAr && !v) { toast('No English voice found on this device'); return; }
+
+  // Chrome on Android stops a long utterance after ~15s; short chunks + a resume keep-alive fix that.
+  let i = 0;
+  const next = () => {
+    if (i >= chunks.length) return;
+    const u = new SpeechSynthesisUtterance(chunks[i++]);
+    if (v) u.voice = v;
+    u.lang = v ? v.lang : lang;
+    u.rate = isAr ? 0.98 : 1.0;
+    u.pitch = 1;
+    u.onend = () => setTimeout(next, 60);
+    u.onerror = () => setTimeout(next, 60);
+    try { speechSynthesis.speak(u); } catch (e) { /* ignore */ }
+    if (i === 1) {
+      // keep-alive: nudge the engine so Chrome doesn't cut the queue
+      clearInterval(window.__bsTtsKeep);
+      window.__bsTtsKeep = setInterval(() => {
+        try {
+          if (speechSynthesis.speaking && speechSynthesis.paused) speechSynthesis.resume();
+          if (!speechSynthesis.speaking) clearInterval(window.__bsTtsKeep);
+        } catch (e) { clearInterval(window.__bsTtsKeep); }
+      }, 5000);
+    }
+  };
+  next();
 }
 
 export function pctRing(pct, size = 52, color = 'var(--green)') {
