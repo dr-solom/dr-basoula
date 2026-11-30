@@ -68,6 +68,11 @@ def build(book):
     for f in FIGMAN.get(book, []):
         figs_by_page.setdefault(f['page'], []).append(f)
 
+    # English translations of authored Arabic blocks: src/en/<book>.json keyed "chapterId:sectionIndex"
+    ENX = {}
+    for ef in sorted(glob.glob(f'{ROOT}/src/en/{book}*.json')):
+        ENX.update(json.load(open(ef, encoding='utf-8')))
+
     chapters = []
     for ci, ch in enumerate(CH['chapters'], 1):
         secs = []
@@ -95,8 +100,12 @@ def build(book):
                 for f in figs_by_page.get(p, []):
                     figs.append({'src': f['file'], 'page': p,
                                  'cap_ar': caps.get(str(p)) or ch.get('figcaps', {}).get(str(p)) or f'رسمة من الكتاب (ص {p})'})
+            _x = ENX.get(f"{ch.get('id', f'c{ci}')}:{si-1}", {})
             secs.append({
-                'h_ar': sec['h_ar'], 'h_en': sec.get('h_en', ''),
+                'h_ar': sec['h_ar'], 'h_en': _x.get('h_en') or sec.get('h_en', ''),
+                'lead_en': _x.get('lead_en', ''),
+                'tip_en': _x.get('tip_en', ''),
+                'key_en': _x.get('key_en', ''),
                 'lead_ar': sec.get('lead_ar', ''),
                 'ar': sec.get('ar', []),
                 'en': en,

@@ -127,7 +127,6 @@ $('#sections').innerHTML = ch.sections.map((s, i) => {
       ${s.key_ar ? `<div class="key">${s.key_ar}</div>` : ''}
       ${figs}
       ${s.tip_ar ? basoulaBubble(s.tip_ar) : ''}
-      <div class="speak"><button class="speak-btn" data-say="${i}">🔊 اسمع الشرح</button></div>
     </div>
     <div class="en-only en-body">
       ${enLead ? `<div class="lead">${enLead}</div>` : ''}
@@ -136,6 +135,7 @@ $('#sections').innerHTML = ch.sections.map((s, i) => {
       ${enFigs}
       ${s.tip_en ? basoulaBubble(s.tip_en) : ''}
     </div>
+    <div class="speak"><button class="speak-btn" data-say="${i}"><span class="ar-only">🔊 اسمع الشرح</span><span class="i18n">🔊 Listen to the explanation</span></button></div>
     <div class="done-row">
       <span class="lbl"><span class="ar-only">${done ? 'خلصت الجزء ده ✓' : 'علّم لما تخلص الجزء ده'}</span><span class="i18n">${done ? 'Done with this section ✓' : 'Mark as done when you finish'}</span></span>
       <label class="switch"><input type="checkbox" data-done="${i}" ${done ? 'checked' : ''}><i></i></label>
@@ -154,6 +154,12 @@ $$('[data-done]').forEach(inp => inp.addEventListener('change', e => {
 
 $$('[data-say]').forEach(btn => btn.addEventListener('click', () => {
   const s = ch.sections[+btn.dataset.say];
+  if (Store.lang() === 'en') {
+    const txt = [s.lead_en || '', ...((s.en_blocks || []).map(b => b.ul ? b.ul.join('. ') : b.p))].filter(Boolean).join('. ');
+    speak(txt || (s.h_en || ''), 'en-US');
+    toast('Reading the explanation… (needs an English voice on this device)');
+    return;
+  }
   const txt = s.lead_ar + ' ' + (s.ar || []).map(x => typeof x === 'string' ? x : (x.ul ? x.ul.join('. ') : (x.h || x.key || ''))).join(' ');
   speak(txt, 'ar-EG');
   toast('بيقرا الشرح… (لو مفيش صوت عربي على الجهاز مش هيشتغل)');
