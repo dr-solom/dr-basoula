@@ -8,6 +8,8 @@ for b in books:
     p = f"{ROOT}/data/{b['id']}.json"
     if not os.path.exists(p):
         continue
+    if os.path.exists(f'{ROOT}/.hide_' + b['id']):
+        continue
     d = json.load(open(p, encoding='utf-8'))
     out[b['id']] = {
         'chapters': [{'id': c['id'], 'nsec': len(c.get('sections') or []),
