@@ -215,7 +215,7 @@ CHAPTER = {
    'exp_ar': 'أكثر قدرة، وده مش معناه أكثر فعالية؛ الفعالية بتُقاس بـEmax.',
    'wrong_ar': ['الفعالية من Emax.', '', 'العكس.', 'السمية مش من ED50.', 'الناهض الجزئي صفة تانية.'],
    'exp_en': 'Lower ED50 means more potent.'},
-  {'q': 'A competitive antagonist causes:', 'a': 2,
+  {'q': 'A competitive antagonist causes:', 'a': 0,
    'opts': ['A parallel shift of the dose-response curve to the right with the same Emax', 'A non-parallel shift to the right with decreased Emax', 'A shift to the left', 'No change in the curve', 'An increase in Emax'],
    'q_ar': 'المضاد التنافسي بيسبب:',
    'exp_ar': 'إزاحة موازية لليمين بنفس Emax (نفس الفعالية، قدرة أقل)، ويمكن إزاحته بزيادة الناهض.',
