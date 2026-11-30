@@ -282,7 +282,7 @@ CHAPTER = {
    'exp_ar': 'حصار بيتا بيسيب ألفا بدون معارضة فيزيد التشنّج الوعائي ويسوّئ الحالة.',
    'wrong_ar': ['هي بتقلل المعدل.', 'هي بتقلل التدفق التاجي في الحالة دي.', '', 'ده مش السبب الرئيسي هنا.', 'فرط البوتاسيوم مش السبب.'], 'exp_en': 'Unopposed alpha tone after beta blockade worsens coronary vasospasm.'},
   {'q': 'Beta blockers lower blood pressure on prolonged use by all of the following EXCEPT:', 'a': 3,
-   'opts': ['Decreasing renin secretion', 'Decreasing cardiac output', 'Reducing central sympathetic outflow', 'Directly relaxing vascular smooth muscle'],
+   'opts': ['Decreasing renin secretion', 'Decreasing cardiac output', 'Reducing central sympathetic outflow', 'Directly relaxing vascular smooth muscle', 'Blocking beta-2 receptors in the lung'],
    'q_ar': 'حاصرات بيتا بتخفّض الضغط مع الاستخدام المطوّل بكل ما يلي ما عدا:',
    'exp_ar': 'حاصرات بيتا مش مرخيات مباشرة للعضلات الملساء الوعائية (ده فعل حاصرات الكالسيوم وحاصرات ألفا-1).',
    'wrong_ar': ['صح: تقليل الرينين.', 'صح: تقليل النتاج القلبي.', 'صح: تقليل التدفق الودي المركزي.', '', 'مش من آلياتها.'], 'exp_en': 'Beta blockers do not directly relax vascular smooth muscle.'},
