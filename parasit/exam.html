@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('basoula.theme')||'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ea">
+<title>امتحان · الطفيليات</title>
+<link rel="stylesheet" href="../assets/style.css?v=9">
+<style>
+  .review .rv{border:1.5px solid var(--line);border-radius:11px;padding:9px 11px;margin-bottom:8px;background:var(--card)}
+  .review .rv.ok{border-color:var(--ok-bd);background:var(--ok-bg)}
+  .review .rv.bad{border-color:var(--bad-bd);background:var(--bad-bg)}
+  .review .q{font-family:var(--font-en);font-size:13.5px;direction:ltr;text-align:left;line-height:1.45}
+  .review .a{font-size:12.5px;margin-top:4px}
+  .review .a b{font-family:var(--font-en)}
+  .ex-rows{margin-top:6px;display:grid;gap:5px}
+  .ex-row{display:flex;gap:7px;font-size:12.5px;line-height:1.45;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:6px 8px}
+  .ex-row.ok{border-color:var(--ok-bd);background:var(--ok-bg)}
+  .ex-row.bad{border-color:var(--bad-bd);background:var(--bad-bg)}
+  .ex-row .k{font-family:var(--font-en);font-weight:700;color:var(--ink2)}
+  .q-stem.ar{font-family:var(--font-ar)}
+  .setgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .setcard{border:2px solid var(--ink);border-radius:12px;background:var(--card);padding:10px;text-align:center;box-shadow:0 2px 0 rgba(36,31,25,.2)}
+  .setcard b{display:block;font-family:var(--font-head);font-size:17px}
+  .setcard span{font-size:11.5px;color:var(--ink2)}
+</style>
+</head>
+<body>
+<main class="wrap" id="app"><p class="mini-note">لحظة…</p></main>
+<script type="module">
+import { $, qp, Store, mountTop, mountNav, toast, initSpeech } from '../assets/app.js?v=9';
+import { Mistakes } from '../assets/mistakes.js';
+import { basoulaSVG } from '../assets/basoula.js?v=9';
+
+const BOOK = 'parasit', TITLE = 'الطفيليات';
+const c = qp('c'), s = +(qp('s') || 1), e = qp('e'), m = qp('m');
+const T = (ar, en) => '<span class="ar-only">' + ar + '</span><span class="i18n">' + en + '</span>';
+mountTop({ back: true, title: T('امتحان', 'Exam'), sub: TITLE });
+mountNav('home');
+initSpeech();
+
+const meta = await (await fetch('./data.json', { cache: 'no-cache' })).json();
+const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
+const ICO_OK = '<svg viewBox="0 0 24 24" width="15" height="15" style="vertical-align:-2px" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const ICO_BAD = '<svg viewBox="0 0 24 24" width="15" height="15" style="vertical-align:-2px" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" fill="none" stroke="#b42318" stroke-width="3.2" stroke-linecap="round"/></svg>';
+let title = '', qs = [], key = '', backHref = 'index.html', chapterId = '';
+
+function shuffle(arr, seed) {
+  const a = arr.slice();
+  let x = seed || 1;
+  for (let i = a.length - 1; i > 0; i--) {
+    x = (x * 1103515245 + 12345) & 0x7fffffff;
+    const j = x % (i + 1);
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+if (m) {
+  const all = Mistakes.all(BOOK);
+  title = T('خد بالك يا دكتور — مراجعة الأخطاء', 'Mistakes review');
+  qs = all.slice(0, 40).map(x => ({ q: x.q, opts: x.opts, a: x.a, exp_ar: x.exp, page: x.page }));
+  key = 'mistakes'; chapterId = 'mistakes'; backHref = 'mistakes.html';
+} else if (qp('final')) {
+  const bank = [];
+  for (const ch of meta.chapters) for (const q of (ch.quiz || [])) bank.push(Object.assign({ chapter: ch.id }, q));
+  const L = Math.min(60, bank.length);
+  qs = shuffle(bank, 7).slice(0, L);
+  title = T('الامتحان الشامل · ' + TITLE, 'Full-book exam · ' + (meta.title_en || TITLE));
+  key = 'final'; chapterId = 'final'; backHref = 'index.html';
+  if (!bank.length) { $('#app').innerHTML = '<div class="empty">' + T('الامتحان الشامل بيتضاف قريب.', 'The full-book exam is coming soon.') + '</div>'; throw new Error('empty'); }
+} else if (e) {
+  const ex = (meta.exams || []).find(x => x.id === e);
+  if (!ex) { $('#app').innerHTML = '<div class="empty">' + T('الامتحان مش موجود.', 'That exam does not exist.') + '</div>'; throw new Error('x'); }
+  title = T(ex.title_ar, ex.title_en || ex.title_ar); qs = ex.qs; key = ex.id; backHref = 'index.html';
+} else {
+  const ch = meta.chapters.find(x => x.id === c);
+  if (!ch) { $('#app').innerHTML = '<div class="empty">' + T('الجزء مش موجود.', 'That part does not exist.') + '</div>'; throw new Error('x'); }
+  chapterId = ch.id;
+  const bank = ch.quiz || [];
+  // each set starts at a rotating offset; a set never repeats a question inside itself
+  const L = Math.min(25, bank.length);
+  title = T(ch.title_ar + ' · امتحان القسم', (ch.title_en || ch.title_ar) + ' · Section exam');
+  qs = bank.slice(0, L); key = 'quiz-' + ch.id;
+  backHref = 'chapter.html?c=' + ch.id;
+  if (!bank.length) { $('#app').innerHTML = '<div class="empty">' + T('الامتحانات بتتضاف قريب.', 'Exams are coming soon.') + '</div>'; throw new Error('empty'); }
+}
+
+// shuffle questions and options for this attempt
+const seed = Date.now() % 100000;
+qs = shuffle(qs, seed).map(q => {
+  const order = shuffle(q.opts.map((_, i) => i), seed + q.q.length);
+  const wa = q.wrong_ar || [];
+  return {
+    q: q.q, q_ar: q.q_ar || '',
+    opts: order.map(i => q.opts[i]),
+    a: order.indexOf(q.a),
+    exp_ar: q.exp_ar || '', exp_en: q.exp_en || '',
+    wrong: order.map(i => wa[i] || ''),
+    page: q.page
+  };
+});
+
+let i = 0, answers = [], locked = false;
+
+function renderQ() {
+  locked = false;
+  const q = qs[i];
+  $('#app').innerHTML = `<div class="q-wrap">
+    <div class="q-meta"><span>${title}</span><span>${T('السؤال ' + (i + 1) + ' من ' + qs.length, 'Question ' + (i + 1) + ' of ' + qs.length)}</span></div>
+    <div class="q-bar"><i style="width:${(i / qs.length) * 100}%"></i></div>
+    <p class="q-stem">${q.q}</p>
+    ${q.q_ar ? `<button class="btn sm" id="qar" style="margin:2px 0 6px">عربي</button>
+    <p class="q-stem ar" id="qarBox" dir="rtl" style="display:none;font-family:var(--font-ar)">${q.q_ar}</p>` : ''}
+    <div id="opts">${q.opts.map((o, k) => `<button class="opt" data-k="${k}"><span class="k">${letters[k]}</span><span>${o}</span></button>`).join('')}</div>
+    <div id="exp"></div>
+    <div class="q-foot"><button class="btn primary" id="next" disabled>${i === qs.length - 1 ? T('شوف النتيجة', 'See result') : T('السؤال اللي بعده', 'Next question')} ←</button></div>
+  </div>`;
+  $('#next').onclick = () => {
+    if (i < qs.length - 1) { i++; renderQ(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    else finish();
+  };
+  document.querySelectorAll('.opt').forEach(btn => btn.onclick = () => pick(+btn.dataset.k, q));
+  const qar = $('#qar');
+  if (qar) qar.onclick = () => {
+    const box = $('#qarBox');
+    const on = box.style.display === 'none';
+    box.style.display = on ? 'block' : 'none';
+    qar.textContent = on ? 'EN' : 'عربي';
+  };
+}
+
+function pick(k, q) {
+  if (locked) return;
+  locked = true;
+  answers[i] = k;
+  const right = k === q.a;
+  document.querySelectorAll('.opt').forEach((btn, idx) => {
+    btn.disabled = true;
+    if (idx === q.a) btn.classList.add('ok');
+    else if (idx === k) btn.classList.add('bad');
+  });
+  const rows = q.opts.map((o, k) => {
+    const good = k === q.a;
+    const why = good ? (q.exp_ar || '') : (q.wrong[k] || '');
+    return `<div class="ex-row ${good ? 'ok' : 'bad'}"><span class="k">${letters[k]}</span><span>${why}</span></div>`;
+  }).join('');
+  $('#exp').innerHTML = `<div class="exp ${right ? 'ok' : 'bad'}">
+    <b>${right ? ICO_OK + ' ' + T('صح', 'Correct') : ICO_BAD + ' ' + T('غلط — الصح:', 'Wrong. Correct answer:') + ' <span dir="ltr">' + letters[q.a] + '</span>'}</b>
+    ${q.page ? ` <span style="color:#8a8172">(الكتاب ص ${q.page})</span>` : ''}
+    ${q.exp_en ? `<button class="btn sm" id="exen" style="margin:4px 0">EN</button><div id="exenBox" dir="ltr" style="display:none;font-family:var(--font-en);font-size:12px;text-align:left">${q.exp_en}</div>` : ''}
+    <div class="ex-rows">${rows}</div></div>`;
+  const exen = $('#exen');
+  if (exen) exen.onclick = () => {
+    const box = $('#exenBox');
+    const on = box.style.display === 'none';
+    box.style.display = on ? 'block' : 'none';
+    exen.textContent = on ? 'عربي' : 'EN';
+  };
+  if (!right) Mistakes.add(BOOK, { chapter: chapterId, q: q.q, opts: q.opts, a: q.a, chosen: k, exp: q.exp_ar || '', page: q.page || '' });
+  $('#next').disabled = false;
+  $('#next').focus();
+}
+
+function finish() {
+  const score = answers.reduce((a, k, idx) => a + (k === qs[idx].a ? 1 : 0), 0);
+  const pct = (score / qs.length) * 100;
+  Store.setExam(BOOK, key, pct, qs.length);
+  const mood = pct >= 80 ? T('ممتاز', 'Excellent') : pct >= 60 ? T('كويس', 'Good') : T('محتاج مراجعة', 'Needs revision');
+  $('#app').innerHTML = `<section class="hero" style="text-align:center">
+      <div class="bs-fig" style="width:96px;margin:0 auto 6px">${basoulaSVG(96, pct >= 60 ? 'happy' : 'oops')}</div>
+      <div style="font-family:var(--font-head);font-size:52px;line-height:1">${Math.round(pct)}%</div>
+      <p style="margin:2px 0 0">${T(score + ' من ' + qs.length + ' صح', score + ' of ' + qs.length + ' correct')} — ${mood}</p>
+      <p class="mini-note" style="margin-top:6px">النتيجة اتحفظت.${score < qs.length ? ' والأسئلة الغلط اتسجلت في «خد بالك يا دكتور».' : ''}</p>
+    </section>
+    <div class="sec-h"><h2>${T('المراجعة', 'Review')}</h2><span class="rule"></span></div>
+    <div class="review">${qs.map((q, idx) => {
+      const ok = answers[idx] === q.a;
+      return `<div class="rv ${ok ? 'ok' : 'bad'}">
+        <div class="q">${idx + 1}. ${q.q}</div>
+        <div class="a">${ok ? ICO_OK : ICO_BAD} ${T('إجابتك:', 'Your answer:')} <b>${letters[answers[idx]] ?? '—'}</b> · ${T('الصح:', 'Correct:')} <b>${letters[q.a]}</b></div>
+        <div class="a">${q.exp_ar || ''}</div>
+        ${(q.wrong || []).map((w, k) => k === q.a || !w ? '' : `<div class="a" style="color:#8a5a52">${letters[k]}: ${w}</div>`).join('')}
+      </div>`;
+    }).join('')}</div>
+    <div class="secnav">
+      <button class="btn primary" id="again">${T('أعد الامتحان', 'Retake exam')}</button>
+      <a class="btn" href="${backHref}">${T('رجوع', 'Back')}</a>
+      <a class="btn yellow" href="mistakes.html">${T('خد بالك يا دكتور', 'Mistakes log')}</a>
+    </div>`;
+  $('#again').onclick = () => { i = 0; answers = []; renderQ(); window.scrollTo(0, 0); };
+  window.scrollTo(0, 0);
+}
+
+if (!qs.length) $('#app').innerHTML = '<div class="empty">' + T('مفيش أسئلة كفاية في الامتحان ده لسه.', 'There are not enough questions in this exam yet.') + '</div>';
+else renderQ();
+</script>
+</body>
+</html>
