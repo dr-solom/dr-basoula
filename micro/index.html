@@ -34,6 +34,8 @@ const nSections = meta.chapters.reduce((a, c) => a + c.sections.length, 0);
 const nQ = meta.chapters.reduce((a, c) => a + (c.quiz ? c.quiz.length : 0), 0);
 const nFig = meta.chapters.reduce((a, c) => a + c.sections.reduce((x, s) => x + (s.figs ? s.figs.length : 0), 0), 0);
 const nMist = Mistakes.count(BOOK);
+const nBank = (meta.chapters || []).reduce((a, c) => a + ((c.quiz || []).length), 0);
+const finRec = (Store.load().exams[BOOK] || {})['final'] || null;
 
 $('#app').innerHTML = `
 <section class="hero">
@@ -58,6 +60,13 @@ $('#app').innerHTML = `
     <span class="bc-meta"><span class="chip">${T(nMist + ' سؤال', nMist + ' questions')}</span></span></span>
   <span style="width:26px;height:26px;flex:0 0 26px;display:grid;place-items:center;border-radius:8px;background:#fdecea"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z" fill="none" stroke="#b42318" stroke-width="1.8" stroke-linejoin="round"/><path d="M3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#b42318" stroke-width="1.6" stroke-linejoin="round" opacity=".7"/></svg></span>
 </a>
+
+<div class="sec-h"><h2>${T('الامتحان الشامل', 'Full-book exam')}</h2><span class="rule"></span></div>
+<section class="card">
+  <p style="font-size:14px;margin:0 0 8px">${T('امتحان واحد على الكتاب كله: ' + Math.min(60, nBank) + ' سؤال من كل الأجزاء، بيتغير ترتيب الأسئلة والاختيارات في كل محاولة.', 'One exam over the whole book: ' + Math.min(60, nBank) + ' questions from every part, reshuffled on each attempt.')}</p>
+  <a class="btn primary" href="exam.html?final=1">${T('ابدأ الامتحان الشامل', 'Start the full-book exam')}</a>
+  ${finRec ? `<span class="chip" style="margin-inline-start:8px">${T('أفضل نتيجة', 'Best')} ${finRec.best}%</span>` : ''}
+</section>
 
 <div class="sec-h"><h2>${T('تقدّمك', 'Your progress')}</h2><span class="rule"></span></div>
 <section class="card">
